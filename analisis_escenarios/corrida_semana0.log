@@ -1,0 +1,43 @@
+0 corridas hechas, 50 pendientes.
+semana  0, N= 5, semilla 0: objetivo 1,514,958 (gap 0.99%), simulado 2,184,877; calendario 20 s, total 45 s
+semana  0, N= 5, semilla 1: objetivo 1,479,498 (gap 0.97%), simulado 2,199,593; calendario 8 s, total 34 s
+semana  0, N= 5, semilla 2: objetivo 1,368,172 (gap 1.00%), simulado 2,182,466; calendario 11 s, total 37 s
+semana  0, N= 5, semilla 3: objetivo 1,451,649 (gap 0.99%), simulado 2,203,564; calendario 11 s, total 37 s
+semana  0, N= 5, semilla 4: objetivo 1,438,419 (gap 0.96%), simulado 2,182,734; calendario 11 s, total 38 s
+semana  0, N=10, semilla 0: objetivo 1,462,821 (gap 0.99%), simulado 2,179,741; calendario 18 s, total 44 s
+semana  0, N=10, semilla 1: objetivo 1,444,058 (gap 0.96%), simulado 2,199,895; calendario 18 s, total 45 s
+semana  0, N=10, semilla 2: objetivo 1,457,383 (gap 1.00%), simulado 2,182,198; calendario 20 s, total 47 s
+semana  0, N=10, semilla 3: objetivo 1,433,882 (gap 1.00%), simulado 2,190,589; calendario 16 s, total 43 s
+semana  0, N=10, semilla 4: objetivo 1,408,589 (gap 1.00%), simulado 2,183,027; calendario 16 s, total 43 s
+semana  0, N=20, semilla 0: objetivo 1,472,239 (gap 0.99%), simulado 2,182,466; calendario 41 s, total 68 s
+semana  0, N=20, semilla 1: objetivo 1,429,666 (gap 0.97%), simulado 2,190,865; calendario 40 s, total 67 s
+semana  0, N=20, semilla 2: objetivo 1,453,610 (gap 0.99%), simulado 2,190,865; calendario 40 s, total 67 s
+semana  0, N=20, semilla 3: objetivo 1,478,336 (gap 0.99%), simulado 2,182,466; calendario 63 s, total 90 s
+semana  0, N=20, semilla 4: objetivo 1,501,873 (gap 0.99%), simulado 2,193,412; calendario 36 s, total 63 s
+semana  0, N=30, semilla 0: objetivo 1,438,262 (gap 0.99%), simulado 2,179,741; calendario 72 s, total 98 s
+semana  0, N=30, semilla 1: objetivo 1,466,605 (gap 1.00%), simulado 2,182,198; calendario 71 s, total 98 s
+semana  0, N=30, semilla 2: objetivo 1,481,944 (gap 0.99%), simulado 2,182,198; calendario 70 s, total 97 s
+semana  0, N=30, semilla 3: objetivo 1,442,189 (gap 0.99%), simulado 2,182,198; calendario 64 s, total 91 s
+semana  0, N=30, semilla 4: objetivo 1,440,827 (gap 1.00%), simulado 2,182,198; calendario 75 s, total 102 s
+semana  0, N=50, semilla 0: objetivo 1,490,607 (gap 1.00%), simulado 2,179,741; calendario 151 s, total 179 s
+semana  0, N=50, semilla 1: objetivo 1,472,255 (gap 0.98%), simulado 2,179,741; calendario 156 s, total 184 s
+semana  0, N=50, semilla 2: objetivo 1,484,538 (gap 1.00%), simulado 2,179,741; calendario 134 s, total 161 s
+semana  0, N=50, semilla 3: objetivo 1,486,541 (gap 0.97%), simulado 2,182,256; calendario 133 s, total 160 s
+semana  0, N=50, semilla 4: objetivo 1,442,294 (gap 0.98%), simulado 2,182,198; calendario 157 s, total 184 s
+Traceback (most recent call last):
+  File "/Users/jiarancibia/Desktop/GitCapstone/analisis_escenarios/estabilidad_escenarios.py", line 197, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/jiarancibia/Desktop/GitCapstone/analisis_escenarios/estabilidad_escenarios.py", line 191, in main
+    correr(args.semanas, args.tamanos, args.semillas, args.realizaciones)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jiarancibia/Desktop/GitCapstone/analisis_escenarios/estabilidad_escenarios.py", line 114, in correr
+    semana, estado = semanas[w], estado_lunes(w, insumos)
+                                 ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/Users/jiarancibia/Desktop/GitCapstone/analisis_escenarios/estabilidad_escenarios.py", line 68, in estado_lunes
+    return EstadoSistema(dia=0, inventario_banco=np.array(json.loads(fila["estado_final_banco"]), dtype=int),
+                                                          ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/json/__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+                    f'not {s.__class__.__name__}')
+TypeError: the JSON object must be str, bytes or bytearray, not float

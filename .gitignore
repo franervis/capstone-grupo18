@@ -13,7 +13,3 @@ env/
 
 # Licencia de Gurobi (no se sube)
 gurobi.lic
-
-# Salidas de las corridas
-resultados/*
-!resultados/.gitkeep

@@ -1,0 +1,80 @@
+Límite de tiempo del MIP de zonas: 300 s (el del proyecto); tolerancia ±10%.
+real      n= 22 K= 5 semilla=-    108.0 s  optimo        gap 0.0%  (341 var, 1187 restr)
+sintetica n= 10 K= 3 semilla=0      0.1 s  optimo        gap 0.0%  (75 var, 151 restr)
+sintetica n= 10 K= 3 semilla=1      0.2 s  optimo        gap 0.0%  (75 var, 151 restr)
+sintetica n= 10 K= 2 semilla=2      0.0 s  optimo        gap 0.0%  (65 var, 104 restr)
+sintetica n= 10 K= 2 semilla=3      0.1 s  optimo        gap 0.0%  (65 var, 104 restr)
+sintetica n= 10 K= 3 semilla=4      0.1 s  optimo        gap 0.0%  (75 var, 151 restr)
+sintetica n= 15 K= 4 semilla=0      3.9 s  optimo        gap 0.0%  (165 var, 443 restr)
+sintetica n= 15 K= 4 semilla=1      6.8 s  optimo        gap 0.0%  (165 var, 443 restr)
+sintetica n= 15 K= 4 semilla=2      2.2 s  optimo        gap 0.0%  (165 var, 443 restr)
+sintetica n= 15 K= 4 semilla=3      2.5 s  optimo        gap 0.0%  (165 var, 443 restr)
+Aviso: las zonas no llegaron al óptimo (gap 8.3%).
+sintetica n= 15 K= 4 semilla=4  10543.3 s  limite_tiempo gap 8.3%  (165 var, 443 restr)
+sintetica n= 20 K= 4 semilla=0     14.1 s  optimo        gap 0.0%  (270 var, 788 restr)
+sintetica n= 20 K= 6 semilla=1     18.6 s  optimo        gap 0.0%  (310 var, 1172 restr)
+Aviso: las zonas no llegaron al óptimo (gap 7.2%).
+sintetica n= 20 K= 5 semilla=2    478.1 s  limite_tiempo gap 7.2%  (290 var, 980 restr)
+sintetica n= 20 K= 4 semilla=3     21.2 s  optimo        gap 0.0%  (270 var, 788 restr)
+sintetica n= 20 K= 6 semilla=4     42.0 s  optimo        gap 0.0%  (310 var, 1172 restr)
+sintetica n= 25 K= 6 semilla=0    140.6 s  optimo        gap 0.0%  (450 var, 1837 restr)
+Aviso: las zonas no llegaron al óptimo (gap 8.4%).
+sintetica n= 25 K= 7 semilla=1    300.0 s  limite_tiempo gap 8.4%  (475 var, 2139 restr)
+Aviso: las zonas no llegaron al óptimo (gap 12.0%).
+sintetica n= 25 K= 7 semilla=2    300.1 s  limite_tiempo gap 12.0%  (475 var, 2139 restr)
+sintetica n= 25 K= 7 semilla=3    278.5 s  optimo        gap 0.0%  (475 var, 2139 restr)
+Aviso: las zonas no llegaron al óptimo (gap 30.3%).
+sintetica n= 25 K= 7 semilla=4    300.0 s  limite_tiempo gap 30.3%  (475 var, 2139 restr)
+Aviso: las zonas no llegaron al óptimo (gap 19.8%).
+sintetica n= 30 K= 8 semilla=0    300.6 s  limite_tiempo gap 19.8%  (675 var, 3526 restr)
+Aviso: las zonas no llegaron al óptimo (gap 17.8%).
+sintetica n= 30 K= 7 semilla=1    300.0 s  limite_tiempo gap 17.8%  (645 var, 3089 restr)
+Aviso: las zonas no llegaron al óptimo (gap 20.0%).
+sintetica n= 30 K= 8 semilla=2    300.0 s  limite_tiempo gap 20.0%  (675 var, 3526 restr)
+Aviso: las zonas no llegaron al óptimo (gap 31.0%).
+sintetica n= 30 K= 7 semilla=3    300.0 s  limite_tiempo gap 31.0%  (645 var, 3089 restr)
+Aviso: las zonas no llegaron al óptimo (gap 18.2%).
+sintetica n= 30 K= 6 semilla=4    300.0 s  limite_tiempo gap 18.2%  (615 var, 2652 restr)
+Aviso: las zonas no llegaron al óptimo (gap 37.0%).
+sintetica n= 40 K=10 semilla=0    300.1 s  limite_tiempo gap 37.0%  (1180 var, 7860 restr)
+Aviso: las zonas no llegaron al óptimo (gap 32.9%).
+sintetica n= 40 K= 9 semilla=1    300.0 s  limite_tiempo gap 32.9%  (1140 var, 7078 restr)
+Aviso: las zonas no llegaron al óptimo (gap 29.2%).
+sintetica n= 40 K= 8 semilla=2    300.0 s  limite_tiempo gap 29.2%  (1100 var, 6296 restr)
+Aviso: las zonas no llegaron al óptimo (gap 44.1%).
+sintetica n= 40 K=10 semilla=3    300.0 s  limite_tiempo gap 44.1%  (1180 var, 7860 restr)
+Aviso: las zonas no llegaron al óptimo (gap 46.7%).
+sintetica n= 40 K=10 semilla=4    300.0 s  limite_tiempo gap 46.7%  (1180 var, 7860 restr)
+Aviso: las zonas no llegaron al óptimo (gap 88.3%).
+sintetica n= 60 K=15 semilla=0    300.0 s  limite_tiempo gap 88.3%  (2670 var, 26640 restr)
+Aviso: las zonas no llegaron al óptimo (gap 87.7%).
+sintetica n= 60 K=15 semilla=1    300.0 s  limite_tiempo gap 87.7%  (2670 var, 26640 restr)
+Aviso: las zonas no llegaron al óptimo (gap 82.2%).
+sintetica n= 60 K=15 semilla=2    300.0 s  limite_tiempo gap 82.2%  (2670 var, 26640 restr)
+Aviso: las zonas no llegaron al óptimo (gap 82.8%).
+sintetica n= 60 K=14 semilla=3    300.0 s  limite_tiempo gap 82.8%  (2610 var, 24868 restr)
+Aviso: las zonas no llegaron al óptimo (gap 84.7%).
+sintetica n= 60 K=14 semilla=4    300.0 s  limite_tiempo gap 84.7%  (2610 var, 24868 restr)
+Aviso: las zonas no llegaron al óptimo (gap 96.2%).
+sintetica n= 80 K=18 semilla=0    300.0 s  limite_tiempo gap 96.2%  (4600 var, 56996 restr)
+Aviso: las zonas no llegaron al óptimo (gap 97.0%).
+sintetica n= 80 K=18 semilla=1    300.0 s  limite_tiempo gap 97.0%  (4600 var, 56996 restr)
+Aviso: las zonas no llegaron al óptimo (gap 96.0%).
+sintetica n= 80 K=19 semilla=2    300.0 s  limite_tiempo gap 96.0%  (4680 var, 60158 restr)
+Aviso: las zonas no llegaron al óptimo (gap 92.1%).
+sintetica n= 80 K=19 semilla=3    300.0 s  limite_tiempo gap 92.1%  (4680 var, 60158 restr)
+Aviso: las zonas no llegaron al óptimo (gap 95.8%).
+sintetica n= 80 K=18 semilla=4    300.0 s  limite_tiempo gap 95.8%  (4600 var, 56996 restr)
+ n  zonas  instancias  optimas  infactibles  tiempo_mediana_s  tiempo_max_s  gap_mediana  gap_max  variables  restricciones
+10    3.0           5        5            0              0.13          0.16       0.0000   0.0000       75.0          151.0
+15    4.0           5        4            0              3.92      10543.29       0.0000   0.0828      165.0          443.0
+20    5.0           5        4            0             21.21        478.12       0.0000   0.0716      290.0          980.0
+25    7.0           5        2            0            300.01        300.10       0.0837   0.3027      475.0         2139.0
+30    7.0           5        0            0            300.03        300.60       0.1983   0.3100      645.0         3089.0
+40   10.0           5        0            0            300.03        300.06       0.3695   0.4668     1180.0         7860.0
+60   15.0           5        0            0            300.01        300.02       0.8472   0.8828     2670.0        26640.0
+80   18.0           5        0            0            300.03        300.03       0.9599   0.9702     4600.0        56996.0
+
+instancia  n semilla  zonas  demanda_total estado  tiempo_mip_s  tiempo_total_s  gap  objetivo   cota  nodos  variables  binarias  restricciones  error
+     real 22       -      5          651.1 optimo        107.99          108.04  0.0    287.06 287.06  15114        341       110           1187    NaN
+Gráfico: analisis_escalabilidad/escalabilidad_zonas.png

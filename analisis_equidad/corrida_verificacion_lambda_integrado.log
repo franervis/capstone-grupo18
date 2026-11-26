@@ -1,0 +1,86 @@
+Verificación end-to-end de la metodología con λ integrado en el código (22 hospitales × 5 vehículos)
+Florencia, 2026-11-15. Mac de 8 núcleos, gurobipy 13.0.3, commit base 9855eca (develop).
+Se quitaron las líneas de licencia de Gurobi.
+
+RESUMEN
+- codigo.verificacion: 17 de 17 OK (incluye las 2 nuevas de §16).
+- codigo.verificacion_heuristica_c: 8 de 8 OK.
+- codigo.verificacion_riesgos: OK (8 tests).
+- Control semana 0, entorno desfavorable (comparado con la fila 0 publicada):
+
+                       costo operacional           servicio red        SJM            gap calendario
+  λ = 0          nuevo 2.431.376  pub 2.437.379 (−0,25%)  91,75% / 91,79%   84,4% / 84,4%   0,94% / 0,97%
+  λ = 2.000.000  nuevo 2.384.469  pub 2.364.976 (+0,82%)  93,53% / 93,79%   94,4% / 95,6%   0,76% / 1,00%
+
+  Calendario dentro de la tolerancia del 1% y modelo de cantidades óptimo en los dos controles.
+  Las diferencias son del tamaño de la tolerancia del 1% y del cambio de equipo / versión de Gurobi
+  (las filas publicadas son del equipo de Sebastián). λ = 2.000.000 sigue dejando más barato y con
+  más servicio que λ = 0 en la semana 0, igual que en lo publicado.
+
+  Nota: la nota del plan esperaba "SJM ~0%" para λ = 0 y "~2,37 M" de costo; la fila 0 publicada
+  en realidad dice SJM 84,4% y 2,44 M (λ = 0) / 2,36 M (λ = 2.000.000). Se compara contra lo publicado.
+
+  Los CSV publicados de 52 semanas no se tocaron: el script reanuda desde el archivo existente, así que
+  se apartaron, se corrió la semana 0 y el resultado quedó en
+  resultados/desfavorable/lambda_0_verificacion_semana0.csv y lambda_2000000_verificacion_semana0.csv.
+  resumen.csv y hospitales.csv se restauraron (la corrida los reescribe con solo 1 semana).
+
+=== .venv/bin/python -m codigo.verificacion ===
+[OK   ] 1. Parámetros, capacidades, flota y distancias: todo coincide
+[OK   ] 1. Inventario inicial (10%, hacia arriba, edad 0): banco 120; hospitales por capacidad: {np.int64(144): np.int64(15), np.int64(96): np.int64(10), np.int64(48): np.int64(5)}
+[OK   ] 1. Distribuciones de demanda (Tabla A.3): familias {'binomial_negativa': 15, 'binomial': 6, 'poisson': 1}; P95 distintos a la Tabla A.3: ninguno
+[OK   ] 1. Distribuciones de oferta y escenarios: abril: media simulada 885.1 vs 884.8, desviación 85.0 vs 85.0; oferta de hoy fija; días independientes
+[OK   ] 1. Demanda simulada por hospital: máxima diferencia relativa de media: 0.27%
+[OK   ] 2. Sin oferta: todo faltante + terminal: costo 378,120 vs a mano 378,120
+[OK   ] 2. Vencimiento a los 5 días, sin holding: costo 316,120 vs a mano 316,120 (3 usadas, 5 vencidas, 0 faltantes)
+[OK   ] 2. Holding y mínimo terminal: edad 0 y 3: costos ['286,200', '286,200'] vs a mano 286,200
+[OK   ] 2. Capacidad del hospital (parte + llega): lleno (48/48): despacha 0; con 40/48: despacha 8 (máximo 8)
+[OK   ] 2. Capacidad del banco (parte + admitida): banco de 1200 con 1150 (edad 4) y oferta 200: admite 50 (máximo 50)
+[OK   ] 2. Sin visita no hay despacho: sin visita despacha 0; con visita despacha 30
+[OK   ] 2. Despacho mismo día y misma edad: despachos {(0, 0, 2): 10} (10 unidades de edad 2 para la demanda de hoy, sin faltantes)
+[OK   ] 2. Capacidad del vehículo: demanda 200, stock 400, 1 vehículo: carga 143 (capacidad 143)
+[OK   ] 2. FIFO en la actualización real: inventario de mañana por edad [np.int64(0), np.int64(20), np.int64(15), np.int64(0), np.int64(0)] (esperado [0, 20, 15, 0, 0])
+[OK   ] 2. §16 equidad: lam=0 es igual a la metodología sin λ: sin lam 378,120 = con lam=0 378,120 = 378,120
+[OK   ] 2. §16 equidad: lam>0 agrega exactamente (lam/S)·F_s al objetivo: lam=1,000,000, faltante 30, d̄=37.66, F=0.1138: costo 491,915.6 vs a mano 491,915.6
+[OK   ] 3. Plan vs realidad, rutas y conservación: costo planificado 163,280 = real 163,280; 7 rutas óptimas; 767 unidades conservadas
+
+17 de 17 pruebas OK.
+[exit 0]
+=== .venv/bin/python -m codigo.verificacion_heuristica_c ===
+[OK   ] Cantidades sin recortar = modelo común: modelo común: admite 0, despacha {(0, 0, 0): 70}, costo 314,980; ventanas 4 y 7: [(0, 314980), (0, 314980)]
+[OK   ] Calendario de un bloque = modelo común: costo C 162,463 vs común 162,463; 21 visitas iguales; km 92.19 vs 92.19
+[OK   ] Inventario inicial por escenario (a mano): costo 299,360 vs a mano 299,360 (escenarios 289,600 y 309,120)
+[OK   ] Paso del inventario entre bloques (a mano): inventario siguiente del banco [[0, 50, 0, 0, 10], [0, 0, 0, 0, 10]] (esperado [[0, 50, 0, 0, 10], [0, 0, 0, 0, 10]]); costo 254,170 vs a mano 254,170
+[OK   ] Mínimo al cierre de la ventana (a mano): parte el día 0: costo 214,120 vs a mano 214,120; parte el día 5: costo 169,120 vs a mano 169,120
+[OK   ] Próxima visita fuera de la ventana (a mano): despacho del lunes: ventana 7 da 80 (a mano 80), ventana 3 da 75 (a mano 75); faltantes de lunes a jueves: 0 y 5 (= 11,500 de shortage)
+[OK   ] Semana chica completa, intento 1 (calendario por bloques): 2 bloques óptimos; días con visitas [0, 1, 2, 3, 4, 5, 6]; 7 rutas óptimas; 777 unidades conservadas; costo real 350,903
+[OK   ] Semana chica completa, intento 2 (calendario de la B): calendario óptimo; zonas [[0, 2], [1]] respetadas; días con visitas [0, 1, 2, 3, 4, 5, 6]; 14 rutas óptimas; 777 unidades conservadas; costo real 355,643
+
+8 de 8 pruebas OK.
+[exit 0]
+=== .venv/bin/python -m codigo.verificacion_riesgos ===
+....caso_base   referencia   semana 00: costo 1,067,420; servicio 100.0%; 0.0 s
+caso_base   referencia   semana 01: costo 1,099,690; servicio 100.0%; 0.0 s
+caso_base   referencia   semana 02: costo 1,165,930; servicio 100.0%; 0.0 s
+caso_base   referencia   semana 00: costo 1,067,420; servicio 100.0%; 0.0 s
+caso_base   referencia   semana 01: costo 1,099,690; servicio 100.0%; 0.0 s
+caso_base   referencia   semana 02: costo 1,165,930; servicio 100.0%; 0.0 s
+...Set parameter Username
+.
+----------------------------------------------------------------------
+Ran 8 tests in 0.180s
+
+OK
+[exit 0]
+=== .venv/bin/python -m analisis_equidad.peor_hospital --semanas 1 --lambdas 0 --entornos desfavorable ===
+λ=        0 desfavorable semana 00: costo 2,431,376; servicio 91.8%; SJM 84%; 33 s
+     entorno  politica  semanas  costo_operacional  fill_rate_red            peor_hospital  fill_rate_peor  brecha  desv_fill_rate  fill_rate_sjm  semanas_sin_atencion_sjm  semanas_bajo_90_sjm      km  costo_shortage  costo_transporte  calendarios_en_tolerancia  costo_vs_lambda0
+desfavorable caso_base       52       3247005.1269         0.8557  Hospital Calvo Mackenna          0.6988  0.3006          0.0887         0.9318                         0                   10 1497.79    1665421.1538         966074.55                          0               NaN
+desfavorable       λ=0        1       2431375.7500         0.9175 Instituto Traumatológico          0.8125  0.1875          0.0573         0.8444                         0                    1 1222.35     940700.0000         788415.75                          1               0.0
+[exit 0]
+=== .venv/bin/python -m analisis_equidad.peor_hospital --semanas 1 --lambdas 2000000 --entornos desfavorable ===
+λ=2,000,000 desfavorable semana 00: costo 2,384,469; servicio 93.5%; SJM 94%; 44 s
+     entorno    politica  semanas  costo_operacional  fill_rate_red             peor_hospital  fill_rate_peor  brecha  desv_fill_rate  fill_rate_sjm  semanas_sin_atencion_sjm  semanas_bajo_90_sjm      km  costo_shortage  costo_transporte  calendarios_en_tolerancia
+desfavorable   caso_base       52       3247005.1269         0.8557   Hospital Calvo Mackenna          0.6988  0.3006          0.0887         0.9318                         0                   10 1497.79    1665421.1538         966074.55                          0
+desfavorable λ=2,000,000        1       2384468.7500         0.9353 Hospital San Juan de Dios          0.8564  0.1436          0.0441         0.9444                         0                    0 1199.75     738300.0000         773838.75                          1
+[exit 0]

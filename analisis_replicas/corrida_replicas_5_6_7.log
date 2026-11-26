@@ -1,0 +1,361 @@
+=== réplica 5 Tue Nov 17 00:12:22 -03 2026 ===
+caso_base   réplica 5 semana 00: costo 2,585,325; servicio 93.7%; 0 s; calidad None/True
+caso_base   réplica 5 semana 01: costo 2,631,415; servicio 93.2%; 0 s; calidad None/True
+caso_base   réplica 5 semana 02: costo 2,735,775; servicio 92.5%; 0 s; calidad None/True
+caso_base   réplica 5 semana 03: costo 2,686,355; servicio 92.7%; 0 s; calidad None/True
+caso_base   réplica 5 semana 04: costo 2,595,435; servicio 93.9%; 0 s; calidad None/True
+caso_base   réplica 5 semana 05: costo 2,876,995; servicio 91.0%; 0 s; calidad None/True
+caso_base   réplica 5 semana 06: costo 2,780,655; servicio 91.9%; 0 s; calidad None/True
+caso_base   réplica 5 semana 07: costo 2,704,955; servicio 92.4%; 0 s; calidad None/True
+caso_base   réplica 5 semana 08: costo 2,764,655; servicio 92.0%; 0 s; calidad None/True
+caso_base   réplica 5 semana 09: costo 2,996,435; servicio 90.0%; 0 s; calidad None/True
+caso_base   réplica 5 semana 10: costo 2,831,775; servicio 91.4%; 0 s; calidad None/True
+caso_base   réplica 5 semana 11: costo 3,048,455; servicio 89.6%; 0 s; calidad None/True
+caso_base   réplica 5 semana 12: costo 2,688,695; servicio 92.5%; 0 s; calidad None/True
+caso_base   réplica 5 semana 13: costo 3,015,855; servicio 90.1%; 0 s; calidad None/True
+caso_base   réplica 5 semana 14: costo 2,790,615; servicio 91.6%; 0 s; calidad None/True
+caso_base   réplica 5 semana 15: costo 2,621,875; servicio 93.5%; 0 s; calidad None/True
+caso_base   réplica 5 semana 16: costo 2,785,495; servicio 92.1%; 0 s; calidad None/True
+caso_base   réplica 5 semana 17: costo 2,628,075; servicio 93.8%; 0 s; calidad None/True
+caso_base   réplica 5 semana 18: costo 2,725,035; servicio 92.3%; 0 s; calidad None/True
+caso_base   réplica 5 semana 19: costo 2,690,235; servicio 92.8%; 0 s; calidad None/True
+caso_base   réplica 5 semana 20: costo 2,727,215; servicio 92.2%; 0 s; calidad None/True
+caso_base   réplica 5 semana 21: costo 2,769,435; servicio 91.6%; 0 s; calidad None/True
+caso_base   réplica 5 semana 22: costo 2,433,515; servicio 95.0%; 0 s; calidad None/True
+caso_base   réplica 5 semana 23: costo 2,735,875; servicio 92.1%; 0 s; calidad None/True
+caso_base   réplica 5 semana 24: costo 2,744,055; servicio 92.1%; 0 s; calidad None/True
+caso_base   réplica 5 semana 25: costo 2,756,675; servicio 92.2%; 0 s; calidad None/True
+caso_base   réplica 5 semana 26: costo 2,902,555; servicio 90.8%; 0 s; calidad None/True
+caso_base   réplica 5 semana 27: costo 2,712,575; servicio 92.4%; 0 s; calidad None/True
+caso_base   réplica 5 semana 28: costo 2,628,655; servicio 93.8%; 0 s; calidad None/True
+caso_base   réplica 5 semana 29: costo 2,777,315; servicio 89.8%; 0 s; calidad None/True
+caso_base   réplica 5 semana 30: costo 2,713,315; servicio 92.1%; 0 s; calidad None/True
+caso_base   réplica 5 semana 31: costo 2,841,935; servicio 90.4%; 0 s; calidad None/True
+caso_base   réplica 5 semana 32: costo 2,533,025; servicio 93.8%; 0 s; calidad None/True
+caso_base   réplica 5 semana 33: costo 2,896,795; servicio 90.8%; 0 s; calidad None/True
+caso_base   réplica 5 semana 34: costo 2,702,695; servicio 92.2%; 0 s; calidad None/True
+caso_base   réplica 5 semana 35: costo 2,660,535; servicio 92.7%; 0 s; calidad None/True
+caso_base   réplica 5 semana 36: costo 2,606,075; servicio 92.4%; 0 s; calidad None/True
+caso_base   réplica 5 semana 37: costo 2,554,845; servicio 92.1%; 0 s; calidad None/True
+caso_base   réplica 5 semana 38: costo 2,553,695; servicio 92.9%; 0 s; calidad None/True
+caso_base   réplica 5 semana 39: costo 2,850,355; servicio 91.4%; 0 s; calidad None/True
+caso_base   réplica 5 semana 40: costo 2,746,945; servicio 91.4%; 0 s; calidad None/True
+caso_base   réplica 5 semana 41: costo 2,638,645; servicio 91.1%; 0 s; calidad None/True
+caso_base   réplica 5 semana 42: costo 2,674,485; servicio 93.4%; 0 s; calidad None/True
+caso_base   réplica 5 semana 43: costo 2,555,675; servicio 93.5%; 0 s; calidad None/True
+caso_base   réplica 5 semana 44: costo 2,783,115; servicio 92.4%; 0 s; calidad None/True
+caso_base   réplica 5 semana 45: costo 2,634,305; servicio 91.3%; 0 s; calidad None/True
+caso_base   réplica 5 semana 46: costo 2,813,515; servicio 90.9%; 0 s; calidad None/True
+caso_base   réplica 5 semana 47: costo 2,723,655; servicio 92.1%; 0 s; calidad None/True
+caso_base   réplica 5 semana 48: costo 2,490,195; servicio 94.7%; 0 s; calidad None/True
+caso_base   réplica 5 semana 49: costo 2,562,615; servicio 93.7%; 0 s; calidad None/True
+caso_base   réplica 5 semana 50: costo 2,464,265; servicio 94.3%; 0 s; calidad None/True
+caso_base   réplica 5 semana 51: costo 2,630,005; servicio 92.0%; 0 s; calidad None/True
+metodologia réplica 5 semana 00: costo 2,238,476; servicio 98.0%; 21 s; calidad True/True
+metodologia réplica 5 semana 01: costo 2,183,403; servicio 98.0%; 21 s; calidad True/True
+metodologia réplica 5 semana 02: costo 2,240,463; servicio 99.1%; 22 s; calidad True/True
+metodologia réplica 5 semana 03: costo 2,188,106; servicio 98.3%; 21 s; calidad True/True
+metodologia réplica 5 semana 04: costo 2,287,636; servicio 99.2%; 39 s; calidad True/True
+metodologia réplica 5 semana 05: costo 2,260,416; servicio 97.4%; 23 s; calidad True/True
+metodologia réplica 5 semana 06: costo 2,272,773; servicio 98.1%; 20 s; calidad True/True
+metodologia réplica 5 semana 07: costo 2,130,433; servicio 98.6%; 23 s; calidad True/True
+metodologia réplica 5 semana 08: costo 2,265,903; servicio 98.2%; 22 s; calidad True/True
+metodologia réplica 5 semana 09: costo 2,078,676; servicio 96.4%; 22 s; calidad True/True
+metodologia réplica 5 semana 10: costo 2,048,079; servicio 98.4%; 17 s; calidad True/True
+metodologia réplica 5 semana 11: costo 2,286,953; servicio 96.8%; 20 s; calidad True/True
+metodologia réplica 5 semana 12: costo 2,114,036; servicio 98.6%; 19 s; calidad True/True
+metodologia réplica 5 semana 13: costo 2,283,896; servicio 96.6%; 17 s; calidad True/True
+metodologia réplica 5 semana 14: costo 2,130,436; servicio 97.5%; 16 s; calidad True/True
+metodologia réplica 5 semana 15: costo 2,193,753; servicio 98.9%; 19 s; calidad True/True
+metodologia réplica 5 semana 16: costo 2,145,949; servicio 98.6%; 15 s; calidad True/True
+metodologia réplica 5 semana 17: costo 2,324,646; servicio 99.1%; 18 s; calidad True/True
+metodologia réplica 5 semana 18: costo 2,209,473; servicio 98.0%; 22 s; calidad True/True
+metodologia réplica 5 semana 19: costo 2,262,556; servicio 97.9%; 20 s; calidad True/True
+metodologia réplica 5 semana 20: costo 2,103,133; servicio 98.8%; 17 s; calidad True/True
+metodologia réplica 5 semana 21: costo 2,017,479; servicio 97.7%; 22 s; calidad True/True
+metodologia réplica 5 semana 22: costo 2,251,636; servicio 99.0%; 23 s; calidad True/True
+metodologia réplica 5 semana 23: costo 2,129,726; servicio 97.4%; 24 s; calidad True/True
+metodologia réplica 5 semana 24: costo 2,292,273; servicio 97.2%; 27 s; calidad True/True
+metodologia réplica 5 semana 25: costo 2,110,016; servicio 98.1%; 33 s; calidad True/True
+metodologia réplica 5 semana 26: costo 2,181,938; servicio 97.3%; 48 s; calidad True/True
+metodologia réplica 5 semana 27: costo 2,192,929; servicio 98.5%; 47 s; calidad True/True
+metodologia réplica 5 semana 28: costo 2,329,822; servicio 99.3%; 45 s; calidad True/True
+metodologia réplica 5 semana 29: costo 2,426,064; servicio 93.1%; 72 s; calidad True/True
+metodologia réplica 5 semana 30: costo 1,996,092; servicio 98.1%; 54 s; calidad True/True
+metodologia réplica 5 semana 31: costo 2,037,256; servicio 95.5%; 61 s; calidad True/True
+metodologia réplica 5 semana 32: costo 2,164,419; servicio 98.2%; 135 s; calidad True/True
+metodologia réplica 5 semana 33: costo 2,003,752; servicio 96.8%; 159 s; calidad True/True
+metodologia réplica 5 semana 34: costo 2,227,156; servicio 96.0%; 156 s; calidad True/True
+metodologia réplica 5 semana 35: costo 2,329,621; servicio 98.0%; 110 s; calidad True/True
+metodologia réplica 5 semana 36: costo 2,202,849; servicio 98.0%; 130 s; calidad True/True
+metodologia réplica 5 semana 37: costo 1,998,648; servicio 97.9%; 145 s; calidad True/True
+metodologia réplica 5 semana 38: costo 2,035,418; servicio 94.2%; 157 s; calidad True/True
+metodologia réplica 5 semana 39: costo 2,413,899; servicio 97.8%; 179 s; calidad True/True
+metodologia réplica 5 semana 40: costo 2,063,821; servicio 97.2%; 196 s; calidad True/True
+metodologia réplica 5 semana 41: costo 2,355,748; servicio 91.7%; 156 s; calidad True/True
+metodologia réplica 5 semana 42: costo 2,338,843; servicio 98.9%; 82 s; calidad True/True
+metodologia réplica 5 semana 43: costo 2,088,614; servicio 98.0%; 247 s; calidad True/True
+metodologia réplica 5 semana 44: costo 2,282,408; servicio 98.3%; 83 s; calidad True/True
+metodologia réplica 5 semana 45: costo 2,260,935; servicio 96.7%; 144 s; calidad True/True
+metodologia réplica 5 semana 46: costo 2,114,135; servicio 94.6%; 218 s; calidad True/True
+metodologia réplica 5 semana 47: costo 2,151,424; servicio 97.4%; 128 s; calidad True/True
+metodologia réplica 5 semana 48: costo 2,252,672; servicio 98.5%; 53 s; calidad True/True
+metodologia réplica 5 semana 49: costo 2,216,186; servicio 99.4%; 162 s; calidad True/True
+metodologia réplica 5 semana 50: costo 2,015,689; servicio 99.3%; 130 s; calidad True/True
+metodologia réplica 5 semana 51: costo 2,129,026; servicio 96.2%; 76 s; calidad True/True
+ replica         origen  costo_caso_base  servicio_caso_base  peor_caso_base  sjm_caso_base  costo_metodologia  servicio_metodologia  peor_metodologia  sjm_metodologia  metodologia_en_tolerancia  ahorro  ventaja_servicio_puntos
+       0 paso 2 (Elisa)     2713514.3577              0.9208          0.7629         0.9907       2147791.3202                0.9745            0.9365           0.9899                         52  0.2085                   5.3675
+       1 paso 2 (Elisa)     2727380.7038              0.9218          0.7518         0.9876       2173454.3087                0.9783            0.9507           0.9849                         52  0.2031                   5.6476
+       5          nueva     2711589.3577              0.9222          0.7685         0.9898       2189609.4163                0.9758            0.9552           0.9891                         52  0.1925                   5.3599
+                         replicas          mean         std           min           max
+costo_caso_base                 3  2.717495e+06   8615.3719  2.711589e+06  2.727381e+06
+costo_metodologia               3  2.170285e+06  21088.4236  2.147791e+06  2.189609e+06
+ahorro                          3  2.014000e-01      0.0081  1.925000e-01  2.085000e-01
+servicio_caso_base              3  9.216000e-01      0.0007  9.208000e-01  9.222000e-01
+servicio_metodologia            3  9.762000e-01      0.0019  9.745000e-01  9.783000e-01
+ventaja_servicio_puntos         3  5.458300e+00      0.1640  5.359900e+00  5.647600e+00
+peor_metodologia                3  9.475000e-01      0.0097  9.365000e-01  9.552000e-01
+peor_caso_base                  3  7.610000e-01      0.0085  7.518000e-01  7.685000e-01
+sjm_metodologia                 3  9.880000e-01      0.0027  9.849000e-01  9.899000e-01
+=== réplica 6 Tue Nov 17 01:14:42 -03 2026 ===
+caso_base   réplica 6 semana 00: costo 2,704,335; servicio 92.5%; 0 s; calidad None/True
+caso_base   réplica 6 semana 01: costo 2,728,675; servicio 92.6%; 0 s; calidad None/True
+caso_base   réplica 6 semana 02: costo 2,894,095; servicio 91.0%; 0 s; calidad None/True
+caso_base   réplica 6 semana 03: costo 3,114,395; servicio 88.8%; 0 s; calidad None/True
+caso_base   réplica 6 semana 04: costo 2,577,865; servicio 93.7%; 0 s; calidad None/True
+caso_base   réplica 6 semana 05: costo 2,806,595; servicio 91.3%; 0 s; calidad None/True
+caso_base   réplica 6 semana 06: costo 2,782,215; servicio 91.8%; 0 s; calidad None/True
+caso_base   réplica 6 semana 07: costo 2,739,635; servicio 92.0%; 0 s; calidad None/True
+caso_base   réplica 6 semana 08: costo 2,867,495; servicio 91.2%; 0 s; calidad None/True
+caso_base   réplica 6 semana 09: costo 2,766,395; servicio 92.1%; 0 s; calidad None/True
+caso_base   réplica 6 semana 10: costo 2,474,595; servicio 94.6%; 0 s; calidad None/True
+caso_base   réplica 6 semana 11: costo 2,928,035; servicio 90.4%; 0 s; calidad None/True
+caso_base   réplica 6 semana 12: costo 2,747,655; servicio 92.5%; 0 s; calidad None/True
+caso_base   réplica 6 semana 13: costo 2,822,615; servicio 91.8%; 0 s; calidad None/True
+caso_base   réplica 6 semana 14: costo 2,976,575; servicio 90.2%; 0 s; calidad None/True
+caso_base   réplica 6 semana 15: costo 2,748,435; servicio 92.5%; 0 s; calidad None/True
+caso_base   réplica 6 semana 16: costo 2,534,935; servicio 93.6%; 0 s; calidad None/True
+caso_base   réplica 6 semana 17: costo 3,109,895; servicio 88.9%; 0 s; calidad None/True
+caso_base   réplica 6 semana 18: costo 2,762,415; servicio 92.0%; 0 s; calidad None/True
+caso_base   réplica 6 semana 19: costo 2,886,215; servicio 91.1%; 0 s; calidad None/True
+caso_base   réplica 6 semana 20: costo 2,775,415; servicio 92.3%; 0 s; calidad None/True
+caso_base   réplica 6 semana 21: costo 2,638,215; servicio 93.2%; 0 s; calidad None/True
+caso_base   réplica 6 semana 22: costo 2,678,035; servicio 92.7%; 0 s; calidad None/True
+caso_base   réplica 6 semana 23: costo 2,695,655; servicio 92.5%; 0 s; calidad None/True
+caso_base   réplica 6 semana 24: costo 2,751,255; servicio 92.4%; 0 s; calidad None/True
+caso_base   réplica 6 semana 25: costo 2,751,035; servicio 91.8%; 0 s; calidad None/True
+caso_base   réplica 6 semana 26: costo 2,687,175; servicio 92.5%; 0 s; calidad None/True
+caso_base   réplica 6 semana 27: costo 2,657,625; servicio 92.5%; 0 s; calidad None/True
+caso_base   réplica 6 semana 28: costo 2,705,345; servicio 92.3%; 0 s; calidad None/True
+caso_base   réplica 6 semana 29: costo 2,612,545; servicio 92.3%; 0 s; calidad None/True
+caso_base   réplica 6 semana 30: costo 2,803,415; servicio 91.1%; 0 s; calidad None/True
+caso_base   réplica 6 semana 31: costo 2,647,425; servicio 93.0%; 0 s; calidad None/True
+caso_base   réplica 6 semana 32: costo 2,353,305; servicio 93.8%; 0 s; calidad None/True
+caso_base   réplica 6 semana 33: costo 2,659,985; servicio 92.5%; 0 s; calidad None/True
+caso_base   réplica 6 semana 34: costo 2,491,385; servicio 92.8%; 0 s; calidad None/True
+caso_base   réplica 6 semana 35: costo 2,674,795; servicio 92.4%; 0 s; calidad None/True
+caso_base   réplica 6 semana 36: costo 2,671,345; servicio 91.5%; 0 s; calidad None/True
+caso_base   réplica 6 semana 37: costo 2,586,055; servicio 92.8%; 0 s; calidad None/True
+caso_base   réplica 6 semana 38: costo 2,670,005; servicio 92.0%; 0 s; calidad None/True
+caso_base   réplica 6 semana 39: costo 2,669,345; servicio 91.1%; 0 s; calidad None/True
+caso_base   réplica 6 semana 40: costo 2,908,175; servicio 89.7%; 0 s; calidad None/True
+caso_base   réplica 6 semana 41: costo 2,548,255; servicio 93.6%; 0 s; calidad None/True
+caso_base   réplica 6 semana 42: costo 2,687,945; servicio 89.5%; 0 s; calidad None/True
+caso_base   réplica 6 semana 43: costo 2,581,275; servicio 90.3%; 0 s; calidad None/True
+caso_base   réplica 6 semana 44: costo 2,668,095; servicio 92.7%; 0 s; calidad None/True
+caso_base   réplica 6 semana 45: costo 2,636,405; servicio 93.1%; 0 s; calidad None/True
+caso_base   réplica 6 semana 46: costo 2,882,105; servicio 90.9%; 0 s; calidad None/True
+caso_base   réplica 6 semana 47: costo 2,833,155; servicio 91.1%; 0 s; calidad None/True
+caso_base   réplica 6 semana 48: costo 2,727,355; servicio 92.0%; 0 s; calidad None/True
+caso_base   réplica 6 semana 49: costo 2,529,895; servicio 94.0%; 0 s; calidad None/True
+caso_base   réplica 6 semana 50: costo 2,628,615; servicio 92.9%; 0 s; calidad None/True
+caso_base   réplica 6 semana 51: costo 2,647,735; servicio 93.1%; 0 s; calidad None/True
+metodologia réplica 6 semana 00: costo 2,291,803; servicio 97.8%; 49 s; calidad True/True
+metodologia réplica 6 semana 01: costo 2,234,633; servicio 98.7%; 30 s; calidad True/True
+metodologia réplica 6 semana 02: costo 2,229,116; servicio 98.2%; 34 s; calidad True/True
+metodologia réplica 6 semana 03: costo 2,439,133; servicio 93.9%; 32 s; calidad True/True
+metodologia réplica 6 semana 04: costo 2,110,216; servicio 97.9%; 36 s; calidad True/True
+metodologia réplica 6 semana 05: costo 2,209,593; servicio 96.7%; 25 s; calidad True/True
+metodologia réplica 6 semana 06: costo 2,178,446; servicio 98.7%; 26 s; calidad True/True
+metodologia réplica 6 semana 07: costo 2,277,239; servicio 96.4%; 28 s; calidad True/True
+metodologia réplica 6 semana 08: costo 2,191,206; servicio 97.9%; 27 s; calidad True/True
+metodologia réplica 6 semana 09: costo 2,175,236; servicio 98.6%; 31 s; calidad True/True
+metodologia réplica 6 semana 10: costo 2,293,933; servicio 98.5%; 20 s; calidad True/True
+metodologia réplica 6 semana 11: costo 2,119,476; servicio 97.2%; 22 s; calidad True/True
+metodologia réplica 6 semana 12: costo 2,215,753; servicio 98.8%; 24 s; calidad True/True
+metodologia réplica 6 semana 13: costo 2,254,419; servicio 98.2%; 26 s; calidad True/True
+metodologia réplica 6 semana 14: costo 2,184,956; servicio 97.0%; 25 s; calidad True/True
+metodologia réplica 6 semana 15: costo 2,245,259; servicio 98.0%; 25 s; calidad True/True
+metodologia réplica 6 semana 16: costo 2,094,306; servicio 98.7%; 22 s; calidad True/True
+metodologia réplica 6 semana 17: costo 2,226,836; servicio 96.1%; 22 s; calidad True/True
+metodologia réplica 6 semana 18: costo 2,258,993; servicio 97.0%; 30 s; calidad True/True
+metodologia réplica 6 semana 19: costo 2,291,176; servicio 98.2%; 23 s; calidad True/True
+metodologia réplica 6 semana 20: costo 2,325,546; servicio 98.1%; 25 s; calidad True/True
+metodologia réplica 6 semana 21: costo 2,079,923; servicio 99.3%; 40 s; calidad True/True
+metodologia réplica 6 semana 22: costo 2,185,033; servicio 98.6%; 29 s; calidad True/True
+metodologia réplica 6 semana 23: costo 2,209,676; servicio 98.4%; 71 s; calidad True/True
+metodologia réplica 6 semana 24: costo 2,272,273; servicio 98.4%; 25 s; calidad True/True
+metodologia réplica 6 semana 25: costo 2,164,276; servicio 97.8%; 29 s; calidad True/True
+metodologia réplica 6 semana 26: costo 2,075,256; servicio 97.8%; 35 s; calidad True/True
+metodologia réplica 6 semana 27: costo 2,174,136; servicio 98.7%; 136 s; calidad True/True
+metodologia réplica 6 semana 28: costo 2,124,659; servicio 98.3%; 118 s; calidad True/True
+metodologia réplica 6 semana 29: costo 2,173,569; servicio 94.6%; 57 s; calidad True/True
+metodologia réplica 6 semana 30: costo 2,363,713; servicio 94.8%; 51 s; calidad True/True
+metodologia réplica 6 semana 31: costo 2,203,769; servicio 98.4%; 145 s; calidad True/True
+metodologia réplica 6 semana 32: costo 1,902,058; servicio 96.9%; 131 s; calidad True/True
+metodologia réplica 6 semana 33: costo 2,247,375; servicio 96.6%; 61 s; calidad True/True
+metodologia réplica 6 semana 34: costo 2,008,279; servicio 97.4%; 209 s; calidad True/True
+metodologia réplica 6 semana 35: costo 2,110,682; servicio 97.6%; 182 s; calidad True/True
+metodologia réplica 6 semana 36: costo 2,156,286; servicio 96.0%; 181 s; calidad True/True
+metodologia réplica 6 semana 37: costo 2,109,879; servicio 97.2%; 162 s; calidad True/True
+metodologia réplica 6 semana 38: costo 2,205,216; servicio 97.8%; 204 s; calidad True/True
+metodologia réplica 6 semana 39: costo 1,977,996; servicio 96.4%; 181 s; calidad True/True
+metodologia réplica 6 semana 40: costo 2,205,182; servicio 91.9%; 166 s; calidad True/True
+metodologia réplica 6 semana 41: costo 2,238,962; servicio 97.9%; 137 s; calidad True/True
+metodologia réplica 6 semana 42: costo 2,263,780; servicio 91.9%; 188 s; calidad True/True
+metodologia réplica 6 semana 43: costo 2,149,056; servicio 90.9%; 103 s; calidad True/True
+metodologia réplica 6 semana 44: costo 2,263,806; servicio 97.1%; 54 s; calidad True/True
+metodologia réplica 6 semana 45: costo 2,139,139; servicio 97.0%; 79 s; calidad True/True
+metodologia réplica 6 semana 46: costo 2,104,229; servicio 96.8%; 159 s; calidad True/True
+metodologia réplica 6 semana 47: costo 1,988,789; servicio 97.0%; 96 s; calidad True/True
+metodologia réplica 6 semana 48: costo 2,053,839; servicio 98.2%; 85 s; calidad True/True
+metodologia réplica 6 semana 49: costo 2,081,583; servicio 99.5%; 127 s; calidad True/True
+metodologia réplica 6 semana 50: costo 2,197,186; servicio 98.5%; 107 s; calidad True/True
+metodologia réplica 6 semana 51: costo 2,221,189; servicio 98.9%; 114 s; calidad True/True
+ replica         origen  costo_caso_base  servicio_caso_base  peor_caso_base  sjm_caso_base  costo_metodologia  servicio_metodologia  peor_metodologia  sjm_metodologia  metodologia_en_tolerancia  ahorro  ventaja_servicio_puntos
+       0 paso 2 (Elisa)     2713514.3577              0.9208          0.7629         0.9907       2147791.3202                0.9745            0.9365           0.9899                         52  0.2085                   5.3675
+       1 paso 2 (Elisa)     2727380.7038              0.9218          0.7518         0.9876       2173454.3087                0.9783            0.9507           0.9849                         52  0.2031                   5.6476
+       5          nueva     2711589.3577              0.9222          0.7685         0.9898       2189609.4163                0.9758            0.9552           0.9891                         52  0.1925                   5.3599
+       6          nueva     2719834.9346              0.9200          0.7678         0.9868       2182655.0279                0.9725            0.9460           0.9875                         52  0.1975                   5.2441
+                         replicas          mean         std           min           max
+costo_caso_base                 4  2.718080e+06   7131.0685  2.711589e+06  2.727381e+06
+costo_metodologia               4  2.173378e+06  18295.7748  2.147791e+06  2.189609e+06
+ahorro                          4  2.004000e-01      0.0069  1.925000e-01  2.085000e-01
+servicio_caso_base              4  9.212000e-01      0.0010  9.200000e-01  9.222000e-01
+servicio_metodologia            4  9.753000e-01      0.0024  9.725000e-01  9.783000e-01
+ventaja_servicio_puntos         4  5.404800e+00      0.1714  5.244100e+00  5.647600e+00
+peor_metodologia                4  9.471000e-01      0.0080  9.365000e-01  9.552000e-01
+peor_caso_base                  4  7.627000e-01      0.0077  7.518000e-01  7.685000e-01
+sjm_metodologia                 4  9.879000e-01      0.0022  9.849000e-01  9.899000e-01
+=== réplica 7 Tue Nov 17 02:22:06 -03 2026 ===
+caso_base   réplica 7 semana 00: costo 2,586,195; servicio 93.5%; 0 s; calidad None/True
+caso_base   réplica 7 semana 01: costo 2,655,255; servicio 93.0%; 0 s; calidad None/True
+caso_base   réplica 7 semana 02: costo 2,661,475; servicio 92.6%; 0 s; calidad None/True
+caso_base   réplica 7 semana 03: costo 2,837,875; servicio 91.2%; 0 s; calidad None/True
+caso_base   réplica 7 semana 04: costo 2,730,595; servicio 92.4%; 0 s; calidad None/True
+caso_base   réplica 7 semana 05: costo 2,767,175; servicio 92.0%; 0 s; calidad None/True
+caso_base   réplica 7 semana 06: costo 2,921,575; servicio 90.6%; 0 s; calidad None/True
+caso_base   réplica 7 semana 07: costo 2,769,015; servicio 92.1%; 0 s; calidad None/True
+caso_base   réplica 7 semana 08: costo 2,853,335; servicio 91.0%; 0 s; calidad None/True
+caso_base   réplica 7 semana 09: costo 2,736,475; servicio 92.2%; 0 s; calidad None/True
+caso_base   réplica 7 semana 10: costo 2,528,735; servicio 94.5%; 0 s; calidad None/True
+caso_base   réplica 7 semana 11: costo 2,820,235; servicio 91.1%; 0 s; calidad None/True
+caso_base   réplica 7 semana 12: costo 2,900,395; servicio 90.3%; 0 s; calidad None/True
+caso_base   réplica 7 semana 13: costo 2,746,295; servicio 92.5%; 0 s; calidad None/True
+caso_base   réplica 7 semana 14: costo 2,736,015; servicio 91.8%; 0 s; calidad None/True
+caso_base   réplica 7 semana 15: costo 2,745,135; servicio 91.9%; 0 s; calidad None/True
+caso_base   réplica 7 semana 16: costo 2,730,635; servicio 92.3%; 0 s; calidad None/True
+caso_base   réplica 7 semana 17: costo 2,710,975; servicio 92.5%; 0 s; calidad None/True
+caso_base   réplica 7 semana 18: costo 2,769,595; servicio 92.2%; 0 s; calidad None/True
+caso_base   réplica 7 semana 19: costo 2,581,935; servicio 93.9%; 0 s; calidad None/True
+caso_base   réplica 7 semana 20: costo 2,909,495; servicio 91.1%; 0 s; calidad None/True
+caso_base   réplica 7 semana 21: costo 2,838,815; servicio 91.7%; 0 s; calidad None/True
+caso_base   réplica 7 semana 22: costo 2,689,215; servicio 93.0%; 0 s; calidad None/True
+caso_base   réplica 7 semana 23: costo 2,783,055; servicio 91.8%; 0 s; calidad None/True
+caso_base   réplica 7 semana 24: costo 2,601,655; servicio 93.8%; 0 s; calidad None/True
+caso_base   réplica 7 semana 25: costo 2,521,195; servicio 94.4%; 0 s; calidad None/True
+caso_base   réplica 7 semana 26: costo 2,855,165; servicio 90.3%; 0 s; calidad None/True
+caso_base   réplica 7 semana 27: costo 2,699,675; servicio 92.1%; 0 s; calidad None/True
+caso_base   réplica 7 semana 28: costo 2,623,395; servicio 93.6%; 0 s; calidad None/True
+caso_base   réplica 7 semana 29: costo 2,797,505; servicio 91.5%; 0 s; calidad None/True
+caso_base   réplica 7 semana 30: costo 2,601,055; servicio 93.4%; 0 s; calidad None/True
+caso_base   réplica 7 semana 31: costo 2,548,065; servicio 93.4%; 0 s; calidad None/True
+caso_base   réplica 7 semana 32: costo 2,848,295; servicio 91.3%; 0 s; calidad None/True
+caso_base   réplica 7 semana 33: costo 2,614,515; servicio 93.4%; 0 s; calidad None/True
+caso_base   réplica 7 semana 34: costo 2,555,835; servicio 92.8%; 0 s; calidad None/True
+caso_base   réplica 7 semana 35: costo 2,536,625; servicio 92.6%; 0 s; calidad None/True
+caso_base   réplica 7 semana 36: costo 2,720,935; servicio 91.0%; 0 s; calidad None/True
+caso_base   réplica 7 semana 37: costo 2,651,855; servicio 93.1%; 0 s; calidad None/True
+caso_base   réplica 7 semana 38: costo 2,930,165; servicio 89.6%; 0 s; calidad None/True
+caso_base   réplica 7 semana 39: costo 2,574,135; servicio 94.3%; 0 s; calidad None/True
+caso_base   réplica 7 semana 40: costo 2,602,355; servicio 93.3%; 0 s; calidad None/True
+caso_base   réplica 7 semana 41: costo 2,704,555; servicio 90.9%; 0 s; calidad None/True
+caso_base   réplica 7 semana 42: costo 2,726,025; servicio 90.2%; 0 s; calidad None/True
+caso_base   réplica 7 semana 43: costo 2,396,425; servicio 94.6%; 0 s; calidad None/True
+caso_base   réplica 7 semana 44: costo 2,457,875; servicio 94.5%; 0 s; calidad None/True
+caso_base   réplica 7 semana 45: costo 2,674,515; servicio 92.6%; 0 s; calidad None/True
+caso_base   réplica 7 semana 46: costo 2,914,055; servicio 90.3%; 0 s; calidad None/True
+caso_base   réplica 7 semana 47: costo 2,657,215; servicio 92.8%; 0 s; calidad None/True
+caso_base   réplica 7 semana 48: costo 2,843,975; servicio 91.4%; 0 s; calidad None/True
+caso_base   réplica 7 semana 49: costo 2,670,635; servicio 93.0%; 0 s; calidad None/True
+caso_base   réplica 7 semana 50: costo 2,576,035; servicio 94.0%; 0 s; calidad None/True
+caso_base   réplica 7 semana 51: costo 2,855,015; servicio 91.2%; 0 s; calidad None/True
+metodologia réplica 7 semana 00: costo 2,117,693; servicio 99.8%; 64 s; calidad True/True
+metodologia réplica 7 semana 01: costo 2,202,033; servicio 98.6%; 37 s; calidad True/True
+metodologia réplica 7 semana 02: costo 2,057,616; servicio 97.7%; 34 s; calidad True/True
+metodologia réplica 7 semana 03: costo 2,023,236; servicio 98.2%; 53 s; calidad True/True
+metodologia réplica 7 semana 04: costo 2,182,343; servicio 98.3%; 35 s; calidad True/True
+metodologia réplica 7 semana 05: costo 2,170,363; servicio 98.5%; 29 s; calidad True/True
+metodologia réplica 7 semana 06: costo 2,229,416; servicio 97.3%; 31 s; calidad True/True
+metodologia réplica 7 semana 07: costo 2,005,056; servicio 99.0%; 22 s; calidad True/True
+metodologia réplica 7 semana 08: costo 2,142,216; servicio 97.3%; 30 s; calidad True/True
+metodologia réplica 7 semana 09: costo 2,122,473; servicio 98.6%; 23 s; calidad True/True
+metodologia réplica 7 semana 10: costo 2,224,949; servicio 98.4%; 22 s; calidad True/True
+metodologia réplica 7 semana 11: costo 2,152,836; servicio 96.6%; 28 s; calidad True/True
+metodologia réplica 7 semana 12: costo 2,014,433; servicio 96.9%; 24 s; calidad True/True
+metodologia réplica 7 semana 13: costo 2,050,119; servicio 99.1%; 19 s; calidad True/True
+metodologia réplica 7 semana 14: costo 2,000,253; servicio 97.5%; 26 s; calidad True/True
+metodologia réplica 7 semana 15: costo 2,012,939; servicio 98.6%; 21 s; calidad True/True
+metodologia réplica 7 semana 16: costo 2,225,036; servicio 97.4%; 25 s; calidad True/True
+metodologia réplica 7 semana 17: costo 2,146,236; servicio 99.0%; 22 s; calidad True/True
+metodologia réplica 7 semana 18: costo 2,280,553; servicio 98.6%; 25 s; calidad True/True
+metodologia réplica 7 semana 19: costo 2,203,536; servicio 99.6%; 31 s; calidad True/True
+metodologia réplica 7 semana 20: costo 2,178,003; servicio 97.8%; 29 s; calidad True/True
+metodologia réplica 7 semana 21: costo 2,029,603; servicio 98.8%; 22 s; calidad True/True
+metodologia réplica 7 semana 22: costo 2,207,756; servicio 98.6%; 37 s; calidad True/True
+metodologia réplica 7 semana 23: costo 2,255,716; servicio 97.1%; 89 s; calidad True/True
+metodologia réplica 7 semana 24: costo 2,272,596; servicio 99.0%; 26 s; calidad True/True
+metodologia réplica 7 semana 25: costo 2,251,536; servicio 99.3%; 25 s; calidad True/True
+metodologia réplica 7 semana 26: costo 2,168,975; servicio 97.9%; 137 s; calidad True/True
+metodologia réplica 7 semana 27: costo 2,203,499; servicio 98.3%; 46 s; calidad True/True
+metodologia réplica 7 semana 28: costo 2,239,999; servicio 98.9%; 57 s; calidad True/True
+metodologia réplica 7 semana 29: costo 2,126,006; servicio 97.3%; 57 s; calidad True/True
+metodologia réplica 7 semana 30: costo 2,158,696; servicio 96.7%; 89 s; calidad True/True
+metodologia réplica 7 semana 31: costo 2,090,604; servicio 98.0%; 126 s; calidad True/True
+metodologia réplica 7 semana 32: costo 2,138,018; servicio 98.5%; 88 s; calidad True/True
+metodologia réplica 7 semana 33: costo 2,047,442; servicio 98.9%; 190 s; calidad True/True
+metodologia réplica 7 semana 34: costo 2,045,395; servicio 95.1%; 127 s; calidad True/True
+metodologia réplica 7 semana 35: costo 2,092,392; servicio 94.5%; 166 s; calidad True/True
+metodologia réplica 7 semana 36: costo 2,270,759; servicio 94.8%; 236 s; calidad True/True
+metodologia réplica 7 semana 37: costo 2,340,086; servicio 98.7%; 134 s; calidad True/True
+metodologia réplica 7 semana 38: costo 2,124,521; servicio 95.4%; 170 s; calidad True/True
+metodologia réplica 7 semana 39: costo 2,443,642; servicio 98.4%; 125 s; calidad True/True
+metodologia réplica 7 semana 40: costo 2,159,018; servicio 97.8%; 166 s; calidad True/True
+metodologia réplica 7 semana 41: costo 2,179,112; servicio 92.9%; 244 s; calidad True/True
+metodologia réplica 7 semana 42: costo 2,237,973; servicio 92.4%; 145 s; calidad True/True
+metodologia réplica 7 semana 43: costo 2,068,552; servicio 96.7%; 218 s; calidad True/True
+metodologia réplica 7 semana 44: costo 2,158,548; servicio 99.0%; 292 s; calidad True/True
+metodologia réplica 7 semana 45: costo 2,316,772; servicio 98.0%; 124 s; calidad True/True
+metodologia réplica 7 semana 46: costo 2,160,018; servicio 96.3%; 81 s; calidad True/True
+metodologia réplica 7 semana 47: costo 2,226,749; servicio 97.7%; 171 s; calidad True/True
+metodologia réplica 7 semana 48: costo 2,208,116; servicio 96.6%; 117 s; calidad True/True
+metodologia réplica 7 semana 49: costo 2,203,128; servicio 98.5%; 129 s; calidad True/True
+metodologia réplica 7 semana 50: costo 2,274,006; servicio 99.4%; 61 s; calidad True/True
+metodologia réplica 7 semana 51: costo 2,114,765; servicio 97.2%; 171 s; calidad True/True
+ replica         origen  costo_caso_base  servicio_caso_base  peor_caso_base  sjm_caso_base  costo_metodologia  servicio_metodologia  peor_metodologia  sjm_metodologia  metodologia_en_tolerancia  ahorro  ventaja_servicio_puntos
+       0 paso 2 (Elisa)     2713514.3577              0.9208          0.7629         0.9907       2147791.3202                0.9745            0.9365           0.9899                         52  0.2085                   5.3675
+       1 paso 2 (Elisa)     2727380.7038              0.9218          0.7518         0.9876       2173454.3087                0.9783            0.9507           0.9849                         52  0.2031                   5.6476
+       5          nueva     2711589.3577              0.9222          0.7685         0.9898       2189609.4163                0.9758            0.9552           0.9891                         52  0.1925                   5.3599
+       6          nueva     2719834.9346              0.9200          0.7678         0.9868       2182655.0279                0.9725            0.9460           0.9875                         52  0.1975                   5.2441
+       7          nueva     2707081.2808              0.9229          0.7741         0.9907       2164525.5750                0.9767            0.9646           0.9914                         52  0.2004                   5.3798
+                         replicas          mean         std           min           max
+costo_caso_base                 5  2.715880e+06   7895.1097  2.707081e+06  2.727381e+06
+costo_metodologia               5  2.171607e+06  16331.6537  2.147791e+06  2.189609e+06
+ahorro                          5  2.004000e-01      0.0060  1.925000e-01  2.085000e-01
+servicio_caso_base              5  9.216000e-01      0.0011  9.200000e-01  9.229000e-01
+servicio_metodologia            5  9.755000e-01      0.0022  9.725000e-01  9.783000e-01
+ventaja_servicio_puntos         5  5.399800e+00      0.1489  5.244100e+00  5.647600e+00
+peor_metodologia                5  9.506000e-01      0.0104  9.365000e-01  9.646000e-01
+peor_caso_base                  5  7.650000e-01      0.0084  7.518000e-01  7.741000e-01
+sjm_metodologia                 5  9.886000e-01      0.0025  9.849000e-01  9.914000e-01
+=== fin Tue Nov 17 03:37:00 -03 2026 ===

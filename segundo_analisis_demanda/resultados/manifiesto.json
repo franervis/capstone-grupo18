@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "develop_origen": "377f82a41272ca1a04f777b004df75701a36840b",
+  "replicas": 2,
+  "semanas_por_replica": 52,
+  "semilla_maestra": 20261115,
+  "semillas": [
+    {
+      "realidad": 3121271777,
+      "modelo": 456533312
+    },
+    {
+      "realidad": 409684272,
+      "modelo": 2135370826
+    }
+  ],
+  "n_escenarios_internos": 30,
+  "lambda": 2000000,
+  "replicas_control": [
+    0
+  ],
+  "clasificacion": {
+    "kpi": "fill_rate_red",
+    "politica": "metodologia",
+    "cola": 0.2,
+    "cuantil": "linear",
+    "empates": "inclusivos; si P20=P80, igualdad neutra"
+  },
+  "parametros": {
+    "horizonte": 7,
+    "capacidad_banco": 1000,
+    "shelf_life": 5,
+    "lead_time": 1,
+    "costo_km": 645,
+    "costo_holding_banco": 450,
+    "costo_holding_hospital": 680,
+    "costo_wastage": 1400,
+    "costo_shortage": 2300,
+    "inventario_inicial_hospital_factor": 0.1,
+    "inventario_inicial_banco_factor": 0.1
+  },
+  "hospitales": [
+    "Hospital San José",
+    "Hospital Roberto del Río",
+    "Instituto Nacional del Cáncer",
+    "Hospital San Juan de Dios",
+    "Instituto Traumatológico",
+    "Hospital Félix Bulnes",
+    "Hospital San Borja Arriarán",
+    "Ex Posta Central",
+    "Hospital del Salvador",
+    "Hospital Luis Tisné",
+    "Hospital Calvo Mackenna",
+    "Instituto Neurocirugía",
+    "Instituto Geriatría",
+    "Hospital Barros Luco",
+    "Hospital Exequiel González Cortés",
+    "Hospital Lucio Córdova",
+    "Hospital El Pino",
+    "Hospital Parroquial San Bernardo",
+    "Hospital Sótero del Río",
+    "Hospital Padre Hurtado",
+    "Hospital San José de Maipo",
+    "Instituto Psiquiátrico"
+  ],
+  "zonas": [
+    [
+      0,
+      1,
+      2,
+      21
+    ],
+    [
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      16,
+      18,
+      19,
+      20
+    ],
+    [
+      9,
+      13,
+      14,
+      15,
+      17
+    ],
+    [
+      7,
+      8,
+      10,
+      11,
+      12
+    ]
+  ],
+  "gurobi": [
+    12,
+    0,
+    3
+  ],
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "realizaciones_sha256": "91abfa18d13aa2ef86de478138be2c9a26c3f490e9e68fe68fcc1a63e8534fa2",
+  "archivos_sha256": {
+    "datos/capacidades_hospitales.csv": "b408083d3d2ca4b41c28e4737c6f920f12dea62ab0105e827d403dfe626bd400",
+    "datos/demanda_historica.csv": "e55046e997ee79ae4b4fa3a5297c15e26d744f8ad0b01854a70ffa1658299cc9",
+    "datos/demanda_red_diaria.csv": "ab3dc6fed57d37e1fc06057e818ae7f047af673acc55a510f15eba6cea392845",
+    "datos/distancias.csv": "82ec031f6e806617b7dd0dadad8c31f45661d02d9f4efba485b189ec9bfa5a26",
+    "datos/flota.csv": "c1fb6b2668378e8e8b4c26b78d03e8f142a9db71df9bcaa442d7f28edd4839fa",
+    "datos/hospitales.csv": "70fa34b040d78b2a31b69f7c05fb0f7c7654235c65eea0d14532c20a3970cbbb",
+    "datos/oferta_historica.csv": "85d6dcf9be05ee8b3d4d7d9d0d17854d3eb526760cfa15b45e913578de40fa96",
+    "datos/parametros.csv": "55d3855772335a90d9f7c43b4d5565a3762963e78367c298f8da1a92550505fd",
+    "codigo/__init__.py": "4b8e37ca51a583de184fa03c798e4f0029e00ddf51940481bdca8b739dba60b9",
+    "codigo/cargador_datos.py": "05a5dfa2a5e1450e48114519409cfb09a130ff39ceb60bc4e1bc608fee0be61c",
+    "codigo/caso_base.py": "4a221a9b1ce47bf4b1f559b911f379bd7e577910885c64bb2b64f6fa8a72d63f",
+    "codigo/caso_base_agnostico.py": "e494a4793f6284bee76a7d879c4be421165af3fea8c4a2a25c062424cae0d068",
+    "codigo/comparacion_anio_simulado.py": "d956d5d5d268a1356fc01d2db0e15b83424e2e038b41b22363a8f115219cfa47",
+    "codigo/comparacion_politicas.py": "7e4089437d2fbce6714b7ca01065fc72afa4284b83ce8bd5dbec3f143a96f092",
+    "codigo/configuracion.py": "f5a51bc0e3a76365ddb786db7f500fa7b5c1c200f6c83ba2fee878ee299bf020",
+    "codigo/correr_anio_simulado.py": "1ec6023b555fe20c51ad5c5955a94f2a290dec797d34aae263d2e5ff9346ef8b",
+    "codigo/correr_encadenado.py": "56c96b0e5eb5bd9113d8ba0a3f944b28ad9e9e4b6bac31e2c1d73a0d3d5eb4e5",
+    "codigo/distribuciones.py": "bbbfcc02bb3f10a0c4173d8c634956fbf9cc2fc990aef9690c0bd0cf0ddd82cf",
+    "codigo/escenarios.py": "fc6181e765d352dc4705e5cc877d4b4651a0899688288985ecc634e7454933ca",
+    "codigo/evaluacion_historica.py": "15adc53eb0a0042a1117fa6125094986572936c92991fde7b4ddf6d3de52b7cf",
+    "codigo/evaluacion_riesgos.py": "7260142689d7e5d260e9ca98e95c9bae21399a971ea290f87324889317fd136e",
+    "codigo/evaluacion_riesgos_kpis.py": "7cd92763e0fe8605a675b9487df174b08bb5b1e522ebd2e3838cf8718673ec56",
+    "codigo/generacion_columnas.py": "dca5f93b3017e3d3e61d5121e0636bedc9e5c80d2721b5d80fc09a90047de2f9",
+    "codigo/heuristica_a.py": "1090fab22cc1367ef57946448bf05284681f2d22a883887793015880e446456f",
+    "codigo/heuristica_b.py": "88f05245b9ff7f0f50238c6934ec9d431a18e64ff938b28281bc79138d1fda89",
+    "codigo/heuristica_c.py": "24c3b9c4a4a146f9fe00afe3715e0088ca4551883608f3ef94ff6ce16d2d389f",
+    "codigo/horizonte_rodante.py": "9b974f36dcc4cb796081e258cf3d80914598cd40b6e5e4e08fd7bdb1db69236c",
+    "codigo/kpis.py": "9867048b0b86e71cd798ea4c8814f41f1d628498b21b98bb7443d38732a99402",
+    "codigo/metodologia_zonas.py": "1835c7d686d8e0dea94b05637e2174d206e501050a892e84b56e0b7045491af6",
+    "codigo/modelo_comun.py": "0afb03dd858b022d9ebae21bd276de4b913b0d52d7740a7f4b19154d066b0054",
+    "codigo/relajacion_lagrangiana.py": "60208c451760467a5ff2bc9d877d6c97a168468fb36ea6a00abe03e9f411776d",
+    "codigo/simulacion.py": "82d7538c72bcd1a99379fa79b6c95c0e335208c8db065d02ac06fc8949132cf8",
+    "codigo/verificacion.py": "b1754fcadc52bb22a9bb3682c0052f7788496ed020b899bd119c59e2a484e3d5",
+    "codigo/verificacion_caso_base.py": "5ba7b1ef3c31d30b80d5243c54a777d99f7957e5559e542f88c616acb1749ad0",
+    "codigo/verificacion_heuristica_c.py": "5effd25d5aa1ce23001cbe3cf7034dba3e964a6ac52e131342f42ee91d4fd3de",
+    "codigo/verificacion_kpis.py": "4bea09d7802b5deb317192d08901a99cc440058b639b0a29507320273a938448",
+    "codigo/verificacion_riesgos.py": "d5890374c4b1ac888dc56dcd8368b98adfd216f32e943148bed011c36ca2863a",
+    "codigo/verificacion_riesgos_kpis.py": "1e740a37e5f35d2ad97d8e357c5441b8c7ab30b8a145c2449cd9f1c8beebd14b",
+    "analisis_riesgos/resultados/simulado/zonas.json": "ec0bfe10027145736316235a3964ee48cfbcade93a30ce0a48ed056f50f2cb6c"
+  }
+}

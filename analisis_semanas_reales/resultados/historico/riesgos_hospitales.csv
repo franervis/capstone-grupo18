@@ -1,0 +1,45 @@
+hospital,demanda,faltante,fill_rate,peor_fill_rate_semanal,semanas_con_demanda,semanas_sin_atencion,semanas_bajo_80,racha_bajo_80,semanas_bajo_90,racha_bajo_90,semanas_bajo_95,racha_bajo_95,escenario,politica
+Hospital San José,13647,519,0.9619696636623434,0.8989169675090253,52,0,0,0,1,1,13,3,referencia,caso_base
+Hospital Roberto del Río,17037,2671,0.843223572225157,0.7656675749318801,52,0,11,2,48,13,49,17,referencia,caso_base
+Instituto Nacional del Cáncer,5497,0,1.0,1.0,52,0,0,0,0,0,0,0,referencia,caso_base
+Hospital San Juan de Dios,15176,1345,0.9113732208750659,0.8588957055214724,52,0,0,0,21,3,42,11,referencia,caso_base
+Instituto Traumatológico,8388,982,0.8829279923700525,0.6942148760330579,52,0,8,2,23,4,36,7,referencia,caso_base
+Hospital Félix Bulnes,11755,77,0.9934495959166312,0.9555555555555556,52,0,0,0,0,0,0,0,referencia,caso_base
+Hospital San Borja Arriarán,13923,743,0.9466350642821231,0.8670694864048338,52,0,0,0,6,1,23,5,referencia,caso_base
+Ex Posta Central,12623,252,0.9800364414164621,0.9192307692307692,52,0,0,0,0,0,5,1,referencia,caso_base
+Hospital del Salvador,12920,328,0.9746130030959752,0.9074733096085409,52,0,0,0,0,0,7,2,referencia,caso_base
+Hospital Luis Tisné,5839,0,1.0,1.0,52,0,0,0,0,0,0,0,referencia,caso_base
+Hospital Calvo Mackenna,16865,3650,0.7835754521197746,0.604368932038835,52,0,28,4,47,18,51,41,referencia,caso_base
+Instituto Neurocirugía,4437,119,0.9731800766283525,0.9019607843137255,52,0,0,0,0,0,7,2,referencia,caso_base
+Instituto Geriatría,2684,0,1.0,1.0,52,0,0,0,0,0,0,0,referencia,caso_base
+Hospital Barros Luco,11247,29,0.9974215346314573,0.9659574468085106,52,0,0,0,0,0,0,0,referencia,caso_base
+Hospital Exequiel González Cortés,17068,2742,0.8393484883993438,0.7473404255319149,52,0,8,2,49,18,52,52,referencia,caso_base
+Hospital Lucio Córdova,3602,6,0.9983342587451416,0.9746835443037974,52,0,0,0,0,0,0,0,referencia,caso_base
+Hospital El Pino,11575,84,0.9927429805615551,0.9539748953974896,52,0,0,0,0,0,0,0,referencia,caso_base
+Hospital Parroquial San Bernardo,8438,199,0.9764162123726001,0.9117647058823529,52,0,0,0,0,0,4,1,referencia,caso_base
+Hospital Sótero del Río,14446,1956,0.8645991970095528,0.7073170731707317,52,0,10,2,30,7,41,14,referencia,caso_base
+Hospital Padre Hurtado,14820,1164,0.9214574898785425,0.8244047619047619,52,0,0,0,14,4,38,9,referencia,caso_base
+Hospital San José de Maipo,4099,38,0.9907294462063918,0.9452054794520548,52,0,0,0,0,0,1,1,referencia,caso_base
+Instituto Psiquiátrico,9862,815,0.9173595619549787,0.8161434977578476,52,0,0,0,19,3,35,9,referencia,caso_base
+Hospital San José,13647,183,0.9865904594416355,0.888030888030888,52,0,0,0,1,1,5,4,referencia,metodologia
+Hospital Roberto del Río,17037,266,0.9843869225802665,0.9226361031518625,52,0,0,0,0,0,5,2,referencia,metodologia
+Instituto Nacional del Cáncer,5497,64,0.9883572857922504,0.9043478260869565,52,0,0,0,0,0,3,1,referencia,metodologia
+Hospital San Juan de Dios,15176,242,0.9840537691091197,0.9056603773584906,52,0,0,0,0,0,4,2,referencia,metodologia
+Instituto Traumatológico,8388,302,0.963996185026228,0.8208955223880597,52,0,0,0,8,2,12,3,referencia,metodologia
+Hospital Félix Bulnes,11755,211,0.9820501914079115,0.8813559322033898,52,0,0,0,1,1,6,3,referencia,metodologia
+Hospital San Borja Arriarán,13923,279,0.9799612152553329,0.9102990033222591,52,0,0,0,0,0,7,2,referencia,metodologia
+Ex Posta Central,12623,226,0.9820961736512714,0.9227642276422764,52,0,0,0,0,0,5,3,referencia,metodologia
+Hospital del Salvador,12920,212,0.9835913312693498,0.9145907473309609,52,0,0,0,0,0,3,1,referencia,metodologia
+Hospital Luis Tisné,5839,52,0.99109436547354,0.9147286821705426,52,0,0,0,0,0,1,1,referencia,metodologia
+Hospital Calvo Mackenna,16865,616,0.9634746516454196,0.8179611650485437,52,0,0,0,7,1,13,2,referencia,metodologia
+Instituto Neurocirugía,4437,45,0.9898580121703854,0.8953488372093024,52,0,0,0,1,1,3,2,referencia,metodologia
+Instituto Geriatría,2684,25,0.9906855439642325,0.9411764705882353,52,0,0,0,0,0,3,1,referencia,metodologia
+Hospital Barros Luco,11247,168,0.9850626833822352,0.9106382978723404,52,0,0,0,0,0,5,2,referencia,metodologia
+Hospital Exequiel González Cortés,17068,368,0.9784391844387157,0.8797653958944281,52,0,0,0,2,1,6,3,referencia,metodologia
+Hospital Lucio Córdova,3602,35,0.9902831760133259,0.9240506329113924,52,0,0,0,0,0,3,1,referencia,metodologia
+Hospital El Pino,11575,229,0.9802159827213823,0.8938775510204082,52,0,0,0,2,1,7,2,referencia,metodologia
+Hospital Parroquial San Bernardo,8438,114,0.9864896894998815,0.8944099378881988,52,0,0,0,2,1,3,2,referencia,metodologia
+Hospital Sótero del Río,14446,667,0.9538280492869998,0.8205980066445182,52,0,0,0,8,2,19,8,referencia,metodologia
+Hospital Padre Hurtado,14820,291,0.9803643724696356,0.8594249201277955,52,0,0,0,1,1,6,2,referencia,metodologia
+Hospital San José de Maipo,4099,21,0.9948767992193218,0.9518072289156626,52,0,0,0,0,0,0,0,referencia,metodologia
+Instituto Psiquiátrico,9862,176,0.9821537213546948,0.8609865470852018,52,0,0,0,2,1,4,1,referencia,metodologia

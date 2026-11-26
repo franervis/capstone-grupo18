@@ -1,0 +1,30 @@
+{
+  "dias": 1096,
+  "hospitales": 22,
+  "pares": 231,
+  "fecha_inicio": "2022-01-01",
+  "fecha_fin": "2024-12-31",
+  "regresores_calendario": 20,
+  "semilla": 20261124,
+  "permutaciones": 49999,
+  "correlacion_original_media": 0.002004845074844139,
+  "correlacion_ajustada_media": 0.0017210847807538137,
+  "correlacion_ajustada_min": -0.08639607672252587,
+  "correlacion_ajustada_max": 0.11332406438685283,
+  "correlacion_ajustada_abs_p95": 0.06064115643855708,
+  "correlacion_vecinos_media": -0.002379447611925854,
+  "correlacion_no_vecinos_media": 0.0031598680764308904,
+  "pares_vecinos": 60,
+  "ratio_varianza_red_suma_marginales": 1.0722582495397808,
+  "ratio_varianza_red_suma_marginales_ajustada": 1.0581865843958453,
+  "sha256_fuentes": {
+    "demanda_historica.csv": "e55046e997ee79ae4b4fa3a5297c15e26d744f8ad0b01854a70ffa1658299cc9",
+    "hospitales.csv": "70fa34b040d78b2a31b69f7c05fb0f7c7654235c65eea0d14532c20a3970cbbb",
+    "distancias.csv": "82ec031f6e806617b7dd0dadad8c31f45661d02d9f4efba485b189ec9bfa5a26"
+  },
+  "versiones": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  }
+}

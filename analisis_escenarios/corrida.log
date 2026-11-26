@@ -1,0 +1,38 @@
+25 corridas hechas, 25 pendientes.
+semana 37, N= 5, semilla 0: objetivo 1,942,094 (gap 1.00%), simulado 2,612,026; calendario 27 s, total 52 s
+semana 37, N= 5, semilla 1: objetivo 1,982,906 (gap 0.99%), simulado 2,624,598; calendario 9 s, total 34 s
+semana 37, N= 5, semilla 2: objetivo 1,919,972 (gap 0.99%), simulado 2,601,111; calendario 15 s, total 39 s
+semana 37, N= 5, semilla 3: objetivo 1,974,742 (gap 0.80%), simulado 2,607,345; calendario 15 s, total 40 s
+semana 37, N= 5, semilla 4: objetivo 1,786,426 (gap 0.95%), simulado 2,612,421; calendario 15 s, total 40 s
+semana 37, N=10, semilla 0: objetivo 1,985,122 (gap 1.00%), simulado 2,595,440; calendario 16 s, total 42 s
+semana 37, N=10, semilla 1: objetivo 1,831,302 (gap 0.73%), simulado 2,617,449; calendario 44 s, total 69 s
+semana 37, N=10, semilla 2: objetivo 2,038,013 (gap 1.00%), simulado 2,616,714; calendario 31 s, total 56 s
+semana 37, N=10, semilla 3: objetivo 1,906,302 (gap 1.00%), simulado 2,597,251; calendario 21 s, total 46 s
+semana 37, N=10, semilla 4: objetivo 2,033,125 (gap 0.94%), simulado 2,636,268; calendario 29 s, total 54 s
+semana 37, N=20, semilla 0: objetivo 1,904,406 (gap 0.98%), simulado 2,602,241; calendario 40 s, total 65 s
+semana 37, N=20, semilla 1: objetivo 1,971,573 (gap 1.00%), simulado 2,601,089; calendario 50 s, total 75 s
+semana 37, N=20, semilla 2: objetivo 2,009,321 (gap 0.98%), simulado 2,611,613; calendario 58 s, total 82 s
+semana 37, N=20, semilla 3: objetivo 1,907,860 (gap 0.99%), simulado 2,611,839; calendario 47 s, total 73 s
+semana 37, N=20, semilla 4: objetivo 1,870,712 (gap 1.00%), simulado 2,607,402; calendario 49 s, total 74 s
+semana 37, N=30, semilla 0: objetivo 1,938,271 (gap 1.00%), simulado 2,607,130; calendario 60 s, total 85 s
+semana 37, N=30, semilla 1: objetivo 1,909,245 (gap 0.92%), simulado 2,601,089; calendario 73 s, total 98 s
+semana 37, N=30, semilla 2: objetivo 1,934,974 (gap 0.91%), simulado 2,610,633; calendario 83 s, total 108 s
+semana 37, N=30, semilla 3: objetivo 1,904,150 (gap 0.92%), simulado 2,595,440; calendario 81 s, total 106 s
+semana 37, N=30, semilla 4: objetivo 1,864,743 (gap 0.84%), simulado 2,610,633; calendario 79 s, total 104 s
+semana 37, N=50, semilla 0: objetivo 1,863,702 (gap 0.99%), simulado 2,606,134; calendario 144 s, total 169 s
+semana 37, N=50, semilla 1: objetivo 1,934,004 (gap 0.99%), simulado 2,599,569; calendario 140 s, total 164 s
+semana 37, N=50, semilla 2: objetivo 1,919,786 (gap 1.00%), simulado 2,606,134; calendario 174 s, total 199 s
+semana 37, N=50, semilla 3: objetivo 1,902,984 (gap 0.89%), simulado 2,597,251; calendario 164 s, total 189 s
+semana 37, N=50, semilla 4: objetivo 1,901,396 (gap 0.96%), simulado 2,601,564; calendario 143 s, total 168 s
+ semana  n_escenarios  sorteos  objetivo_promedio  objetivo_variacion_pct  simulado_promedio  simulado_variacion_pct  tiempo_calendario_s
+      0             5        5         1450539.49                    3.76         2190646.99                    0.46                12.02
+      0            10        5         1441346.31                    1.49         2187090.01                    0.38                17.42
+      0            20        5         1467144.83                    1.85         2188014.88                    0.24                43.98
+      0            30        5         1453965.62                    1.33         2181706.85                    0.05                70.26
+      0            50        5         1475247.15                    1.33         2180735.65                    0.06               146.05
+     37             5        5         1921227.91                    4.14         2611500.31                    0.33                16.18
+     37            10        5         1958772.77                    4.53         2612624.27                    0.64                28.11
+     37            20        5         1932774.58                    2.91         2606836.68                    0.19                48.70
+     37            30        5         1910276.41                    1.55         2604984.96                    0.25                75.38
+     37            50        5         1904374.55                    1.38         2602130.09                    0.15               153.04
+Gráfico en /Users/jiarancibia/Desktop/GitCapstone/analisis_escenarios/estabilidad_escenarios.png

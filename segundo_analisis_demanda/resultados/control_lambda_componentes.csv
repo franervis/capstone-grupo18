@@ -1,0 +1,11 @@
+replica,periodo,componente,lambda0,lambda_elegido,diferencia
+0,todo_el_anio,costo_transporte,766247.5961538459,805163.0509615381,38915.45480769221
+0,todo_el_anio,costo_holding_banco,70606.73076923077,60464.42307692308,-10142.307692307688
+0,todo_el_anio,costo_holding_hospitales,835733.0769230769,1014036.9230769231,178303.84615384624
+0,todo_el_anio,costo_shortage,405198.07692307694,268126.92307692306,-137071.15384615387
+0,todo_el_anio,costo_wastage,0.0,0.0,0.0
+0,oferta_no_menor_demanda,costo_transporte,778251.6787499997,807772.8449999999,29521.166250000126
+0,oferta_no_menor_demanda,costo_holding_banco,71572.5,66915.0,-4657.5
+0,oferta_no_menor_demanda,costo_holding_hospitales,864977.0,1065798.0,200821.0
+0,oferta_no_menor_demanda,costo_shortage,355120.0,220282.5,-134837.5
+0,oferta_no_menor_demanda,costo_wastage,0.0,0.0,0.0

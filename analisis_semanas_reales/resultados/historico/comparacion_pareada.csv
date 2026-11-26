@@ -1,0 +1,6 @@
+kpi,diferencia_media_metodologia_menos_base,diferencia_p05,diferencia_p95,semanas_mejora,semanas_empate,semanas_empeora,escenario
+costo_operacional,-511063.13846153894,-793401.0450000006,-192460.23000000045,52,0,0,referencia
+fill_rate_red,0.05468958372685297,0.029741931822765875,0.07201745332245058,52,0,0,referencia
+unidades_faltantes,-248.59615384615384,-334.3,-133.15000000000023,52,0,0,referencia
+oferta_no_admitida,-249.82692307692307,-402.8,-42.70000000000006,51,0,1,referencia
+km,-254.19538461538508,-329.7000000000005,-215.16000000000054,52,0,0,referencia

@@ -1,0 +1,2289 @@
+semana,fecha_lunes,hospital,demanda,faltante,fill_rate,escenario,politica
+0,2024-01-01,Hospital San José,256,20,0.921875,referencia,caso_base
+1,2024-01-08,Hospital San José,250,1,0.996,referencia,caso_base
+2,2024-01-15,Hospital San José,270,15,0.9444444444444444,referencia,caso_base
+3,2024-01-22,Hospital San José,252,3,0.9880952380952381,referencia,caso_base
+4,2024-01-29,Hospital San José,261,12,0.9540229885057472,referencia,caso_base
+5,2024-02-05,Hospital San José,273,12,0.9560439560439561,referencia,caso_base
+6,2024-02-12,Hospital San José,276,8,0.9710144927536232,referencia,caso_base
+7,2024-02-19,Hospital San José,264,9,0.9659090909090909,referencia,caso_base
+8,2024-02-26,Hospital San José,253,7,0.9723320158102767,referencia,caso_base
+9,2024-03-04,Hospital San José,255,9,0.9647058823529412,referencia,caso_base
+10,2024-03-11,Hospital San José,242,5,0.9793388429752066,referencia,caso_base
+11,2024-03-18,Hospital San José,214,2,0.9906542056074766,referencia,caso_base
+12,2024-03-25,Hospital San José,277,28,0.8989169675090253,referencia,caso_base
+13,2024-04-01,Hospital San José,250,1,0.996,referencia,caso_base
+14,2024-04-08,Hospital San José,259,6,0.9768339768339769,referencia,caso_base
+15,2024-04-15,Hospital San José,279,19,0.931899641577061,referencia,caso_base
+16,2024-04-22,Hospital San José,253,9,0.9644268774703557,referencia,caso_base
+17,2024-04-29,Hospital San José,213,2,0.9906103286384976,referencia,caso_base
+18,2024-05-06,Hospital San José,268,12,0.9552238805970149,referencia,caso_base
+19,2024-05-13,Hospital San José,294,8,0.9727891156462585,referencia,caso_base
+20,2024-05-20,Hospital San José,266,12,0.9548872180451128,referencia,caso_base
+21,2024-05-27,Hospital San José,266,3,0.9887218045112782,referencia,caso_base
+22,2024-06-03,Hospital San José,273,10,0.9633699633699634,referencia,caso_base
+23,2024-06-10,Hospital San José,268,7,0.9738805970149254,referencia,caso_base
+24,2024-06-17,Hospital San José,247,4,0.9838056680161943,referencia,caso_base
+25,2024-06-24,Hospital San José,260,7,0.9730769230769231,referencia,caso_base
+26,2024-07-01,Hospital San José,256,10,0.9609375,referencia,caso_base
+27,2024-07-08,Hospital San José,269,16,0.9405204460966543,referencia,caso_base
+28,2024-07-15,Hospital San José,263,7,0.973384030418251,referencia,caso_base
+29,2024-07-22,Hospital San José,275,4,0.9854545454545455,referencia,caso_base
+30,2024-07-29,Hospital San José,271,7,0.974169741697417,referencia,caso_base
+31,2024-08-05,Hospital San José,240,0,1.0,referencia,caso_base
+32,2024-08-12,Hospital San José,254,5,0.9803149606299213,referencia,caso_base
+33,2024-08-19,Hospital San José,277,19,0.9314079422382672,referencia,caso_base
+34,2024-08-26,Hospital San José,274,15,0.9452554744525548,referencia,caso_base
+35,2024-09-02,Hospital San José,260,10,0.9615384615384616,referencia,caso_base
+36,2024-09-09,Hospital San José,264,6,0.9772727272727273,referencia,caso_base
+37,2024-09-16,Hospital San José,285,17,0.9403508771929825,referencia,caso_base
+38,2024-09-23,Hospital San José,296,23,0.9222972972972973,referencia,caso_base
+39,2024-09-30,Hospital San José,288,25,0.9131944444444444,referencia,caso_base
+40,2024-10-07,Hospital San José,263,10,0.9619771863117871,referencia,caso_base
+41,2024-10-14,Hospital San José,259,23,0.9111969111969112,referencia,caso_base
+42,2024-10-21,Hospital San José,269,12,0.9553903345724907,referencia,caso_base
+43,2024-10-28,Hospital San José,267,9,0.9662921348314607,referencia,caso_base
+44,2024-11-04,Hospital San José,232,4,0.9827586206896551,referencia,caso_base
+45,2024-11-11,Hospital San José,267,8,0.9700374531835206,referencia,caso_base
+46,2024-11-18,Hospital San José,247,7,0.97165991902834,referencia,caso_base
+47,2024-11-25,Hospital San José,274,15,0.9452554744525548,referencia,caso_base
+48,2024-12-02,Hospital San José,268,6,0.9776119402985075,referencia,caso_base
+49,2024-12-09,Hospital San José,247,0,1.0,referencia,caso_base
+50,2024-12-16,Hospital San José,275,24,0.9127272727272727,referencia,caso_base
+51,2024-12-23,Hospital San José,268,6,0.9776119402985075,referencia,caso_base
+0,2024-01-01,Hospital Roberto del Río,331,50,0.8489425981873112,referencia,caso_base
+1,2024-01-08,Hospital Roberto del Río,354,73,0.7937853107344632,referencia,caso_base
+2,2024-01-15,Hospital Roberto del Río,341,65,0.8093841642228738,referencia,caso_base
+3,2024-01-22,Hospital Roberto del Río,305,37,0.8786885245901639,referencia,caso_base
+4,2024-01-29,Hospital Roberto del Río,335,58,0.826865671641791,referencia,caso_base
+5,2024-02-05,Hospital Roberto del Río,329,50,0.8480243161094225,referencia,caso_base
+6,2024-02-12,Hospital Roberto del Río,321,36,0.8878504672897196,referencia,caso_base
+7,2024-02-19,Hospital Roberto del Río,337,50,0.8516320474777448,referencia,caso_base
+8,2024-02-26,Hospital Roberto del Río,334,56,0.8323353293413174,referencia,caso_base
+9,2024-03-04,Hospital Roberto del Río,355,78,0.780281690140845,referencia,caso_base
+10,2024-03-11,Hospital Roberto del Río,267,6,0.9775280898876404,referencia,caso_base
+11,2024-03-18,Hospital Roberto del Río,311,49,0.842443729903537,referencia,caso_base
+12,2024-03-25,Hospital Roberto del Río,367,86,0.7656675749318801,referencia,caso_base
+13,2024-04-01,Hospital Roberto del Río,331,52,0.8429003021148036,referencia,caso_base
+14,2024-04-08,Hospital Roberto del Río,342,55,0.8391812865497076,referencia,caso_base
+15,2024-04-15,Hospital Roberto del Río,315,42,0.8666666666666667,referencia,caso_base
+16,2024-04-22,Hospital Roberto del Río,356,83,0.7668539325842697,referencia,caso_base
+17,2024-04-29,Hospital Roberto del Río,345,58,0.8318840579710145,referencia,caso_base
+18,2024-05-06,Hospital Roberto del Río,320,55,0.828125,referencia,caso_base
+19,2024-05-13,Hospital Roberto del Río,315,39,0.8761904761904762,referencia,caso_base
+20,2024-05-20,Hospital Roberto del Río,360,73,0.7972222222222223,referencia,caso_base
+21,2024-05-27,Hospital Roberto del Río,358,73,0.7960893854748603,referencia,caso_base
+22,2024-06-03,Hospital Roberto del Río,282,11,0.9609929078014184,referencia,caso_base
+23,2024-06-10,Hospital Roberto del Río,316,41,0.870253164556962,referencia,caso_base
+24,2024-06-17,Hospital Roberto del Río,303,33,0.8910891089108911,referencia,caso_base
+25,2024-06-24,Hospital Roberto del Río,292,39,0.8664383561643836,referencia,caso_base
+26,2024-07-01,Hospital Roberto del Río,356,72,0.797752808988764,referencia,caso_base
+27,2024-07-08,Hospital Roberto del Río,350,74,0.7885714285714286,referencia,caso_base
+28,2024-07-15,Hospital Roberto del Río,316,32,0.8987341772151899,referencia,caso_base
+29,2024-07-22,Hospital Roberto del Río,317,32,0.8990536277602523,referencia,caso_base
+30,2024-07-29,Hospital Roberto del Río,323,45,0.8606811145510835,referencia,caso_base
+31,2024-08-05,Hospital Roberto del Río,301,31,0.8970099667774086,referencia,caso_base
+32,2024-08-12,Hospital Roberto del Río,367,80,0.782016348773842,referencia,caso_base
+33,2024-08-19,Hospital Roberto del Río,342,56,0.8362573099415205,referencia,caso_base
+34,2024-08-26,Hospital Roberto del Río,265,8,0.969811320754717,referencia,caso_base
+35,2024-09-02,Hospital Roberto del Río,351,75,0.7863247863247863,referencia,caso_base
+36,2024-09-09,Hospital Roberto del Río,303,34,0.8877887788778878,referencia,caso_base
+37,2024-09-16,Hospital Roberto del Río,342,63,0.8157894736842105,referencia,caso_base
+38,2024-09-23,Hospital Roberto del Río,312,29,0.907051282051282,referencia,caso_base
+39,2024-09-30,Hospital Roberto del Río,319,54,0.8307210031347962,referencia,caso_base
+40,2024-10-07,Hospital Roberto del Río,349,69,0.8022922636103151,referencia,caso_base
+41,2024-10-14,Hospital Roberto del Río,345,65,0.8115942028985508,referencia,caso_base
+42,2024-10-21,Hospital Roberto del Río,305,32,0.8950819672131147,referencia,caso_base
+43,2024-10-28,Hospital Roberto del Río,316,50,0.8417721518987342,referencia,caso_base
+44,2024-11-04,Hospital Roberto del Río,318,37,0.8836477987421384,referencia,caso_base
+45,2024-11-11,Hospital Roberto del Río,344,66,0.8081395348837209,referencia,caso_base
+46,2024-11-18,Hospital Roberto del Río,316,37,0.8829113924050633,referencia,caso_base
+47,2024-11-25,Hospital Roberto del Río,346,70,0.7976878612716762,referencia,caso_base
+48,2024-12-02,Hospital Roberto del Río,313,49,0.8434504792332268,referencia,caso_base
+49,2024-12-09,Hospital Roberto del Río,322,51,0.8416149068322981,referencia,caso_base
+50,2024-12-16,Hospital Roberto del Río,344,57,0.8343023255813954,referencia,caso_base
+51,2024-12-23,Hospital Roberto del Río,333,55,0.8348348348348349,referencia,caso_base
+0,2024-01-01,Instituto Nacional del Cáncer,107,0,1.0,referencia,caso_base
+1,2024-01-08,Instituto Nacional del Cáncer,99,0,1.0,referencia,caso_base
+2,2024-01-15,Instituto Nacional del Cáncer,100,0,1.0,referencia,caso_base
+3,2024-01-22,Instituto Nacional del Cáncer,94,0,1.0,referencia,caso_base
+4,2024-01-29,Instituto Nacional del Cáncer,125,0,1.0,referencia,caso_base
+5,2024-02-05,Instituto Nacional del Cáncer,101,0,1.0,referencia,caso_base
+6,2024-02-12,Instituto Nacional del Cáncer,109,0,1.0,referencia,caso_base
+7,2024-02-19,Instituto Nacional del Cáncer,98,0,1.0,referencia,caso_base
+8,2024-02-26,Instituto Nacional del Cáncer,101,0,1.0,referencia,caso_base
+9,2024-03-04,Instituto Nacional del Cáncer,101,0,1.0,referencia,caso_base
+10,2024-03-11,Instituto Nacional del Cáncer,95,0,1.0,referencia,caso_base
+11,2024-03-18,Instituto Nacional del Cáncer,107,0,1.0,referencia,caso_base
+12,2024-03-25,Instituto Nacional del Cáncer,112,0,1.0,referencia,caso_base
+13,2024-04-01,Instituto Nacional del Cáncer,100,0,1.0,referencia,caso_base
+14,2024-04-08,Instituto Nacional del Cáncer,101,0,1.0,referencia,caso_base
+15,2024-04-15,Instituto Nacional del Cáncer,104,0,1.0,referencia,caso_base
+16,2024-04-22,Instituto Nacional del Cáncer,101,0,1.0,referencia,caso_base
+17,2024-04-29,Instituto Nacional del Cáncer,122,0,1.0,referencia,caso_base
+18,2024-05-06,Instituto Nacional del Cáncer,113,0,1.0,referencia,caso_base
+19,2024-05-13,Instituto Nacional del Cáncer,110,0,1.0,referencia,caso_base
+20,2024-05-20,Instituto Nacional del Cáncer,108,0,1.0,referencia,caso_base
+21,2024-05-27,Instituto Nacional del Cáncer,111,0,1.0,referencia,caso_base
+22,2024-06-03,Instituto Nacional del Cáncer,94,0,1.0,referencia,caso_base
+23,2024-06-10,Instituto Nacional del Cáncer,103,0,1.0,referencia,caso_base
+24,2024-06-17,Instituto Nacional del Cáncer,99,0,1.0,referencia,caso_base
+25,2024-06-24,Instituto Nacional del Cáncer,105,0,1.0,referencia,caso_base
+26,2024-07-01,Instituto Nacional del Cáncer,101,0,1.0,referencia,caso_base
+27,2024-07-08,Instituto Nacional del Cáncer,108,0,1.0,referencia,caso_base
+28,2024-07-15,Instituto Nacional del Cáncer,97,0,1.0,referencia,caso_base
+29,2024-07-22,Instituto Nacional del Cáncer,88,0,1.0,referencia,caso_base
+30,2024-07-29,Instituto Nacional del Cáncer,108,0,1.0,referencia,caso_base
+31,2024-08-05,Instituto Nacional del Cáncer,106,0,1.0,referencia,caso_base
+32,2024-08-12,Instituto Nacional del Cáncer,102,0,1.0,referencia,caso_base
+33,2024-08-19,Instituto Nacional del Cáncer,112,0,1.0,referencia,caso_base
+34,2024-08-26,Instituto Nacional del Cáncer,113,0,1.0,referencia,caso_base
+35,2024-09-02,Instituto Nacional del Cáncer,99,0,1.0,referencia,caso_base
+36,2024-09-09,Instituto Nacional del Cáncer,118,0,1.0,referencia,caso_base
+37,2024-09-16,Instituto Nacional del Cáncer,122,0,1.0,referencia,caso_base
+38,2024-09-23,Instituto Nacional del Cáncer,108,0,1.0,referencia,caso_base
+39,2024-09-30,Instituto Nacional del Cáncer,98,0,1.0,referencia,caso_base
+40,2024-10-07,Instituto Nacional del Cáncer,105,0,1.0,referencia,caso_base
+41,2024-10-14,Instituto Nacional del Cáncer,99,0,1.0,referencia,caso_base
+42,2024-10-21,Instituto Nacional del Cáncer,115,0,1.0,referencia,caso_base
+43,2024-10-28,Instituto Nacional del Cáncer,107,0,1.0,referencia,caso_base
+44,2024-11-04,Instituto Nacional del Cáncer,117,0,1.0,referencia,caso_base
+45,2024-11-11,Instituto Nacional del Cáncer,107,0,1.0,referencia,caso_base
+46,2024-11-18,Instituto Nacional del Cáncer,103,0,1.0,referencia,caso_base
+47,2024-11-25,Instituto Nacional del Cáncer,111,0,1.0,referencia,caso_base
+48,2024-12-02,Instituto Nacional del Cáncer,95,0,1.0,referencia,caso_base
+49,2024-12-09,Instituto Nacional del Cáncer,103,0,1.0,referencia,caso_base
+50,2024-12-16,Instituto Nacional del Cáncer,113,0,1.0,referencia,caso_base
+51,2024-12-23,Instituto Nacional del Cáncer,122,0,1.0,referencia,caso_base
+0,2024-01-01,Hospital San Juan de Dios,326,46,0.8588957055214724,referencia,caso_base
+1,2024-01-08,Hospital San Juan de Dios,313,34,0.8913738019169329,referencia,caso_base
+2,2024-01-15,Hospital San Juan de Dios,297,25,0.9158249158249159,referencia,caso_base
+3,2024-01-22,Hospital San Juan de Dios,292,23,0.9212328767123288,referencia,caso_base
+4,2024-01-29,Hospital San Juan de Dios,255,2,0.9921568627450981,referencia,caso_base
+5,2024-02-05,Hospital San Juan de Dios,300,35,0.8833333333333333,referencia,caso_base
+6,2024-02-12,Hospital San Juan de Dios,312,35,0.8878205128205128,referencia,caso_base
+7,2024-02-19,Hospital San Juan de Dios,299,23,0.9230769230769231,referencia,caso_base
+8,2024-02-26,Hospital San Juan de Dios,296,26,0.9121621621621622,referencia,caso_base
+9,2024-03-04,Hospital San Juan de Dios,312,44,0.858974358974359,referencia,caso_base
+10,2024-03-11,Hospital San Juan de Dios,270,15,0.9444444444444444,referencia,caso_base
+11,2024-03-18,Hospital San Juan de Dios,306,33,0.892156862745098,referencia,caso_base
+12,2024-03-25,Hospital San Juan de Dios,319,38,0.8808777429467085,referencia,caso_base
+13,2024-04-01,Hospital San Juan de Dios,322,37,0.8850931677018634,referencia,caso_base
+14,2024-04-08,Hospital San Juan de Dios,266,15,0.943609022556391,referencia,caso_base
+15,2024-04-15,Hospital San Juan de Dios,309,27,0.912621359223301,referencia,caso_base
+16,2024-04-22,Hospital San Juan de Dios,293,14,0.9522184300341296,referencia,caso_base
+17,2024-04-29,Hospital San Juan de Dios,282,18,0.9361702127659575,referencia,caso_base
+18,2024-05-06,Hospital San Juan de Dios,272,7,0.9742647058823529,referencia,caso_base
+19,2024-05-13,Hospital San Juan de Dios,297,25,0.9158249158249159,referencia,caso_base
+20,2024-05-20,Hospital San Juan de Dios,308,33,0.8928571428571429,referencia,caso_base
+21,2024-05-27,Hospital San Juan de Dios,261,27,0.896551724137931,referencia,caso_base
+22,2024-06-03,Hospital San Juan de Dios,252,11,0.9563492063492064,referencia,caso_base
+23,2024-06-10,Hospital San Juan de Dios,248,6,0.9758064516129032,referencia,caso_base
+24,2024-06-17,Hospital San Juan de Dios,307,37,0.8794788273615635,referencia,caso_base
+25,2024-06-24,Hospital San Juan de Dios,270,26,0.9037037037037037,referencia,caso_base
+26,2024-07-01,Hospital San Juan de Dios,311,40,0.8713826366559485,referencia,caso_base
+27,2024-07-08,Hospital San Juan de Dios,298,34,0.8859060402684564,referencia,caso_base
+28,2024-07-15,Hospital San Juan de Dios,278,21,0.9244604316546763,referencia,caso_base
+29,2024-07-22,Hospital San Juan de Dios,322,43,0.8664596273291926,referencia,caso_base
+30,2024-07-29,Hospital San Juan de Dios,312,37,0.8814102564102564,referencia,caso_base
+31,2024-08-05,Hospital San Juan de Dios,288,19,0.9340277777777778,referencia,caso_base
+32,2024-08-12,Hospital San Juan de Dios,251,9,0.9641434262948207,referencia,caso_base
+33,2024-08-19,Hospital San Juan de Dios,289,24,0.9169550173010381,referencia,caso_base
+34,2024-08-26,Hospital San Juan de Dios,320,41,0.871875,referencia,caso_base
+35,2024-09-02,Hospital San Juan de Dios,286,24,0.916083916083916,referencia,caso_base
+36,2024-09-09,Hospital San Juan de Dios,250,2,0.992,referencia,caso_base
+37,2024-09-16,Hospital San Juan de Dios,273,15,0.945054945054945,referencia,caso_base
+38,2024-09-23,Hospital San Juan de Dios,287,23,0.9198606271777003,referencia,caso_base
+39,2024-09-30,Hospital San Juan de Dios,304,28,0.9078947368421053,referencia,caso_base
+40,2024-10-07,Hospital San Juan de Dios,318,44,0.8616352201257862,referencia,caso_base
+41,2024-10-14,Hospital San Juan de Dios,284,28,0.9014084507042254,referencia,caso_base
+42,2024-10-21,Hospital San Juan de Dios,306,42,0.8627450980392157,referencia,caso_base
+43,2024-10-28,Hospital San Juan de Dios,254,5,0.9803149606299213,referencia,caso_base
+44,2024-11-04,Hospital San Juan de Dios,293,21,0.9283276450511946,referencia,caso_base
+45,2024-11-11,Hospital San Juan de Dios,322,45,0.860248447204969,referencia,caso_base
+46,2024-11-18,Hospital San Juan de Dios,261,5,0.9808429118773946,referencia,caso_base
+47,2024-11-25,Hospital San Juan de Dios,305,42,0.862295081967213,referencia,caso_base
+48,2024-12-02,Hospital San Juan de Dios,282,9,0.9680851063829787,referencia,caso_base
+49,2024-12-09,Hospital San Juan de Dios,300,27,0.91,referencia,caso_base
+50,2024-12-16,Hospital San Juan de Dios,296,32,0.8918918918918919,referencia,caso_base
+51,2024-12-23,Hospital San Juan de Dios,302,23,0.923841059602649,referencia,caso_base
+0,2024-01-01,Instituto Traumatológico,184,38,0.7934782608695652,referencia,caso_base
+1,2024-01-08,Instituto Traumatológico,143,22,0.8461538461538461,referencia,caso_base
+2,2024-01-15,Instituto Traumatológico,159,7,0.9559748427672956,referencia,caso_base
+3,2024-01-22,Instituto Traumatológico,188,17,0.9095744680851063,referencia,caso_base
+4,2024-01-29,Instituto Traumatológico,158,10,0.9367088607594937,referencia,caso_base
+5,2024-02-05,Instituto Traumatológico,176,22,0.875,referencia,caso_base
+6,2024-02-12,Instituto Traumatológico,114,0,1.0,referencia,caso_base
+7,2024-02-19,Instituto Traumatológico,201,58,0.7114427860696517,referencia,caso_base
+8,2024-02-26,Instituto Traumatológico,182,40,0.7802197802197802,referencia,caso_base
+9,2024-03-04,Instituto Traumatológico,145,7,0.9517241379310345,referencia,caso_base
+10,2024-03-11,Instituto Traumatológico,141,15,0.8936170212765957,referencia,caso_base
+11,2024-03-18,Instituto Traumatológico,148,2,0.9864864864864865,referencia,caso_base
+12,2024-03-25,Instituto Traumatológico,242,74,0.6942148760330579,referencia,caso_base
+13,2024-04-01,Instituto Traumatológico,163,11,0.9325153374233128,referencia,caso_base
+14,2024-04-08,Instituto Traumatológico,137,13,0.9051094890510949,referencia,caso_base
+15,2024-04-15,Instituto Traumatológico,209,45,0.784688995215311,referencia,caso_base
+16,2024-04-22,Instituto Traumatológico,190,35,0.8157894736842105,referencia,caso_base
+17,2024-04-29,Instituto Traumatológico,199,34,0.8291457286432161,referencia,caso_base
+18,2024-05-06,Instituto Traumatológico,173,12,0.930635838150289,referencia,caso_base
+19,2024-05-13,Instituto Traumatológico,116,2,0.9827586206896551,referencia,caso_base
+20,2024-05-20,Instituto Traumatológico,146,10,0.9315068493150684,referencia,caso_base
+21,2024-05-27,Instituto Traumatológico,168,10,0.9404761904761905,referencia,caso_base
+22,2024-06-03,Instituto Traumatológico,202,40,0.801980198019802,referencia,caso_base
+23,2024-06-10,Instituto Traumatológico,159,18,0.8867924528301887,referencia,caso_base
+24,2024-06-17,Instituto Traumatológico,178,28,0.8426966292134832,referencia,caso_base
+25,2024-06-24,Instituto Traumatológico,195,46,0.764102564102564,referencia,caso_base
+26,2024-07-01,Instituto Traumatológico,149,7,0.9530201342281879,referencia,caso_base
+27,2024-07-08,Instituto Traumatológico,175,39,0.7771428571428571,referencia,caso_base
+28,2024-07-15,Instituto Traumatológico,143,2,0.986013986013986,referencia,caso_base
+29,2024-07-22,Instituto Traumatológico,159,21,0.8679245283018868,referencia,caso_base
+30,2024-07-29,Instituto Traumatológico,142,6,0.9577464788732395,referencia,caso_base
+31,2024-08-05,Instituto Traumatológico,145,6,0.9586206896551724,referencia,caso_base
+32,2024-08-12,Instituto Traumatológico,163,9,0.9447852760736196,referencia,caso_base
+33,2024-08-19,Instituto Traumatológico,171,22,0.8713450292397661,referencia,caso_base
+34,2024-08-26,Instituto Traumatológico,105,0,1.0,referencia,caso_base
+35,2024-09-02,Instituto Traumatológico,140,10,0.9285714285714286,referencia,caso_base
+36,2024-09-09,Instituto Traumatológico,158,23,0.8544303797468354,referencia,caso_base
+37,2024-09-16,Instituto Traumatológico,181,24,0.8674033149171271,referencia,caso_base
+38,2024-09-23,Instituto Traumatológico,148,5,0.9662162162162162,referencia,caso_base
+39,2024-09-30,Instituto Traumatológico,155,31,0.8,referencia,caso_base
+40,2024-10-07,Instituto Traumatológico,157,9,0.9426751592356688,referencia,caso_base
+41,2024-10-14,Instituto Traumatológico,129,2,0.9844961240310077,referencia,caso_base
+42,2024-10-21,Instituto Traumatológico,151,8,0.9470198675496688,referencia,caso_base
+43,2024-10-28,Instituto Traumatológico,144,8,0.9444444444444444,referencia,caso_base
+44,2024-11-04,Instituto Traumatológico,106,4,0.9622641509433962,referencia,caso_base
+45,2024-11-11,Instituto Traumatológico,137,4,0.9708029197080292,referencia,caso_base
+46,2024-11-18,Instituto Traumatológico,146,7,0.952054794520548,referencia,caso_base
+47,2024-11-25,Instituto Traumatológico,225,57,0.7466666666666666,referencia,caso_base
+48,2024-12-02,Instituto Traumatológico,133,9,0.9323308270676691,referencia,caso_base
+49,2024-12-09,Instituto Traumatológico,194,30,0.845360824742268,referencia,caso_base
+50,2024-12-16,Instituto Traumatológico,136,2,0.9852941176470589,referencia,caso_base
+51,2024-12-23,Instituto Traumatológico,180,21,0.8833333333333333,referencia,caso_base
+0,2024-01-01,Hospital Félix Bulnes,238,4,0.9831932773109243,referencia,caso_base
+1,2024-01-08,Hospital Félix Bulnes,212,0,1.0,referencia,caso_base
+2,2024-01-15,Hospital Félix Bulnes,225,0,1.0,referencia,caso_base
+3,2024-01-22,Hospital Félix Bulnes,244,0,1.0,referencia,caso_base
+4,2024-01-29,Hospital Félix Bulnes,234,9,0.9615384615384616,referencia,caso_base
+5,2024-02-05,Hospital Félix Bulnes,220,2,0.990909090909091,referencia,caso_base
+6,2024-02-12,Hospital Félix Bulnes,240,0,1.0,referencia,caso_base
+7,2024-02-19,Hospital Félix Bulnes,223,0,1.0,referencia,caso_base
+8,2024-02-26,Hospital Félix Bulnes,233,0,1.0,referencia,caso_base
+9,2024-03-04,Hospital Félix Bulnes,232,1,0.9956896551724138,referencia,caso_base
+10,2024-03-11,Hospital Félix Bulnes,232,1,0.9956896551724138,referencia,caso_base
+11,2024-03-18,Hospital Félix Bulnes,217,0,1.0,referencia,caso_base
+12,2024-03-25,Hospital Félix Bulnes,220,0,1.0,referencia,caso_base
+13,2024-04-01,Hospital Félix Bulnes,254,7,0.9724409448818898,referencia,caso_base
+14,2024-04-08,Hospital Félix Bulnes,244,0,1.0,referencia,caso_base
+15,2024-04-15,Hospital Félix Bulnes,229,1,0.9956331877729258,referencia,caso_base
+16,2024-04-22,Hospital Félix Bulnes,226,0,1.0,referencia,caso_base
+17,2024-04-29,Hospital Félix Bulnes,220,0,1.0,referencia,caso_base
+18,2024-05-06,Hospital Félix Bulnes,225,10,0.9555555555555556,referencia,caso_base
+19,2024-05-13,Hospital Félix Bulnes,198,5,0.9747474747474747,referencia,caso_base
+20,2024-05-20,Hospital Félix Bulnes,261,4,0.9846743295019157,referencia,caso_base
+21,2024-05-27,Hospital Félix Bulnes,218,0,1.0,referencia,caso_base
+22,2024-06-03,Hospital Félix Bulnes,256,5,0.98046875,referencia,caso_base
+23,2024-06-10,Hospital Félix Bulnes,215,0,1.0,referencia,caso_base
+24,2024-06-17,Hospital Félix Bulnes,205,0,1.0,referencia,caso_base
+25,2024-06-24,Hospital Félix Bulnes,218,0,1.0,referencia,caso_base
+26,2024-07-01,Hospital Félix Bulnes,240,0,1.0,referencia,caso_base
+27,2024-07-08,Hospital Félix Bulnes,220,0,1.0,referencia,caso_base
+28,2024-07-15,Hospital Félix Bulnes,226,1,0.995575221238938,referencia,caso_base
+29,2024-07-22,Hospital Félix Bulnes,237,1,0.9957805907172996,referencia,caso_base
+30,2024-07-29,Hospital Félix Bulnes,177,0,1.0,referencia,caso_base
+31,2024-08-05,Hospital Félix Bulnes,217,0,1.0,referencia,caso_base
+32,2024-08-12,Hospital Félix Bulnes,207,0,1.0,referencia,caso_base
+33,2024-08-19,Hospital Félix Bulnes,206,0,1.0,referencia,caso_base
+34,2024-08-26,Hospital Félix Bulnes,207,0,1.0,referencia,caso_base
+35,2024-09-02,Hospital Félix Bulnes,221,0,1.0,referencia,caso_base
+36,2024-09-09,Hospital Félix Bulnes,205,0,1.0,referencia,caso_base
+37,2024-09-16,Hospital Félix Bulnes,233,8,0.9656652360515021,referencia,caso_base
+38,2024-09-23,Hospital Félix Bulnes,229,0,1.0,referencia,caso_base
+39,2024-09-30,Hospital Félix Bulnes,239,0,1.0,referencia,caso_base
+40,2024-10-07,Hospital Félix Bulnes,236,0,1.0,referencia,caso_base
+41,2024-10-14,Hospital Félix Bulnes,243,5,0.9794238683127572,referencia,caso_base
+42,2024-10-21,Hospital Félix Bulnes,218,3,0.9862385321100917,referencia,caso_base
+43,2024-10-28,Hospital Félix Bulnes,236,0,1.0,referencia,caso_base
+44,2024-11-04,Hospital Félix Bulnes,244,2,0.9918032786885246,referencia,caso_base
+45,2024-11-11,Hospital Félix Bulnes,205,0,1.0,referencia,caso_base
+46,2024-11-18,Hospital Félix Bulnes,199,0,1.0,referencia,caso_base
+47,2024-11-25,Hospital Félix Bulnes,225,0,1.0,referencia,caso_base
+48,2024-12-02,Hospital Félix Bulnes,254,1,0.9960629921259843,referencia,caso_base
+49,2024-12-09,Hospital Félix Bulnes,259,2,0.9922779922779923,referencia,caso_base
+50,2024-12-16,Hospital Félix Bulnes,234,5,0.9786324786324786,referencia,caso_base
+51,2024-12-23,Hospital Félix Bulnes,199,0,1.0,referencia,caso_base
+0,2024-01-01,Hospital San Borja Arriarán,261,9,0.9655172413793104,referencia,caso_base
+1,2024-01-08,Hospital San Borja Arriarán,242,2,0.9917355371900827,referencia,caso_base
+2,2024-01-15,Hospital San Borja Arriarán,295,22,0.9254237288135593,referencia,caso_base
+3,2024-01-22,Hospital San Borja Arriarán,275,23,0.9163636363636364,referencia,caso_base
+4,2024-01-29,Hospital San Borja Arriarán,246,0,1.0,referencia,caso_base
+5,2024-02-05,Hospital San Borja Arriarán,284,19,0.9330985915492958,referencia,caso_base
+6,2024-02-12,Hospital San Borja Arriarán,314,38,0.8789808917197452,referencia,caso_base
+7,2024-02-19,Hospital San Borja Arriarán,276,13,0.9528985507246377,referencia,caso_base
+8,2024-02-26,Hospital San Borja Arriarán,262,22,0.916030534351145,referencia,caso_base
+9,2024-03-04,Hospital San Borja Arriarán,258,8,0.9689922480620154,referencia,caso_base
+10,2024-03-11,Hospital San Borja Arriarán,274,18,0.9343065693430657,referencia,caso_base
+11,2024-03-18,Hospital San Borja Arriarán,300,32,0.8933333333333333,referencia,caso_base
+12,2024-03-25,Hospital San Borja Arriarán,297,15,0.9494949494949495,referencia,caso_base
+13,2024-04-01,Hospital San Borja Arriarán,283,20,0.9293286219081272,referencia,caso_base
+14,2024-04-08,Hospital San Borja Arriarán,331,44,0.8670694864048338,referencia,caso_base
+15,2024-04-15,Hospital San Borja Arriarán,250,12,0.952,referencia,caso_base
+16,2024-04-22,Hospital San Borja Arriarán,261,12,0.9540229885057472,referencia,caso_base
+17,2024-04-29,Hospital San Borja Arriarán,213,2,0.9906103286384976,referencia,caso_base
+18,2024-05-06,Hospital San Borja Arriarán,267,11,0.9588014981273408,referencia,caso_base
+19,2024-05-13,Hospital San Borja Arriarán,256,4,0.984375,referencia,caso_base
+20,2024-05-20,Hospital San Borja Arriarán,302,32,0.8940397350993378,referencia,caso_base
+21,2024-05-27,Hospital San Borja Arriarán,270,12,0.9555555555555556,referencia,caso_base
+22,2024-06-03,Hospital San Borja Arriarán,263,8,0.9695817490494296,referencia,caso_base
+23,2024-06-10,Hospital San Borja Arriarán,232,8,0.9655172413793104,referencia,caso_base
+24,2024-06-17,Hospital San Borja Arriarán,277,14,0.9494584837545126,referencia,caso_base
+25,2024-06-24,Hospital San Borja Arriarán,261,14,0.946360153256705,referencia,caso_base
+26,2024-07-01,Hospital San Borja Arriarán,277,11,0.9602888086642599,referencia,caso_base
+27,2024-07-08,Hospital San Borja Arriarán,219,2,0.9908675799086758,referencia,caso_base
+28,2024-07-15,Hospital San Borja Arriarán,280,14,0.95,referencia,caso_base
+29,2024-07-22,Hospital San Borja Arriarán,255,7,0.9725490196078431,referencia,caso_base
+30,2024-07-29,Hospital San Borja Arriarán,275,14,0.9490909090909091,referencia,caso_base
+31,2024-08-05,Hospital San Borja Arriarán,271,15,0.9446494464944649,referencia,caso_base
+32,2024-08-12,Hospital San Borja Arriarán,306,30,0.9019607843137255,referencia,caso_base
+33,2024-08-19,Hospital San Borja Arriarán,220,2,0.990909090909091,referencia,caso_base
+34,2024-08-26,Hospital San Borja Arriarán,314,37,0.8821656050955414,referencia,caso_base
+35,2024-09-02,Hospital San Borja Arriarán,257,10,0.9610894941634242,referencia,caso_base
+36,2024-09-09,Hospital San Borja Arriarán,292,23,0.9212328767123288,referencia,caso_base
+37,2024-09-16,Hospital San Borja Arriarán,245,2,0.9918367346938776,referencia,caso_base
+38,2024-09-23,Hospital San Borja Arriarán,247,10,0.9595141700404858,referencia,caso_base
+39,2024-09-30,Hospital San Borja Arriarán,232,0,1.0,referencia,caso_base
+40,2024-10-07,Hospital San Borja Arriarán,268,9,0.9664179104477612,referencia,caso_base
+41,2024-10-14,Hospital San Borja Arriarán,298,25,0.9161073825503355,referencia,caso_base
+42,2024-10-21,Hospital San Borja Arriarán,253,3,0.9881422924901185,referencia,caso_base
+43,2024-10-28,Hospital San Borja Arriarán,263,14,0.9467680608365019,referencia,caso_base
+44,2024-11-04,Hospital San Borja Arriarán,248,5,0.9798387096774194,referencia,caso_base
+45,2024-11-11,Hospital San Borja Arriarán,301,32,0.893687707641196,referencia,caso_base
+46,2024-11-18,Hospital San Borja Arriarán,246,3,0.9878048780487805,referencia,caso_base
+47,2024-11-25,Hospital San Borja Arriarán,267,10,0.9625468164794008,referencia,caso_base
+48,2024-12-02,Hospital San Borja Arriarán,281,22,0.9217081850533808,referencia,caso_base
+49,2024-12-09,Hospital San Borja Arriarán,249,3,0.9879518072289156,referencia,caso_base
+50,2024-12-16,Hospital San Borja Arriarán,233,8,0.9656652360515021,referencia,caso_base
+51,2024-12-23,Hospital San Borja Arriarán,276,18,0.9347826086956522,referencia,caso_base
+0,2024-01-01,Ex Posta Central,254,0,1.0,referencia,caso_base
+1,2024-01-08,Ex Posta Central,247,11,0.9554655870445344,referencia,caso_base
+2,2024-01-15,Ex Posta Central,231,0,1.0,referencia,caso_base
+3,2024-01-22,Ex Posta Central,244,0,1.0,referencia,caso_base
+4,2024-01-29,Ex Posta Central,221,0,1.0,referencia,caso_base
+5,2024-02-05,Ex Posta Central,230,0,1.0,referencia,caso_base
+6,2024-02-12,Ex Posta Central,249,3,0.9879518072289156,referencia,caso_base
+7,2024-02-19,Ex Posta Central,243,8,0.9670781893004116,referencia,caso_base
+8,2024-02-26,Ex Posta Central,224,0,1.0,referencia,caso_base
+9,2024-03-04,Ex Posta Central,219,4,0.9817351598173516,referencia,caso_base
+10,2024-03-11,Ex Posta Central,245,3,0.9877551020408163,referencia,caso_base
+11,2024-03-18,Ex Posta Central,232,4,0.9827586206896551,referencia,caso_base
+12,2024-03-25,Ex Posta Central,260,21,0.9192307692307692,referencia,caso_base
+13,2024-04-01,Ex Posta Central,242,2,0.9917355371900827,referencia,caso_base
+14,2024-04-08,Ex Posta Central,234,2,0.9914529914529915,referencia,caso_base
+15,2024-04-15,Ex Posta Central,260,17,0.9346153846153846,referencia,caso_base
+16,2024-04-22,Ex Posta Central,246,0,1.0,referencia,caso_base
+17,2024-04-29,Ex Posta Central,248,3,0.9879032258064516,referencia,caso_base
+18,2024-05-06,Ex Posta Central,208,0,1.0,referencia,caso_base
+19,2024-05-13,Ex Posta Central,242,3,0.987603305785124,referencia,caso_base
+20,2024-05-20,Ex Posta Central,275,7,0.9745454545454545,referencia,caso_base
+21,2024-05-27,Ex Posta Central,249,8,0.9678714859437751,referencia,caso_base
+22,2024-06-03,Ex Posta Central,230,0,1.0,referencia,caso_base
+23,2024-06-10,Ex Posta Central,264,9,0.9659090909090909,referencia,caso_base
+24,2024-06-17,Ex Posta Central,247,2,0.9919028340080972,referencia,caso_base
+25,2024-06-24,Ex Posta Central,238,2,0.9915966386554622,referencia,caso_base
+26,2024-07-01,Ex Posta Central,206,0,1.0,referencia,caso_base
+27,2024-07-08,Ex Posta Central,239,6,0.9748953974895398,referencia,caso_base
+28,2024-07-15,Ex Posta Central,248,10,0.9596774193548387,referencia,caso_base
+29,2024-07-22,Ex Posta Central,255,11,0.9568627450980393,referencia,caso_base
+30,2024-07-29,Ex Posta Central,229,6,0.9737991266375546,referencia,caso_base
+31,2024-08-05,Ex Posta Central,232,0,1.0,referencia,caso_base
+32,2024-08-12,Ex Posta Central,267,5,0.9812734082397003,referencia,caso_base
+33,2024-08-19,Ex Posta Central,235,1,0.9957446808510638,referencia,caso_base
+34,2024-08-26,Ex Posta Central,248,7,0.9717741935483871,referencia,caso_base
+35,2024-09-02,Ex Posta Central,239,5,0.9790794979079498,referencia,caso_base
+36,2024-09-09,Ex Posta Central,218,0,1.0,referencia,caso_base
+37,2024-09-16,Ex Posta Central,247,5,0.979757085020243,referencia,caso_base
+38,2024-09-23,Ex Posta Central,261,14,0.946360153256705,referencia,caso_base
+39,2024-09-30,Ex Posta Central,270,6,0.9777777777777777,referencia,caso_base
+40,2024-10-07,Ex Posta Central,232,0,1.0,referencia,caso_base
+41,2024-10-14,Ex Posta Central,246,3,0.9878048780487805,referencia,caso_base
+42,2024-10-21,Ex Posta Central,262,11,0.9580152671755725,referencia,caso_base
+43,2024-10-28,Ex Posta Central,251,13,0.9482071713147411,referencia,caso_base
+44,2024-11-04,Ex Posta Central,265,8,0.969811320754717,referencia,caso_base
+45,2024-11-11,Ex Posta Central,231,1,0.9956709956709957,referencia,caso_base
+46,2024-11-18,Ex Posta Central,245,0,1.0,referencia,caso_base
+47,2024-11-25,Ex Posta Central,268,15,0.9440298507462687,referencia,caso_base
+48,2024-12-02,Ex Posta Central,211,0,1.0,referencia,caso_base
+49,2024-12-09,Ex Posta Central,250,7,0.972,referencia,caso_base
+50,2024-12-16,Ex Posta Central,237,7,0.9704641350210971,referencia,caso_base
+51,2024-12-23,Ex Posta Central,249,2,0.9919678714859438,referencia,caso_base
+0,2024-01-01,Hospital del Salvador,213,0,1.0,referencia,caso_base
+1,2024-01-08,Hospital del Salvador,249,0,1.0,referencia,caso_base
+2,2024-01-15,Hospital del Salvador,272,15,0.9448529411764706,referencia,caso_base
+3,2024-01-22,Hospital del Salvador,253,5,0.9802371541501976,referencia,caso_base
+4,2024-01-29,Hospital del Salvador,253,7,0.9723320158102767,referencia,caso_base
+5,2024-02-05,Hospital del Salvador,248,2,0.9919354838709677,referencia,caso_base
+6,2024-02-12,Hospital del Salvador,247,1,0.9959514170040485,referencia,caso_base
+7,2024-02-19,Hospital del Salvador,281,26,0.9074733096085409,referencia,caso_base
+8,2024-02-26,Hospital del Salvador,240,4,0.9833333333333333,referencia,caso_base
+9,2024-03-04,Hospital del Salvador,250,3,0.988,referencia,caso_base
+10,2024-03-11,Hospital del Salvador,248,9,0.9637096774193549,referencia,caso_base
+11,2024-03-18,Hospital del Salvador,242,10,0.9586776859504132,referencia,caso_base
+12,2024-03-25,Hospital del Salvador,253,8,0.9683794466403162,referencia,caso_base
+13,2024-04-01,Hospital del Salvador,268,14,0.9477611940298507,referencia,caso_base
+14,2024-04-08,Hospital del Salvador,292,25,0.9143835616438356,referencia,caso_base
+15,2024-04-15,Hospital del Salvador,234,6,0.9743589743589743,referencia,caso_base
+16,2024-04-22,Hospital del Salvador,248,5,0.9798387096774194,referencia,caso_base
+17,2024-04-29,Hospital del Salvador,217,0,1.0,referencia,caso_base
+18,2024-05-06,Hospital del Salvador,241,6,0.975103734439834,referencia,caso_base
+19,2024-05-13,Hospital del Salvador,231,0,1.0,referencia,caso_base
+20,2024-05-20,Hospital del Salvador,269,5,0.9814126394052045,referencia,caso_base
+21,2024-05-27,Hospital del Salvador,280,23,0.9178571428571428,referencia,caso_base
+22,2024-06-03,Hospital del Salvador,237,4,0.9831223628691983,referencia,caso_base
+23,2024-06-10,Hospital del Salvador,265,18,0.9320754716981132,referencia,caso_base
+24,2024-06-17,Hospital del Salvador,240,0,1.0,referencia,caso_base
+25,2024-06-24,Hospital del Salvador,244,2,0.9918032786885246,referencia,caso_base
+26,2024-07-01,Hospital del Salvador,249,2,0.9919678714859438,referencia,caso_base
+27,2024-07-08,Hospital del Salvador,257,10,0.9610894941634242,referencia,caso_base
+28,2024-07-15,Hospital del Salvador,231,3,0.987012987012987,referencia,caso_base
+29,2024-07-22,Hospital del Salvador,259,0,1.0,referencia,caso_base
+30,2024-07-29,Hospital del Salvador,238,5,0.9789915966386554,referencia,caso_base
+31,2024-08-05,Hospital del Salvador,263,10,0.9619771863117871,referencia,caso_base
+32,2024-08-12,Hospital del Salvador,251,6,0.9760956175298805,referencia,caso_base
+33,2024-08-19,Hospital del Salvador,245,3,0.9877551020408163,referencia,caso_base
+34,2024-08-26,Hospital del Salvador,216,0,1.0,referencia,caso_base
+35,2024-09-02,Hospital del Salvador,260,23,0.9115384615384615,referencia,caso_base
+36,2024-09-09,Hospital del Salvador,253,1,0.9960474308300395,referencia,caso_base
+37,2024-09-16,Hospital del Salvador,245,3,0.9877551020408163,referencia,caso_base
+38,2024-09-23,Hospital del Salvador,248,5,0.9798387096774194,referencia,caso_base
+39,2024-09-30,Hospital del Salvador,257,9,0.9649805447470817,referencia,caso_base
+40,2024-10-07,Hospital del Salvador,244,4,0.9836065573770492,referencia,caso_base
+41,2024-10-14,Hospital del Salvador,252,1,0.996031746031746,referencia,caso_base
+42,2024-10-21,Hospital del Salvador,243,0,1.0,referencia,caso_base
+43,2024-10-28,Hospital del Salvador,215,1,0.9953488372093023,referencia,caso_base
+44,2024-11-04,Hospital del Salvador,247,8,0.9676113360323887,referencia,caso_base
+45,2024-11-11,Hospital del Salvador,243,7,0.9711934156378601,referencia,caso_base
+46,2024-11-18,Hospital del Salvador,231,0,1.0,referencia,caso_base
+47,2024-11-25,Hospital del Salvador,250,6,0.976,referencia,caso_base
+48,2024-12-02,Hospital del Salvador,273,12,0.9560439560439561,referencia,caso_base
+49,2024-12-09,Hospital del Salvador,224,0,1.0,referencia,caso_base
+50,2024-12-16,Hospital del Salvador,255,2,0.9921568627450981,referencia,caso_base
+51,2024-12-23,Hospital del Salvador,256,9,0.96484375,referencia,caso_base
+0,2024-01-01,Hospital Luis Tisné,131,0,1.0,referencia,caso_base
+1,2024-01-08,Hospital Luis Tisné,99,0,1.0,referencia,caso_base
+2,2024-01-15,Hospital Luis Tisné,112,0,1.0,referencia,caso_base
+3,2024-01-22,Hospital Luis Tisné,116,0,1.0,referencia,caso_base
+4,2024-01-29,Hospital Luis Tisné,114,0,1.0,referencia,caso_base
+5,2024-02-05,Hospital Luis Tisné,115,0,1.0,referencia,caso_base
+6,2024-02-12,Hospital Luis Tisné,117,0,1.0,referencia,caso_base
+7,2024-02-19,Hospital Luis Tisné,111,0,1.0,referencia,caso_base
+8,2024-02-26,Hospital Luis Tisné,102,0,1.0,referencia,caso_base
+9,2024-03-04,Hospital Luis Tisné,120,0,1.0,referencia,caso_base
+10,2024-03-11,Hospital Luis Tisné,119,0,1.0,referencia,caso_base
+11,2024-03-18,Hospital Luis Tisné,114,0,1.0,referencia,caso_base
+12,2024-03-25,Hospital Luis Tisné,112,0,1.0,referencia,caso_base
+13,2024-04-01,Hospital Luis Tisné,110,0,1.0,referencia,caso_base
+14,2024-04-08,Hospital Luis Tisné,101,0,1.0,referencia,caso_base
+15,2024-04-15,Hospital Luis Tisné,90,0,1.0,referencia,caso_base
+16,2024-04-22,Hospital Luis Tisné,112,0,1.0,referencia,caso_base
+17,2024-04-29,Hospital Luis Tisné,108,0,1.0,referencia,caso_base
+18,2024-05-06,Hospital Luis Tisné,105,0,1.0,referencia,caso_base
+19,2024-05-13,Hospital Luis Tisné,121,0,1.0,referencia,caso_base
+20,2024-05-20,Hospital Luis Tisné,129,0,1.0,referencia,caso_base
+21,2024-05-27,Hospital Luis Tisné,127,0,1.0,referencia,caso_base
+22,2024-06-03,Hospital Luis Tisné,113,0,1.0,referencia,caso_base
+23,2024-06-10,Hospital Luis Tisné,111,0,1.0,referencia,caso_base
+24,2024-06-17,Hospital Luis Tisné,110,0,1.0,referencia,caso_base
+25,2024-06-24,Hospital Luis Tisné,118,0,1.0,referencia,caso_base
+26,2024-07-01,Hospital Luis Tisné,109,0,1.0,referencia,caso_base
+27,2024-07-08,Hospital Luis Tisné,119,0,1.0,referencia,caso_base
+28,2024-07-15,Hospital Luis Tisné,101,0,1.0,referencia,caso_base
+29,2024-07-22,Hospital Luis Tisné,115,0,1.0,referencia,caso_base
+30,2024-07-29,Hospital Luis Tisné,107,0,1.0,referencia,caso_base
+31,2024-08-05,Hospital Luis Tisné,117,0,1.0,referencia,caso_base
+32,2024-08-12,Hospital Luis Tisné,107,0,1.0,referencia,caso_base
+33,2024-08-19,Hospital Luis Tisné,106,0,1.0,referencia,caso_base
+34,2024-08-26,Hospital Luis Tisné,113,0,1.0,referencia,caso_base
+35,2024-09-02,Hospital Luis Tisné,124,0,1.0,referencia,caso_base
+36,2024-09-09,Hospital Luis Tisné,107,0,1.0,referencia,caso_base
+37,2024-09-16,Hospital Luis Tisné,123,0,1.0,referencia,caso_base
+38,2024-09-23,Hospital Luis Tisné,112,0,1.0,referencia,caso_base
+39,2024-09-30,Hospital Luis Tisné,100,0,1.0,referencia,caso_base
+40,2024-10-07,Hospital Luis Tisné,103,0,1.0,referencia,caso_base
+41,2024-10-14,Hospital Luis Tisné,108,0,1.0,referencia,caso_base
+42,2024-10-21,Hospital Luis Tisné,115,0,1.0,referencia,caso_base
+43,2024-10-28,Hospital Luis Tisné,108,0,1.0,referencia,caso_base
+44,2024-11-04,Hospital Luis Tisné,102,0,1.0,referencia,caso_base
+45,2024-11-11,Hospital Luis Tisné,117,0,1.0,referencia,caso_base
+46,2024-11-18,Hospital Luis Tisné,124,0,1.0,referencia,caso_base
+47,2024-11-25,Hospital Luis Tisné,107,0,1.0,referencia,caso_base
+48,2024-12-02,Hospital Luis Tisné,101,0,1.0,referencia,caso_base
+49,2024-12-09,Hospital Luis Tisné,123,0,1.0,referencia,caso_base
+50,2024-12-16,Hospital Luis Tisné,110,0,1.0,referencia,caso_base
+51,2024-12-23,Hospital Luis Tisné,124,0,1.0,referencia,caso_base
+0,2024-01-01,Hospital Calvo Mackenna,342,90,0.736842105263158,referencia,caso_base
+1,2024-01-08,Hospital Calvo Mackenna,262,36,0.8625954198473282,referencia,caso_base
+2,2024-01-15,Hospital Calvo Mackenna,321,65,0.7975077881619937,referencia,caso_base
+3,2024-01-22,Hospital Calvo Mackenna,372,94,0.7473118279569892,referencia,caso_base
+4,2024-01-29,Hospital Calvo Mackenna,347,106,0.6945244956772334,referencia,caso_base
+5,2024-02-05,Hospital Calvo Mackenna,290,45,0.8448275862068966,referencia,caso_base
+6,2024-02-12,Hospital Calvo Mackenna,316,73,0.7689873417721519,referencia,caso_base
+7,2024-02-19,Hospital Calvo Mackenna,368,86,0.7663043478260869,referencia,caso_base
+8,2024-02-26,Hospital Calvo Mackenna,266,28,0.8947368421052632,referencia,caso_base
+9,2024-03-04,Hospital Calvo Mackenna,286,51,0.8216783216783217,referencia,caso_base
+10,2024-03-11,Hospital Calvo Mackenna,217,5,0.9769585253456221,referencia,caso_base
+11,2024-03-18,Hospital Calvo Mackenna,316,62,0.8037974683544304,referencia,caso_base
+12,2024-03-25,Hospital Calvo Mackenna,299,38,0.8729096989966555,referencia,caso_base
+13,2024-04-01,Hospital Calvo Mackenna,354,83,0.7655367231638418,referencia,caso_base
+14,2024-04-08,Hospital Calvo Mackenna,298,30,0.8993288590604027,referencia,caso_base
+15,2024-04-15,Hospital Calvo Mackenna,287,76,0.735191637630662,referencia,caso_base
+16,2024-04-22,Hospital Calvo Mackenna,346,81,0.7658959537572254,referencia,caso_base
+17,2024-04-29,Hospital Calvo Mackenna,291,40,0.8625429553264605,referencia,caso_base
+18,2024-05-06,Hospital Calvo Mackenna,353,69,0.8045325779036827,referencia,caso_base
+19,2024-05-13,Hospital Calvo Mackenna,308,32,0.8961038961038961,referencia,caso_base
+20,2024-05-20,Hospital Calvo Mackenna,379,102,0.7308707124010554,referencia,caso_base
+21,2024-05-27,Hospital Calvo Mackenna,320,82,0.74375,referencia,caso_base
+22,2024-06-03,Hospital Calvo Mackenna,347,72,0.792507204610951,referencia,caso_base
+23,2024-06-10,Hospital Calvo Mackenna,286,22,0.9230769230769231,referencia,caso_base
+24,2024-06-17,Hospital Calvo Mackenna,361,84,0.7673130193905817,referencia,caso_base
+25,2024-06-24,Hospital Calvo Mackenna,285,37,0.8701754385964913,referencia,caso_base
+26,2024-07-01,Hospital Calvo Mackenna,412,146,0.645631067961165,referencia,caso_base
+27,2024-07-08,Hospital Calvo Mackenna,297,15,0.9494949494949495,referencia,caso_base
+28,2024-07-15,Hospital Calvo Mackenna,331,60,0.8187311178247734,referencia,caso_base
+29,2024-07-22,Hospital Calvo Mackenna,278,31,0.8884892086330936,referencia,caso_base
+30,2024-07-29,Hospital Calvo Mackenna,229,21,0.9082969432314411,referencia,caso_base
+31,2024-08-05,Hospital Calvo Mackenna,324,78,0.7592592592592593,referencia,caso_base
+32,2024-08-12,Hospital Calvo Mackenna,421,158,0.6247030878859858,referencia,caso_base
+33,2024-08-19,Hospital Calvo Mackenna,218,14,0.9357798165137614,referencia,caso_base
+34,2024-08-26,Hospital Calvo Mackenna,342,75,0.7807017543859649,referencia,caso_base
+35,2024-09-02,Hospital Calvo Mackenna,385,115,0.7012987012987013,referencia,caso_base
+36,2024-09-09,Hospital Calvo Mackenna,316,66,0.7911392405063291,referencia,caso_base
+37,2024-09-16,Hospital Calvo Mackenna,345,65,0.8115942028985508,referencia,caso_base
+38,2024-09-23,Hospital Calvo Mackenna,264,47,0.821969696969697,referencia,caso_base
+39,2024-09-30,Hospital Calvo Mackenna,375,110,0.7066666666666667,referencia,caso_base
+40,2024-10-07,Hospital Calvo Mackenna,325,64,0.803076923076923,referencia,caso_base
+41,2024-10-14,Hospital Calvo Mackenna,276,29,0.894927536231884,referencia,caso_base
+42,2024-10-21,Hospital Calvo Mackenna,317,81,0.7444794952681388,referencia,caso_base
+43,2024-10-28,Hospital Calvo Mackenna,337,75,0.7774480712166172,referencia,caso_base
+44,2024-11-04,Hospital Calvo Mackenna,353,92,0.7393767705382437,referencia,caso_base
+45,2024-11-11,Hospital Calvo Mackenna,372,110,0.7043010752688172,referencia,caso_base
+46,2024-11-18,Hospital Calvo Mackenna,264,27,0.8977272727272727,referencia,caso_base
+47,2024-11-25,Hospital Calvo Mackenna,375,136,0.6373333333333333,referencia,caso_base
+48,2024-12-02,Hospital Calvo Mackenna,381,112,0.7060367454068242,referencia,caso_base
+49,2024-12-09,Hospital Calvo Mackenna,367,109,0.7029972752043596,referencia,caso_base
+50,2024-12-16,Hospital Calvo Mackenna,412,163,0.604368932038835,referencia,caso_base
+51,2024-12-23,Hospital Calvo Mackenna,332,62,0.8132530120481928,referencia,caso_base
+0,2024-01-01,Instituto Neurocirugía,91,2,0.978021978021978,referencia,caso_base
+1,2024-01-08,Instituto Neurocirugía,89,4,0.9550561797752809,referencia,caso_base
+2,2024-01-15,Instituto Neurocirugía,88,2,0.9772727272727273,referencia,caso_base
+3,2024-01-22,Instituto Neurocirugía,85,1,0.9882352941176471,referencia,caso_base
+4,2024-01-29,Instituto Neurocirugía,79,0,1.0,referencia,caso_base
+5,2024-02-05,Instituto Neurocirugía,81,0,1.0,referencia,caso_base
+6,2024-02-12,Instituto Neurocirugía,81,3,0.962962962962963,referencia,caso_base
+7,2024-02-19,Instituto Neurocirugía,82,0,1.0,referencia,caso_base
+8,2024-02-26,Instituto Neurocirugía,83,0,1.0,referencia,caso_base
+9,2024-03-04,Instituto Neurocirugía,84,0,1.0,referencia,caso_base
+10,2024-03-11,Instituto Neurocirugía,83,4,0.9518072289156626,referencia,caso_base
+11,2024-03-18,Instituto Neurocirugía,74,0,1.0,referencia,caso_base
+12,2024-03-25,Instituto Neurocirugía,83,0,1.0,referencia,caso_base
+13,2024-04-01,Instituto Neurocirugía,92,8,0.9130434782608696,referencia,caso_base
+14,2024-04-08,Instituto Neurocirugía,89,3,0.9662921348314607,referencia,caso_base
+15,2024-04-15,Instituto Neurocirugía,99,8,0.9191919191919192,referencia,caso_base
+16,2024-04-22,Instituto Neurocirugía,88,5,0.9431818181818182,referencia,caso_base
+17,2024-04-29,Instituto Neurocirugía,82,4,0.9512195121951219,referencia,caso_base
+18,2024-05-06,Instituto Neurocirugía,97,4,0.9587628865979382,referencia,caso_base
+19,2024-05-13,Instituto Neurocirugía,80,1,0.9875,referencia,caso_base
+20,2024-05-20,Instituto Neurocirugía,91,5,0.945054945054945,referencia,caso_base
+21,2024-05-27,Instituto Neurocirugía,93,3,0.967741935483871,referencia,caso_base
+22,2024-06-03,Instituto Neurocirugía,86,3,0.9651162790697675,referencia,caso_base
+23,2024-06-10,Instituto Neurocirugía,78,1,0.9871794871794872,referencia,caso_base
+24,2024-06-17,Instituto Neurocirugía,87,0,1.0,referencia,caso_base
+25,2024-06-24,Instituto Neurocirugía,83,1,0.9879518072289156,referencia,caso_base
+26,2024-07-01,Instituto Neurocirugía,77,1,0.987012987012987,referencia,caso_base
+27,2024-07-08,Instituto Neurocirugía,85,2,0.9764705882352941,referencia,caso_base
+28,2024-07-15,Instituto Neurocirugía,98,7,0.9285714285714286,referencia,caso_base
+29,2024-07-22,Instituto Neurocirugía,82,3,0.9634146341463414,referencia,caso_base
+30,2024-07-29,Instituto Neurocirugía,78,0,1.0,referencia,caso_base
+31,2024-08-05,Instituto Neurocirugía,83,1,0.9879518072289156,referencia,caso_base
+32,2024-08-12,Instituto Neurocirugía,86,0,1.0,referencia,caso_base
+33,2024-08-19,Instituto Neurocirugía,102,10,0.9019607843137255,referencia,caso_base
+34,2024-08-26,Instituto Neurocirugía,85,3,0.9647058823529412,referencia,caso_base
+35,2024-09-02,Instituto Neurocirugía,89,1,0.9887640449438202,referencia,caso_base
+36,2024-09-09,Instituto Neurocirugía,87,1,0.9885057471264368,referencia,caso_base
+37,2024-09-16,Instituto Neurocirugía,88,1,0.9886363636363636,referencia,caso_base
+38,2024-09-23,Instituto Neurocirugía,82,2,0.975609756097561,referencia,caso_base
+39,2024-09-30,Instituto Neurocirugía,81,0,1.0,referencia,caso_base
+40,2024-10-07,Instituto Neurocirugía,87,4,0.9540229885057472,referencia,caso_base
+41,2024-10-14,Instituto Neurocirugía,86,8,0.9069767441860466,referencia,caso_base
+42,2024-10-21,Instituto Neurocirugía,82,3,0.9634146341463414,referencia,caso_base
+43,2024-10-28,Instituto Neurocirugía,79,1,0.9873417721518988,referencia,caso_base
+44,2024-11-04,Instituto Neurocirugía,84,1,0.9880952380952381,referencia,caso_base
+45,2024-11-11,Instituto Neurocirugía,94,2,0.9787234042553191,referencia,caso_base
+46,2024-11-18,Instituto Neurocirugía,86,3,0.9651162790697675,referencia,caso_base
+47,2024-11-25,Instituto Neurocirugía,80,0,1.0,referencia,caso_base
+48,2024-12-02,Instituto Neurocirugía,80,1,0.9875,referencia,caso_base
+49,2024-12-09,Instituto Neurocirugía,85,1,0.9882352941176471,referencia,caso_base
+50,2024-12-16,Instituto Neurocirugía,87,1,0.9885057471264368,referencia,caso_base
+51,2024-12-23,Instituto Neurocirugía,76,0,1.0,referencia,caso_base
+0,2024-01-01,Instituto Geriatría,58,0,1.0,referencia,caso_base
+1,2024-01-08,Instituto Geriatría,50,0,1.0,referencia,caso_base
+2,2024-01-15,Instituto Geriatría,56,0,1.0,referencia,caso_base
+3,2024-01-22,Instituto Geriatría,51,0,1.0,referencia,caso_base
+4,2024-01-29,Instituto Geriatría,50,0,1.0,referencia,caso_base
+5,2024-02-05,Instituto Geriatría,49,0,1.0,referencia,caso_base
+6,2024-02-12,Instituto Geriatría,60,0,1.0,referencia,caso_base
+7,2024-02-19,Instituto Geriatría,54,0,1.0,referencia,caso_base
+8,2024-02-26,Instituto Geriatría,58,0,1.0,referencia,caso_base
+9,2024-03-04,Instituto Geriatría,48,0,1.0,referencia,caso_base
+10,2024-03-11,Instituto Geriatría,46,0,1.0,referencia,caso_base
+11,2024-03-18,Instituto Geriatría,51,0,1.0,referencia,caso_base
+12,2024-03-25,Instituto Geriatría,55,0,1.0,referencia,caso_base
+13,2024-04-01,Instituto Geriatría,54,0,1.0,referencia,caso_base
+14,2024-04-08,Instituto Geriatría,50,0,1.0,referencia,caso_base
+15,2024-04-15,Instituto Geriatría,54,0,1.0,referencia,caso_base
+16,2024-04-22,Instituto Geriatría,50,0,1.0,referencia,caso_base
+17,2024-04-29,Instituto Geriatría,50,0,1.0,referencia,caso_base
+18,2024-05-06,Instituto Geriatría,54,0,1.0,referencia,caso_base
+19,2024-05-13,Instituto Geriatría,51,0,1.0,referencia,caso_base
+20,2024-05-20,Instituto Geriatría,55,0,1.0,referencia,caso_base
+21,2024-05-27,Instituto Geriatría,53,0,1.0,referencia,caso_base
+22,2024-06-03,Instituto Geriatría,51,0,1.0,referencia,caso_base
+23,2024-06-10,Instituto Geriatría,55,0,1.0,referencia,caso_base
+24,2024-06-17,Instituto Geriatría,56,0,1.0,referencia,caso_base
+25,2024-06-24,Instituto Geriatría,49,0,1.0,referencia,caso_base
+26,2024-07-01,Instituto Geriatría,51,0,1.0,referencia,caso_base
+27,2024-07-08,Instituto Geriatría,55,0,1.0,referencia,caso_base
+28,2024-07-15,Instituto Geriatría,52,0,1.0,referencia,caso_base
+29,2024-07-22,Instituto Geriatría,49,0,1.0,referencia,caso_base
+30,2024-07-29,Instituto Geriatría,50,0,1.0,referencia,caso_base
+31,2024-08-05,Instituto Geriatría,45,0,1.0,referencia,caso_base
+32,2024-08-12,Instituto Geriatría,54,0,1.0,referencia,caso_base
+33,2024-08-19,Instituto Geriatría,50,0,1.0,referencia,caso_base
+34,2024-08-26,Instituto Geriatría,54,0,1.0,referencia,caso_base
+35,2024-09-02,Instituto Geriatría,54,0,1.0,referencia,caso_base
+36,2024-09-09,Instituto Geriatría,46,0,1.0,referencia,caso_base
+37,2024-09-16,Instituto Geriatría,45,0,1.0,referencia,caso_base
+38,2024-09-23,Instituto Geriatría,51,0,1.0,referencia,caso_base
+39,2024-09-30,Instituto Geriatría,52,0,1.0,referencia,caso_base
+40,2024-10-07,Instituto Geriatría,52,0,1.0,referencia,caso_base
+41,2024-10-14,Instituto Geriatría,51,0,1.0,referencia,caso_base
+42,2024-10-21,Instituto Geriatría,53,0,1.0,referencia,caso_base
+43,2024-10-28,Instituto Geriatría,49,0,1.0,referencia,caso_base
+44,2024-11-04,Instituto Geriatría,52,0,1.0,referencia,caso_base
+45,2024-11-11,Instituto Geriatría,51,0,1.0,referencia,caso_base
+46,2024-11-18,Instituto Geriatría,51,0,1.0,referencia,caso_base
+47,2024-11-25,Instituto Geriatría,48,0,1.0,referencia,caso_base
+48,2024-12-02,Instituto Geriatría,47,0,1.0,referencia,caso_base
+49,2024-12-09,Instituto Geriatría,49,0,1.0,referencia,caso_base
+50,2024-12-16,Instituto Geriatría,58,0,1.0,referencia,caso_base
+51,2024-12-23,Instituto Geriatría,47,0,1.0,referencia,caso_base
+0,2024-01-01,Hospital Barros Luco,218,0,1.0,referencia,caso_base
+1,2024-01-08,Hospital Barros Luco,233,0,1.0,referencia,caso_base
+2,2024-01-15,Hospital Barros Luco,233,0,1.0,referencia,caso_base
+3,2024-01-22,Hospital Barros Luco,215,0,1.0,referencia,caso_base
+4,2024-01-29,Hospital Barros Luco,213,0,1.0,referencia,caso_base
+5,2024-02-05,Hospital Barros Luco,220,0,1.0,referencia,caso_base
+6,2024-02-12,Hospital Barros Luco,199,0,1.0,referencia,caso_base
+7,2024-02-19,Hospital Barros Luco,224,0,1.0,referencia,caso_base
+8,2024-02-26,Hospital Barros Luco,184,0,1.0,referencia,caso_base
+9,2024-03-04,Hospital Barros Luco,214,0,1.0,referencia,caso_base
+10,2024-03-11,Hospital Barros Luco,224,0,1.0,referencia,caso_base
+11,2024-03-18,Hospital Barros Luco,222,0,1.0,referencia,caso_base
+12,2024-03-25,Hospital Barros Luco,213,0,1.0,referencia,caso_base
+13,2024-04-01,Hospital Barros Luco,205,0,1.0,referencia,caso_base
+14,2024-04-08,Hospital Barros Luco,197,0,1.0,referencia,caso_base
+15,2024-04-15,Hospital Barros Luco,242,0,1.0,referencia,caso_base
+16,2024-04-22,Hospital Barros Luco,200,0,1.0,referencia,caso_base
+17,2024-04-29,Hospital Barros Luco,193,0,1.0,referencia,caso_base
+18,2024-05-06,Hospital Barros Luco,215,0,1.0,referencia,caso_base
+19,2024-05-13,Hospital Barros Luco,202,0,1.0,referencia,caso_base
+20,2024-05-20,Hospital Barros Luco,239,4,0.9832635983263598,referencia,caso_base
+21,2024-05-27,Hospital Barros Luco,207,0,1.0,referencia,caso_base
+22,2024-06-03,Hospital Barros Luco,213,0,1.0,referencia,caso_base
+23,2024-06-10,Hospital Barros Luco,243,0,1.0,referencia,caso_base
+24,2024-06-17,Hospital Barros Luco,231,0,1.0,referencia,caso_base
+25,2024-06-24,Hospital Barros Luco,216,4,0.9814814814814815,referencia,caso_base
+26,2024-07-01,Hospital Barros Luco,235,8,0.9659574468085106,referencia,caso_base
+27,2024-07-08,Hospital Barros Luco,215,0,1.0,referencia,caso_base
+28,2024-07-15,Hospital Barros Luco,199,0,1.0,referencia,caso_base
+29,2024-07-22,Hospital Barros Luco,215,0,1.0,referencia,caso_base
+30,2024-07-29,Hospital Barros Luco,199,0,1.0,referencia,caso_base
+31,2024-08-05,Hospital Barros Luco,211,0,1.0,referencia,caso_base
+32,2024-08-12,Hospital Barros Luco,221,0,1.0,referencia,caso_base
+33,2024-08-19,Hospital Barros Luco,229,0,1.0,referencia,caso_base
+34,2024-08-26,Hospital Barros Luco,206,0,1.0,referencia,caso_base
+35,2024-09-02,Hospital Barros Luco,203,0,1.0,referencia,caso_base
+36,2024-09-09,Hospital Barros Luco,205,0,1.0,referencia,caso_base
+37,2024-09-16,Hospital Barros Luco,201,0,1.0,referencia,caso_base
+38,2024-09-23,Hospital Barros Luco,204,1,0.9950980392156863,referencia,caso_base
+39,2024-09-30,Hospital Barros Luco,236,0,1.0,referencia,caso_base
+40,2024-10-07,Hospital Barros Luco,218,0,1.0,referencia,caso_base
+41,2024-10-14,Hospital Barros Luco,233,1,0.9957081545064378,referencia,caso_base
+42,2024-10-21,Hospital Barros Luco,210,0,1.0,referencia,caso_base
+43,2024-10-28,Hospital Barros Luco,245,3,0.9877551020408163,referencia,caso_base
+44,2024-11-04,Hospital Barros Luco,206,0,1.0,referencia,caso_base
+45,2024-11-11,Hospital Barros Luco,245,8,0.9673469387755103,referencia,caso_base
+46,2024-11-18,Hospital Barros Luco,216,0,1.0,referencia,caso_base
+47,2024-11-25,Hospital Barros Luco,215,0,1.0,referencia,caso_base
+48,2024-12-02,Hospital Barros Luco,201,0,1.0,referencia,caso_base
+49,2024-12-09,Hospital Barros Luco,230,0,1.0,referencia,caso_base
+50,2024-12-16,Hospital Barros Luco,217,0,1.0,referencia,caso_base
+51,2024-12-23,Hospital Barros Luco,217,0,1.0,referencia,caso_base
+0,2024-01-01,Hospital Exequiel González Cortés,331,49,0.851963746223565,referencia,caso_base
+1,2024-01-08,Hospital Exequiel González Cortés,340,55,0.8382352941176471,referencia,caso_base
+2,2024-01-15,Hospital Exequiel González Cortés,313,38,0.8785942492012779,referencia,caso_base
+3,2024-01-22,Hospital Exequiel González Cortés,314,34,0.89171974522293,referencia,caso_base
+4,2024-01-29,Hospital Exequiel González Cortés,309,28,0.9093851132686084,referencia,caso_base
+5,2024-02-05,Hospital Exequiel González Cortés,336,55,0.8363095238095238,referencia,caso_base
+6,2024-02-12,Hospital Exequiel González Cortés,351,66,0.811965811965812,referencia,caso_base
+7,2024-02-19,Hospital Exequiel González Cortés,301,31,0.8970099667774086,referencia,caso_base
+8,2024-02-26,Hospital Exequiel González Cortés,330,51,0.8454545454545455,referencia,caso_base
+9,2024-03-04,Hospital Exequiel González Cortés,344,59,0.8284883720930233,referencia,caso_base
+10,2024-03-11,Hospital Exequiel González Cortés,304,50,0.8355263157894737,referencia,caso_base
+11,2024-03-18,Hospital Exequiel González Cortés,294,39,0.8673469387755102,referencia,caso_base
+12,2024-03-25,Hospital Exequiel González Cortés,334,61,0.8173652694610778,referencia,caso_base
+13,2024-04-01,Hospital Exequiel González Cortés,302,38,0.8741721854304636,referencia,caso_base
+14,2024-04-08,Hospital Exequiel González Cortés,295,21,0.9288135593220339,referencia,caso_base
+15,2024-04-15,Hospital Exequiel González Cortés,309,37,0.8802588996763754,referencia,caso_base
+16,2024-04-22,Hospital Exequiel González Cortés,318,50,0.8427672955974843,referencia,caso_base
+17,2024-04-29,Hospital Exequiel González Cortés,331,47,0.8580060422960725,referencia,caso_base
+18,2024-05-06,Hospital Exequiel González Cortés,376,95,0.7473404255319149,referencia,caso_base
+19,2024-05-13,Hospital Exequiel González Cortés,332,58,0.8253012048192772,referencia,caso_base
+20,2024-05-20,Hospital Exequiel González Cortés,339,53,0.8436578171091446,referencia,caso_base
+21,2024-05-27,Hospital Exequiel González Cortés,331,53,0.8398791540785498,referencia,caso_base
+22,2024-06-03,Hospital Exequiel González Cortés,314,48,0.8471337579617835,referencia,caso_base
+23,2024-06-10,Hospital Exequiel González Cortés,298,42,0.8590604026845637,referencia,caso_base
+24,2024-06-17,Hospital Exequiel González Cortés,332,50,0.8493975903614458,referencia,caso_base
+25,2024-06-24,Hospital Exequiel González Cortés,313,41,0.8690095846645367,referencia,caso_base
+26,2024-07-01,Hospital Exequiel González Cortés,360,73,0.7972222222222223,referencia,caso_base
+27,2024-07-08,Hospital Exequiel González Cortés,315,42,0.8666666666666667,referencia,caso_base
+28,2024-07-15,Hospital Exequiel González Cortés,365,80,0.7808219178082192,referencia,caso_base
+29,2024-07-22,Hospital Exequiel González Cortés,338,56,0.834319526627219,referencia,caso_base
+30,2024-07-29,Hospital Exequiel González Cortés,344,65,0.811046511627907,referencia,caso_base
+31,2024-08-05,Hospital Exequiel González Cortés,319,49,0.8463949843260188,referencia,caso_base
+32,2024-08-12,Hospital Exequiel González Cortés,356,69,0.8061797752808989,referencia,caso_base
+33,2024-08-19,Hospital Exequiel González Cortés,300,30,0.9,referencia,caso_base
+34,2024-08-26,Hospital Exequiel González Cortés,322,39,0.8788819875776397,referencia,caso_base
+35,2024-09-02,Hospital Exequiel González Cortés,360,82,0.7722222222222223,referencia,caso_base
+36,2024-09-09,Hospital Exequiel González Cortés,348,75,0.7844827586206897,referencia,caso_base
+37,2024-09-16,Hospital Exequiel González Cortés,331,53,0.8398791540785498,referencia,caso_base
+38,2024-09-23,Hospital Exequiel González Cortés,331,54,0.8368580060422961,referencia,caso_base
+39,2024-09-30,Hospital Exequiel González Cortés,328,51,0.8445121951219512,referencia,caso_base
+40,2024-10-07,Hospital Exequiel González Cortés,341,61,0.8211143695014662,referencia,caso_base
+41,2024-10-14,Hospital Exequiel González Cortés,295,35,0.8813559322033898,referencia,caso_base
+42,2024-10-21,Hospital Exequiel González Cortés,374,92,0.7540106951871658,referencia,caso_base
+43,2024-10-28,Hospital Exequiel González Cortés,325,51,0.8430769230769231,referencia,caso_base
+44,2024-11-04,Hospital Exequiel González Cortés,351,66,0.811965811965812,referencia,caso_base
+45,2024-11-11,Hospital Exequiel González Cortés,353,75,0.7875354107648725,referencia,caso_base
+46,2024-11-18,Hospital Exequiel González Cortés,351,75,0.7863247863247863,referencia,caso_base
+47,2024-11-25,Hospital Exequiel González Cortés,324,39,0.8796296296296297,referencia,caso_base
+48,2024-12-02,Hospital Exequiel González Cortés,319,49,0.8463949843260188,referencia,caso_base
+49,2024-12-09,Hospital Exequiel González Cortés,296,36,0.8783783783783784,referencia,caso_base
+50,2024-12-16,Hospital Exequiel González Cortés,302,40,0.8675496688741722,referencia,caso_base
+51,2024-12-23,Hospital Exequiel González Cortés,329,56,0.8297872340425532,referencia,caso_base
+0,2024-01-01,Hospital Lucio Córdova,66,0,1.0,referencia,caso_base
+1,2024-01-08,Hospital Lucio Córdova,66,0,1.0,referencia,caso_base
+2,2024-01-15,Hospital Lucio Córdova,66,0,1.0,referencia,caso_base
+3,2024-01-22,Hospital Lucio Córdova,62,0,1.0,referencia,caso_base
+4,2024-01-29,Hospital Lucio Córdova,67,0,1.0,referencia,caso_base
+5,2024-02-05,Hospital Lucio Córdova,65,0,1.0,referencia,caso_base
+6,2024-02-12,Hospital Lucio Córdova,68,0,1.0,referencia,caso_base
+7,2024-02-19,Hospital Lucio Córdova,77,0,1.0,referencia,caso_base
+8,2024-02-26,Hospital Lucio Córdova,72,0,1.0,referencia,caso_base
+9,2024-03-04,Hospital Lucio Córdova,76,1,0.9868421052631579,referencia,caso_base
+10,2024-03-11,Hospital Lucio Córdova,69,0,1.0,referencia,caso_base
+11,2024-03-18,Hospital Lucio Córdova,70,0,1.0,referencia,caso_base
+12,2024-03-25,Hospital Lucio Córdova,73,0,1.0,referencia,caso_base
+13,2024-04-01,Hospital Lucio Córdova,62,0,1.0,referencia,caso_base
+14,2024-04-08,Hospital Lucio Córdova,66,0,1.0,referencia,caso_base
+15,2024-04-15,Hospital Lucio Córdova,76,0,1.0,referencia,caso_base
+16,2024-04-22,Hospital Lucio Córdova,64,0,1.0,referencia,caso_base
+17,2024-04-29,Hospital Lucio Córdova,77,0,1.0,referencia,caso_base
+18,2024-05-06,Hospital Lucio Córdova,73,0,1.0,referencia,caso_base
+19,2024-05-13,Hospital Lucio Córdova,72,1,0.9861111111111112,referencia,caso_base
+20,2024-05-20,Hospital Lucio Córdova,66,0,1.0,referencia,caso_base
+21,2024-05-27,Hospital Lucio Córdova,71,0,1.0,referencia,caso_base
+22,2024-06-03,Hospital Lucio Córdova,71,0,1.0,referencia,caso_base
+23,2024-06-10,Hospital Lucio Córdova,66,0,1.0,referencia,caso_base
+24,2024-06-17,Hospital Lucio Córdova,67,0,1.0,referencia,caso_base
+25,2024-06-24,Hospital Lucio Córdova,67,0,1.0,referencia,caso_base
+26,2024-07-01,Hospital Lucio Córdova,65,0,1.0,referencia,caso_base
+27,2024-07-08,Hospital Lucio Córdova,70,0,1.0,referencia,caso_base
+28,2024-07-15,Hospital Lucio Córdova,66,0,1.0,referencia,caso_base
+29,2024-07-22,Hospital Lucio Córdova,64,0,1.0,referencia,caso_base
+30,2024-07-29,Hospital Lucio Córdova,75,0,1.0,referencia,caso_base
+31,2024-08-05,Hospital Lucio Córdova,65,0,1.0,referencia,caso_base
+32,2024-08-12,Hospital Lucio Córdova,70,0,1.0,referencia,caso_base
+33,2024-08-19,Hospital Lucio Córdova,67,0,1.0,referencia,caso_base
+34,2024-08-26,Hospital Lucio Córdova,67,0,1.0,referencia,caso_base
+35,2024-09-02,Hospital Lucio Córdova,71,0,1.0,referencia,caso_base
+36,2024-09-09,Hospital Lucio Córdova,69,1,0.9855072463768116,referencia,caso_base
+37,2024-09-16,Hospital Lucio Córdova,70,0,1.0,referencia,caso_base
+38,2024-09-23,Hospital Lucio Córdova,77,0,1.0,referencia,caso_base
+39,2024-09-30,Hospital Lucio Córdova,72,0,1.0,referencia,caso_base
+40,2024-10-07,Hospital Lucio Córdova,62,0,1.0,referencia,caso_base
+41,2024-10-14,Hospital Lucio Córdova,63,0,1.0,referencia,caso_base
+42,2024-10-21,Hospital Lucio Córdova,75,0,1.0,referencia,caso_base
+43,2024-10-28,Hospital Lucio Córdova,71,0,1.0,referencia,caso_base
+44,2024-11-04,Hospital Lucio Córdova,58,0,1.0,referencia,caso_base
+45,2024-11-11,Hospital Lucio Córdova,79,2,0.9746835443037974,referencia,caso_base
+46,2024-11-18,Hospital Lucio Córdova,73,0,1.0,referencia,caso_base
+47,2024-11-25,Hospital Lucio Córdova,72,0,1.0,referencia,caso_base
+48,2024-12-02,Hospital Lucio Córdova,68,0,1.0,referencia,caso_base
+49,2024-12-09,Hospital Lucio Córdova,70,0,1.0,referencia,caso_base
+50,2024-12-16,Hospital Lucio Córdova,76,1,0.9868421052631579,referencia,caso_base
+51,2024-12-23,Hospital Lucio Córdova,72,0,1.0,referencia,caso_base
+0,2024-01-01,Hospital El Pino,236,0,1.0,referencia,caso_base
+1,2024-01-08,Hospital El Pino,238,5,0.9789915966386554,referencia,caso_base
+2,2024-01-15,Hospital El Pino,253,5,0.9802371541501976,referencia,caso_base
+3,2024-01-22,Hospital El Pino,212,0,1.0,referencia,caso_base
+4,2024-01-29,Hospital El Pino,223,0,1.0,referencia,caso_base
+5,2024-02-05,Hospital El Pino,235,3,0.9872340425531915,referencia,caso_base
+6,2024-02-12,Hospital El Pino,215,0,1.0,referencia,caso_base
+7,2024-02-19,Hospital El Pino,213,0,1.0,referencia,caso_base
+8,2024-02-26,Hospital El Pino,250,8,0.968,referencia,caso_base
+9,2024-03-04,Hospital El Pino,227,4,0.9823788546255506,referencia,caso_base
+10,2024-03-11,Hospital El Pino,213,5,0.9765258215962441,referencia,caso_base
+11,2024-03-18,Hospital El Pino,201,0,1.0,referencia,caso_base
+12,2024-03-25,Hospital El Pino,216,0,1.0,referencia,caso_base
+13,2024-04-01,Hospital El Pino,222,0,1.0,referencia,caso_base
+14,2024-04-08,Hospital El Pino,238,0,1.0,referencia,caso_base
+15,2024-04-15,Hospital El Pino,217,0,1.0,referencia,caso_base
+16,2024-04-22,Hospital El Pino,207,0,1.0,referencia,caso_base
+17,2024-04-29,Hospital El Pino,245,0,1.0,referencia,caso_base
+18,2024-05-06,Hospital El Pino,205,0,1.0,referencia,caso_base
+19,2024-05-13,Hospital El Pino,236,0,1.0,referencia,caso_base
+20,2024-05-20,Hospital El Pino,235,6,0.9744680851063829,referencia,caso_base
+21,2024-05-27,Hospital El Pino,232,1,0.9956896551724138,referencia,caso_base
+22,2024-06-03,Hospital El Pino,196,0,1.0,referencia,caso_base
+23,2024-06-10,Hospital El Pino,233,0,1.0,referencia,caso_base
+24,2024-06-17,Hospital El Pino,205,0,1.0,referencia,caso_base
+25,2024-06-24,Hospital El Pino,227,0,1.0,referencia,caso_base
+26,2024-07-01,Hospital El Pino,223,1,0.9955156950672646,referencia,caso_base
+27,2024-07-08,Hospital El Pino,222,1,0.9954954954954955,referencia,caso_base
+28,2024-07-15,Hospital El Pino,247,8,0.9676113360323887,referencia,caso_base
+29,2024-07-22,Hospital El Pino,222,4,0.9819819819819819,referencia,caso_base
+30,2024-07-29,Hospital El Pino,227,2,0.9911894273127754,referencia,caso_base
+31,2024-08-05,Hospital El Pino,207,0,1.0,referencia,caso_base
+32,2024-08-12,Hospital El Pino,196,0,1.0,referencia,caso_base
+33,2024-08-19,Hospital El Pino,209,0,1.0,referencia,caso_base
+34,2024-08-26,Hospital El Pino,208,0,1.0,referencia,caso_base
+35,2024-09-02,Hospital El Pino,217,2,0.9907834101382489,referencia,caso_base
+36,2024-09-09,Hospital El Pino,217,6,0.9723502304147466,referencia,caso_base
+37,2024-09-16,Hospital El Pino,239,3,0.9874476987447699,referencia,caso_base
+38,2024-09-23,Hospital El Pino,220,0,1.0,referencia,caso_base
+39,2024-09-30,Hospital El Pino,225,0,1.0,referencia,caso_base
+40,2024-10-07,Hospital El Pino,245,2,0.9918367346938776,referencia,caso_base
+41,2024-10-14,Hospital El Pino,214,0,1.0,referencia,caso_base
+42,2024-10-21,Hospital El Pino,209,0,1.0,referencia,caso_base
+43,2024-10-28,Hospital El Pino,200,0,1.0,referencia,caso_base
+44,2024-11-04,Hospital El Pino,239,11,0.9539748953974896,referencia,caso_base
+45,2024-11-11,Hospital El Pino,226,0,1.0,referencia,caso_base
+46,2024-11-18,Hospital El Pino,221,0,1.0,referencia,caso_base
+47,2024-11-25,Hospital El Pino,204,0,1.0,referencia,caso_base
+48,2024-12-02,Hospital El Pino,214,1,0.9953271028037384,referencia,caso_base
+49,2024-12-09,Hospital El Pino,248,4,0.9838709677419355,referencia,caso_base
+50,2024-12-16,Hospital El Pino,198,0,1.0,referencia,caso_base
+51,2024-12-23,Hospital El Pino,248,2,0.9919354838709677,referencia,caso_base
+0,2024-01-01,Hospital Parroquial San Bernardo,156,2,0.9871794871794872,referencia,caso_base
+1,2024-01-08,Hospital Parroquial San Bernardo,155,3,0.9806451612903225,referencia,caso_base
+2,2024-01-15,Hospital Parroquial San Bernardo,171,4,0.9766081871345029,referencia,caso_base
+3,2024-01-22,Hospital Parroquial San Bernardo,167,4,0.9760479041916168,referencia,caso_base
+4,2024-01-29,Hospital Parroquial San Bernardo,164,5,0.9695121951219512,referencia,caso_base
+5,2024-02-05,Hospital Parroquial San Bernardo,158,4,0.9746835443037974,referencia,caso_base
+6,2024-02-12,Hospital Parroquial San Bernardo,171,12,0.9298245614035088,referencia,caso_base
+7,2024-02-19,Hospital Parroquial San Bernardo,171,5,0.9707602339181287,referencia,caso_base
+8,2024-02-26,Hospital Parroquial San Bernardo,169,3,0.9822485207100592,referencia,caso_base
+9,2024-03-04,Hospital Parroquial San Bernardo,154,5,0.9675324675324676,referencia,caso_base
+10,2024-03-11,Hospital Parroquial San Bernardo,154,1,0.9935064935064936,referencia,caso_base
+11,2024-03-18,Hospital Parroquial San Bernardo,172,4,0.9767441860465116,referencia,caso_base
+12,2024-03-25,Hospital Parroquial San Bernardo,168,13,0.9226190476190477,referencia,caso_base
+13,2024-04-01,Hospital Parroquial San Bernardo,164,6,0.9634146341463414,referencia,caso_base
+14,2024-04-08,Hospital Parroquial San Bernardo,170,4,0.9764705882352941,referencia,caso_base
+15,2024-04-15,Hospital Parroquial San Bernardo,172,0,1.0,referencia,caso_base
+16,2024-04-22,Hospital Parroquial San Bernardo,172,8,0.9534883720930233,referencia,caso_base
+17,2024-04-29,Hospital Parroquial San Bernardo,157,1,0.9936305732484076,referencia,caso_base
+18,2024-05-06,Hospital Parroquial San Bernardo,153,1,0.9934640522875817,referencia,caso_base
+19,2024-05-13,Hospital Parroquial San Bernardo,163,3,0.9815950920245399,referencia,caso_base
+20,2024-05-20,Hospital Parroquial San Bernardo,160,3,0.98125,referencia,caso_base
+21,2024-05-27,Hospital Parroquial San Bernardo,162,3,0.9814814814814815,referencia,caso_base
+22,2024-06-03,Hospital Parroquial San Bernardo,149,3,0.9798657718120806,referencia,caso_base
+23,2024-06-10,Hospital Parroquial San Bernardo,172,6,0.9651162790697675,referencia,caso_base
+24,2024-06-17,Hospital Parroquial San Bernardo,172,4,0.9767441860465116,referencia,caso_base
+25,2024-06-24,Hospital Parroquial San Bernardo,149,2,0.9865771812080537,referencia,caso_base
+26,2024-07-01,Hospital Parroquial San Bernardo,169,4,0.9763313609467456,referencia,caso_base
+27,2024-07-08,Hospital Parroquial San Bernardo,162,0,1.0,referencia,caso_base
+28,2024-07-15,Hospital Parroquial San Bernardo,162,4,0.9753086419753086,referencia,caso_base
+29,2024-07-22,Hospital Parroquial San Bernardo,158,1,0.9936708860759493,referencia,caso_base
+30,2024-07-29,Hospital Parroquial San Bernardo,138,0,1.0,referencia,caso_base
+31,2024-08-05,Hospital Parroquial San Bernardo,172,5,0.9709302325581395,referencia,caso_base
+32,2024-08-12,Hospital Parroquial San Bernardo,136,0,1.0,referencia,caso_base
+33,2024-08-19,Hospital Parroquial San Bernardo,165,1,0.9939393939393939,referencia,caso_base
+34,2024-08-26,Hospital Parroquial San Bernardo,143,0,1.0,referencia,caso_base
+35,2024-09-02,Hospital Parroquial San Bernardo,170,9,0.9470588235294117,referencia,caso_base
+36,2024-09-09,Hospital Parroquial San Bernardo,144,5,0.9652777777777778,referencia,caso_base
+37,2024-09-16,Hospital Parroquial San Bernardo,177,4,0.9774011299435028,referencia,caso_base
+38,2024-09-23,Hospital Parroquial San Bernardo,172,3,0.9825581395348837,referencia,caso_base
+39,2024-09-30,Hospital Parroquial San Bernardo,170,3,0.9823529411764705,referencia,caso_base
+40,2024-10-07,Hospital Parroquial San Bernardo,170,6,0.9647058823529412,referencia,caso_base
+41,2024-10-14,Hospital Parroquial San Bernardo,161,6,0.9627329192546584,referencia,caso_base
+42,2024-10-21,Hospital Parroquial San Bernardo,159,2,0.9874213836477987,referencia,caso_base
+43,2024-10-28,Hospital Parroquial San Bernardo,149,0,1.0,referencia,caso_base
+44,2024-11-04,Hospital Parroquial San Bernardo,161,3,0.9813664596273292,referencia,caso_base
+45,2024-11-11,Hospital Parroquial San Bernardo,183,9,0.9508196721311475,referencia,caso_base
+46,2024-11-18,Hospital Parroquial San Bernardo,152,0,1.0,referencia,caso_base
+47,2024-11-25,Hospital Parroquial San Bernardo,154,0,1.0,referencia,caso_base
+48,2024-12-02,Hospital Parroquial San Bernardo,170,15,0.9117647058823529,referencia,caso_base
+49,2024-12-09,Hospital Parroquial San Bernardo,146,0,1.0,referencia,caso_base
+50,2024-12-16,Hospital Parroquial San Bernardo,166,5,0.9698795180722891,referencia,caso_base
+51,2024-12-23,Hospital Parroquial San Bernardo,184,5,0.9728260869565217,referencia,caso_base
+0,2024-01-01,Hospital Sótero del Río,235,15,0.9361702127659575,referencia,caso_base
+1,2024-01-08,Hospital Sótero del Río,289,45,0.8442906574394464,referencia,caso_base
+2,2024-01-15,Hospital Sótero del Río,262,7,0.9732824427480916,referencia,caso_base
+3,2024-01-22,Hospital Sótero del Río,311,36,0.8842443729903537,referencia,caso_base
+4,2024-01-29,Hospital Sótero del Río,241,8,0.966804979253112,referencia,caso_base
+5,2024-02-05,Hospital Sótero del Río,245,23,0.9061224489795918,referencia,caso_base
+6,2024-02-12,Hospital Sótero del Río,354,84,0.7627118644067796,referencia,caso_base
+7,2024-02-19,Hospital Sótero del Río,307,52,0.8306188925081434,referencia,caso_base
+8,2024-02-26,Hospital Sótero del Río,211,11,0.9478672985781991,referencia,caso_base
+9,2024-03-04,Hospital Sótero del Río,313,69,0.7795527156549521,referencia,caso_base
+10,2024-03-11,Hospital Sótero del Río,245,28,0.8857142857142857,referencia,caso_base
+11,2024-03-18,Hospital Sótero del Río,342,79,0.7690058479532164,referencia,caso_base
+12,2024-03-25,Hospital Sótero del Río,256,11,0.95703125,referencia,caso_base
+13,2024-04-01,Hospital Sótero del Río,217,3,0.9861751152073732,referencia,caso_base
+14,2024-04-08,Hospital Sótero del Río,261,44,0.8314176245210728,referencia,caso_base
+15,2024-04-15,Hospital Sótero del Río,239,11,0.9539748953974896,referencia,caso_base
+16,2024-04-22,Hospital Sótero del Río,185,0,1.0,referencia,caso_base
+17,2024-04-29,Hospital Sótero del Río,262,22,0.916030534351145,referencia,caso_base
+18,2024-05-06,Hospital Sótero del Río,270,16,0.9407407407407408,referencia,caso_base
+19,2024-05-13,Hospital Sótero del Río,298,45,0.848993288590604,referencia,caso_base
+20,2024-05-20,Hospital Sótero del Río,271,22,0.9188191881918819,referencia,caso_base
+21,2024-05-27,Hospital Sótero del Río,306,63,0.7941176470588236,referencia,caso_base
+22,2024-06-03,Hospital Sótero del Río,294,43,0.8537414965986394,referencia,caso_base
+23,2024-06-10,Hospital Sótero del Río,243,7,0.9711934156378601,referencia,caso_base
+24,2024-06-17,Hospital Sótero del Río,252,22,0.9126984126984127,referencia,caso_base
+25,2024-06-24,Hospital Sótero del Río,282,46,0.8368794326241135,referencia,caso_base
+26,2024-07-01,Hospital Sótero del Río,299,49,0.8361204013377926,referencia,caso_base
+27,2024-07-08,Hospital Sótero del Río,384,109,0.7161458333333333,referencia,caso_base
+28,2024-07-15,Hospital Sótero del Río,266,14,0.9473684210526316,referencia,caso_base
+29,2024-07-22,Hospital Sótero del Río,269,36,0.8661710037174721,referencia,caso_base
+30,2024-07-29,Hospital Sótero del Río,306,46,0.8496732026143791,referencia,caso_base
+31,2024-08-05,Hospital Sótero del Río,214,9,0.9579439252336449,referencia,caso_base
+32,2024-08-12,Hospital Sótero del Río,213,7,0.9671361502347418,referencia,caso_base
+33,2024-08-19,Hospital Sótero del Río,226,7,0.9690265486725663,referencia,caso_base
+34,2024-08-26,Hospital Sótero del Río,241,26,0.892116182572614,referencia,caso_base
+35,2024-09-02,Hospital Sótero del Río,248,23,0.907258064516129,referencia,caso_base
+36,2024-09-09,Hospital Sótero del Río,286,49,0.8286713286713286,referencia,caso_base
+37,2024-09-16,Hospital Sótero del Río,229,0,1.0,referencia,caso_base
+38,2024-09-23,Hospital Sótero del Río,328,75,0.7713414634146342,referencia,caso_base
+39,2024-09-30,Hospital Sótero del Río,298,62,0.7919463087248322,referencia,caso_base
+40,2024-10-07,Hospital Sótero del Río,259,20,0.9227799227799228,referencia,caso_base
+41,2024-10-14,Hospital Sótero del Río,277,39,0.8592057761732852,referencia,caso_base
+42,2024-10-21,Hospital Sótero del Río,280,54,0.8071428571428572,referencia,caso_base
+43,2024-10-28,Hospital Sótero del Río,263,33,0.8745247148288974,referencia,caso_base
+44,2024-11-04,Hospital Sótero del Río,328,73,0.7774390243902439,referencia,caso_base
+45,2024-11-11,Hospital Sótero del Río,301,54,0.8205980066445182,referencia,caso_base
+46,2024-11-18,Hospital Sótero del Río,341,62,0.8181818181818181,referencia,caso_base
+47,2024-11-25,Hospital Sótero del Río,310,45,0.8548387096774194,referencia,caso_base
+48,2024-12-02,Hospital Sótero del Río,258,15,0.9418604651162791,referencia,caso_base
+49,2024-12-09,Hospital Sótero del Río,353,89,0.7478753541076487,referencia,caso_base
+50,2024-12-16,Hospital Sótero del Río,309,40,0.8705501618122977,referencia,caso_base
+51,2024-12-23,Hospital Sótero del Río,369,108,0.7073170731707317,referencia,caso_base
+0,2024-01-01,Hospital Padre Hurtado,264,9,0.9659090909090909,referencia,caso_base
+1,2024-01-08,Hospital Padre Hurtado,336,59,0.8244047619047619,referencia,caso_base
+2,2024-01-15,Hospital Padre Hurtado,259,25,0.9034749034749034,referencia,caso_base
+3,2024-01-22,Hospital Padre Hurtado,302,46,0.847682119205298,referencia,caso_base
+4,2024-01-29,Hospital Padre Hurtado,297,33,0.8888888888888888,referencia,caso_base
+5,2024-02-05,Hospital Padre Hurtado,287,12,0.9581881533101045,referencia,caso_base
+6,2024-02-12,Hospital Padre Hurtado,278,19,0.9316546762589928,referencia,caso_base
+7,2024-02-19,Hospital Padre Hurtado,293,27,0.9078498293515358,referencia,caso_base
+8,2024-02-26,Hospital Padre Hurtado,286,20,0.9300699300699301,referencia,caso_base
+9,2024-03-04,Hospital Padre Hurtado,275,16,0.9418181818181818,referencia,caso_base
+10,2024-03-11,Hospital Padre Hurtado,303,31,0.8976897689768977,referencia,caso_base
+11,2024-03-18,Hospital Padre Hurtado,312,34,0.891025641025641,referencia,caso_base
+12,2024-03-25,Hospital Padre Hurtado,312,39,0.875,referencia,caso_base
+13,2024-04-01,Hospital Padre Hurtado,309,34,0.889967637540453,referencia,caso_base
+14,2024-04-08,Hospital Padre Hurtado,280,9,0.9678571428571429,referencia,caso_base
+15,2024-04-15,Hospital Padre Hurtado,278,11,0.960431654676259,referencia,caso_base
+16,2024-04-22,Hospital Padre Hurtado,257,5,0.980544747081712,referencia,caso_base
+17,2024-04-29,Hospital Padre Hurtado,336,56,0.8333333333333334,referencia,caso_base
+18,2024-05-06,Hospital Padre Hurtado,309,30,0.9029126213592233,referencia,caso_base
+19,2024-05-13,Hospital Padre Hurtado,301,33,0.8903654485049834,referencia,caso_base
+20,2024-05-20,Hospital Padre Hurtado,328,51,0.8445121951219512,referencia,caso_base
+21,2024-05-27,Hospital Padre Hurtado,289,24,0.9169550173010381,referencia,caso_base
+22,2024-06-03,Hospital Padre Hurtado,298,25,0.9161073825503355,referencia,caso_base
+23,2024-06-10,Hospital Padre Hurtado,300,21,0.9299999999999999,referencia,caso_base
+24,2024-06-17,Hospital Padre Hurtado,272,15,0.9448529411764706,referencia,caso_base
+25,2024-06-24,Hospital Padre Hurtado,271,6,0.977859778597786,referencia,caso_base
+26,2024-07-01,Hospital Padre Hurtado,270,18,0.9333333333333333,referencia,caso_base
+27,2024-07-08,Hospital Padre Hurtado,255,19,0.9254901960784314,referencia,caso_base
+28,2024-07-15,Hospital Padre Hurtado,241,0,1.0,referencia,caso_base
+29,2024-07-22,Hospital Padre Hurtado,280,25,0.9107142857142857,referencia,caso_base
+30,2024-07-29,Hospital Padre Hurtado,240,0,1.0,referencia,caso_base
+31,2024-08-05,Hospital Padre Hurtado,252,1,0.996031746031746,referencia,caso_base
+32,2024-08-12,Hospital Padre Hurtado,261,7,0.9731800766283525,referencia,caso_base
+33,2024-08-19,Hospital Padre Hurtado,298,35,0.8825503355704698,referencia,caso_base
+34,2024-08-26,Hospital Padre Hurtado,300,36,0.88,referencia,caso_base
+35,2024-09-02,Hospital Padre Hurtado,280,19,0.9321428571428572,referencia,caso_base
+36,2024-09-09,Hospital Padre Hurtado,297,34,0.8855218855218855,referencia,caso_base
+37,2024-09-16,Hospital Padre Hurtado,268,19,0.9291044776119403,referencia,caso_base
+38,2024-09-23,Hospital Padre Hurtado,278,22,0.920863309352518,referencia,caso_base
+39,2024-09-30,Hospital Padre Hurtado,283,17,0.9399293286219081,referencia,caso_base
+40,2024-10-07,Hospital Padre Hurtado,301,20,0.9335548172757475,referencia,caso_base
+41,2024-10-14,Hospital Padre Hurtado,288,25,0.9131944444444444,referencia,caso_base
+42,2024-10-21,Hospital Padre Hurtado,283,13,0.9540636042402827,referencia,caso_base
+43,2024-10-28,Hospital Padre Hurtado,289,24,0.9169550173010381,referencia,caso_base
+44,2024-11-04,Hospital Padre Hurtado,273,16,0.9413919413919414,referencia,caso_base
+45,2024-11-11,Hospital Padre Hurtado,313,39,0.8753993610223643,referencia,caso_base
+46,2024-11-18,Hospital Padre Hurtado,254,3,0.9881889763779528,referencia,caso_base
+47,2024-11-25,Hospital Padre Hurtado,285,14,0.9508771929824561,referencia,caso_base
+48,2024-12-02,Hospital Padre Hurtado,272,24,0.9117647058823529,referencia,caso_base
+49,2024-12-09,Hospital Padre Hurtado,272,15,0.9448529411764706,referencia,caso_base
+50,2024-12-16,Hospital Padre Hurtado,278,25,0.9100719424460432,referencia,caso_base
+51,2024-12-23,Hospital Padre Hurtado,277,4,0.9855595667870036,referencia,caso_base
+0,2024-01-01,Hospital San José de Maipo,84,0,1.0,referencia,caso_base
+1,2024-01-08,Hospital San José de Maipo,75,0,1.0,referencia,caso_base
+2,2024-01-15,Hospital San José de Maipo,84,1,0.9880952380952381,referencia,caso_base
+3,2024-01-22,Hospital San José de Maipo,80,1,0.9875,referencia,caso_base
+4,2024-01-29,Hospital San José de Maipo,78,1,0.9871794871794872,referencia,caso_base
+5,2024-02-05,Hospital San José de Maipo,83,0,1.0,referencia,caso_base
+6,2024-02-12,Hospital San José de Maipo,69,1,0.9855072463768116,referencia,caso_base
+7,2024-02-19,Hospital San José de Maipo,85,0,1.0,referencia,caso_base
+8,2024-02-26,Hospital San José de Maipo,83,3,0.963855421686747,referencia,caso_base
+9,2024-03-04,Hospital San José de Maipo,82,3,0.9634146341463414,referencia,caso_base
+10,2024-03-11,Hospital San José de Maipo,66,0,1.0,referencia,caso_base
+11,2024-03-18,Hospital San José de Maipo,82,3,0.9634146341463414,referencia,caso_base
+12,2024-03-25,Hospital San José de Maipo,80,0,1.0,referencia,caso_base
+13,2024-04-01,Hospital San José de Maipo,70,0,1.0,referencia,caso_base
+14,2024-04-08,Hospital San José de Maipo,81,0,1.0,referencia,caso_base
+15,2024-04-15,Hospital San José de Maipo,86,0,1.0,referencia,caso_base
+16,2024-04-22,Hospital San José de Maipo,86,1,0.9883720930232558,referencia,caso_base
+17,2024-04-29,Hospital San José de Maipo,83,3,0.963855421686747,referencia,caso_base
+18,2024-05-06,Hospital San José de Maipo,86,0,1.0,referencia,caso_base
+19,2024-05-13,Hospital San José de Maipo,85,2,0.9764705882352941,referencia,caso_base
+20,2024-05-20,Hospital San José de Maipo,73,0,1.0,referencia,caso_base
+21,2024-05-27,Hospital San José de Maipo,84,3,0.9642857142857143,referencia,caso_base
+22,2024-06-03,Hospital San José de Maipo,87,2,0.9770114942528736,referencia,caso_base
+23,2024-06-10,Hospital San José de Maipo,73,1,0.9863013698630136,referencia,caso_base
+24,2024-06-17,Hospital San José de Maipo,76,1,0.9868421052631579,referencia,caso_base
+25,2024-06-24,Hospital San José de Maipo,90,1,0.9888888888888889,referencia,caso_base
+26,2024-07-01,Hospital San José de Maipo,76,0,1.0,referencia,caso_base
+27,2024-07-08,Hospital San José de Maipo,72,0,1.0,referencia,caso_base
+28,2024-07-15,Hospital San José de Maipo,65,0,1.0,referencia,caso_base
+29,2024-07-22,Hospital San José de Maipo,72,0,1.0,referencia,caso_base
+30,2024-07-29,Hospital San José de Maipo,81,1,0.9876543209876543,referencia,caso_base
+31,2024-08-05,Hospital San José de Maipo,74,0,1.0,referencia,caso_base
+32,2024-08-12,Hospital San José de Maipo,79,1,0.9873417721518988,referencia,caso_base
+33,2024-08-19,Hospital San José de Maipo,79,0,1.0,referencia,caso_base
+34,2024-08-26,Hospital San José de Maipo,77,0,1.0,referencia,caso_base
+35,2024-09-02,Hospital San José de Maipo,76,2,0.9736842105263158,referencia,caso_base
+36,2024-09-09,Hospital San José de Maipo,80,0,1.0,referencia,caso_base
+37,2024-09-16,Hospital San José de Maipo,75,0,1.0,referencia,caso_base
+38,2024-09-23,Hospital San José de Maipo,73,4,0.9452054794520548,referencia,caso_base
+39,2024-09-30,Hospital San José de Maipo,77,0,1.0,referencia,caso_base
+40,2024-10-07,Hospital San José de Maipo,79,0,1.0,referencia,caso_base
+41,2024-10-14,Hospital San José de Maipo,82,1,0.9878048780487805,referencia,caso_base
+42,2024-10-21,Hospital San José de Maipo,72,0,1.0,referencia,caso_base
+43,2024-10-28,Hospital San José de Maipo,79,0,1.0,referencia,caso_base
+44,2024-11-04,Hospital San José de Maipo,79,0,1.0,referencia,caso_base
+45,2024-11-11,Hospital San José de Maipo,82,0,1.0,referencia,caso_base
+46,2024-11-18,Hospital San José de Maipo,78,0,1.0,referencia,caso_base
+47,2024-11-25,Hospital San José de Maipo,80,0,1.0,referencia,caso_base
+48,2024-12-02,Hospital San José de Maipo,78,0,1.0,referencia,caso_base
+49,2024-12-09,Hospital San José de Maipo,80,0,1.0,referencia,caso_base
+50,2024-12-16,Hospital San José de Maipo,83,1,0.9879518072289156,referencia,caso_base
+51,2024-12-23,Hospital San José de Maipo,80,1,0.9875,referencia,caso_base
+0,2024-01-01,Instituto Psiquiátrico,190,13,0.9315789473684211,referencia,caso_base
+1,2024-01-08,Instituto Psiquiátrico,191,10,0.9476439790575917,referencia,caso_base
+2,2024-01-15,Instituto Psiquiátrico,198,27,0.8636363636363636,referencia,caso_base
+3,2024-01-22,Instituto Psiquiátrico,190,18,0.9052631578947369,referencia,caso_base
+4,2024-01-29,Instituto Psiquiátrico,199,24,0.8793969849246231,referencia,caso_base
+5,2024-02-05,Instituto Psiquiátrico,170,4,0.9764705882352941,referencia,caso_base
+6,2024-02-12,Instituto Psiquiátrico,194,19,0.9020618556701031,referencia,caso_base
+7,2024-02-19,Instituto Psiquiátrico,180,5,0.9722222222222222,referencia,caso_base
+8,2024-02-26,Instituto Psiquiátrico,173,8,0.953757225433526,referencia,caso_base
+9,2024-03-04,Instituto Psiquiátrico,187,19,0.8983957219251337,referencia,caso_base
+10,2024-03-11,Instituto Psiquiátrico,189,9,0.9523809523809523,referencia,caso_base
+11,2024-03-18,Instituto Psiquiátrico,184,9,0.9510869565217391,referencia,caso_base
+12,2024-03-25,Instituto Psiquiátrico,190,8,0.9578947368421052,referencia,caso_base
+13,2024-04-01,Instituto Psiquiátrico,190,18,0.9052631578947369,referencia,caso_base
+14,2024-04-08,Instituto Psiquiátrico,192,25,0.8697916666666666,referencia,caso_base
+15,2024-04-15,Instituto Psiquiátrico,194,13,0.9329896907216495,referencia,caso_base
+16,2024-04-22,Instituto Psiquiátrico,207,30,0.855072463768116,referencia,caso_base
+17,2024-04-29,Instituto Psiquiátrico,190,9,0.9526315789473684,referencia,caso_base
+18,2024-05-06,Instituto Psiquiátrico,185,9,0.9513513513513514,referencia,caso_base
+19,2024-05-13,Instituto Psiquiátrico,176,5,0.9715909090909091,referencia,caso_base
+20,2024-05-20,Instituto Psiquiátrico,173,5,0.9710982658959537,referencia,caso_base
+21,2024-05-27,Instituto Psiquiátrico,200,22,0.89,referencia,caso_base
+22,2024-06-03,Instituto Psiquiátrico,171,2,0.9883040935672515,referencia,caso_base
+23,2024-06-10,Instituto Psiquiátrico,201,19,0.9054726368159204,referencia,caso_base
+24,2024-06-17,Instituto Psiquiátrico,179,9,0.9497206703910615,referencia,caso_base
+25,2024-06-24,Instituto Psiquiátrico,191,11,0.9424083769633508,referencia,caso_base
+26,2024-07-01,Instituto Psiquiátrico,188,22,0.8829787234042553,referencia,caso_base
+27,2024-07-08,Instituto Psiquiátrico,227,38,0.8325991189427313,referencia,caso_base
+28,2024-07-15,Instituto Psiquiátrico,188,20,0.8936170212765957,referencia,caso_base
+29,2024-07-22,Instituto Psiquiátrico,156,2,0.9871794871794872,referencia,caso_base
+30,2024-07-29,Instituto Psiquiátrico,187,20,0.893048128342246,referencia,caso_base
+31,2024-08-05,Instituto Psiquiátrico,204,24,0.8823529411764706,referencia,caso_base
+32,2024-08-12,Instituto Psiquiátrico,195,16,0.9179487179487179,referencia,caso_base
+33,2024-08-19,Instituto Psiquiátrico,175,8,0.9542857142857143,referencia,caso_base
+34,2024-08-26,Instituto Psiquiátrico,198,23,0.8838383838383839,referencia,caso_base
+35,2024-09-02,Instituto Psiquiátrico,193,23,0.8808290155440415,referencia,caso_base
+36,2024-09-09,Instituto Psiquiátrico,187,7,0.9625668449197861,referencia,caso_base
+37,2024-09-16,Instituto Psiquiátrico,176,5,0.9715909090909091,referencia,caso_base
+38,2024-09-23,Instituto Psiquiátrico,206,34,0.8349514563106796,referencia,caso_base
+39,2024-09-30,Instituto Psiquiátrico,201,18,0.9104477611940298,referencia,caso_base
+40,2024-10-07,Instituto Psiquiátrico,193,19,0.9015544041450777,referencia,caso_base
+41,2024-10-14,Instituto Psiquiátrico,173,9,0.9479768786127167,referencia,caso_base
+42,2024-10-21,Instituto Psiquiátrico,206,24,0.883495145631068,referencia,caso_base
+43,2024-10-28,Instituto Psiquiátrico,197,20,0.8984771573604061,referencia,caso_base
+44,2024-11-04,Instituto Psiquiátrico,197,18,0.9086294416243654,referencia,caso_base
+45,2024-11-11,Instituto Psiquiátrico,223,41,0.8161434977578476,referencia,caso_base
+46,2024-11-18,Instituto Psiquiátrico,197,16,0.9187817258883249,referencia,caso_base
+47,2024-11-25,Instituto Psiquiátrico,161,0,1.0,referencia,caso_base
+48,2024-12-02,Instituto Psiquiátrico,196,20,0.8979591836734694,referencia,caso_base
+49,2024-12-09,Instituto Psiquiátrico,185,3,0.9837837837837837,referencia,caso_base
+50,2024-12-16,Instituto Psiquiátrico,190,20,0.8947368421052632,referencia,caso_base
+51,2024-12-23,Instituto Psiquiátrico,179,15,0.9162011173184358,referencia,caso_base
+0,2024-01-01,Hospital San José,256,8,0.96875,referencia,metodologia
+1,2024-01-08,Hospital San José,250,0,1.0,referencia,metodologia
+2,2024-01-15,Hospital San José,270,2,0.9925925925925926,referencia,metodologia
+3,2024-01-22,Hospital San José,252,0,1.0,referencia,metodologia
+4,2024-01-29,Hospital San José,261,0,1.0,referencia,metodologia
+5,2024-02-05,Hospital San José,273,5,0.9816849816849816,referencia,metodologia
+6,2024-02-12,Hospital San José,276,1,0.9963768115942029,referencia,metodologia
+7,2024-02-19,Hospital San José,264,1,0.9962121212121212,referencia,metodologia
+8,2024-02-26,Hospital San José,253,0,1.0,referencia,metodologia
+9,2024-03-04,Hospital San José,255,2,0.9921568627450981,referencia,metodologia
+10,2024-03-11,Hospital San José,242,0,1.0,referencia,metodologia
+11,2024-03-18,Hospital San José,214,0,1.0,referencia,metodologia
+12,2024-03-25,Hospital San José,277,13,0.9530685920577617,referencia,metodologia
+13,2024-04-01,Hospital San José,250,0,1.0,referencia,metodologia
+14,2024-04-08,Hospital San José,259,0,1.0,referencia,metodologia
+15,2024-04-15,Hospital San José,279,8,0.9713261648745519,referencia,metodologia
+16,2024-04-22,Hospital San José,253,0,1.0,referencia,metodologia
+17,2024-04-29,Hospital San José,213,0,1.0,referencia,metodologia
+18,2024-05-06,Hospital San José,268,0,1.0,referencia,metodologia
+19,2024-05-13,Hospital San José,294,0,1.0,referencia,metodologia
+20,2024-05-20,Hospital San José,266,3,0.9887218045112782,referencia,metodologia
+21,2024-05-27,Hospital San José,266,0,1.0,referencia,metodologia
+22,2024-06-03,Hospital San José,273,0,1.0,referencia,metodologia
+23,2024-06-10,Hospital San José,268,0,1.0,referencia,metodologia
+24,2024-06-17,Hospital San José,247,0,1.0,referencia,metodologia
+25,2024-06-24,Hospital San José,260,0,1.0,referencia,metodologia
+26,2024-07-01,Hospital San José,256,0,1.0,referencia,metodologia
+27,2024-07-08,Hospital San José,269,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital San José,263,0,1.0,referencia,metodologia
+29,2024-07-22,Hospital San José,275,0,1.0,referencia,metodologia
+30,2024-07-29,Hospital San José,271,0,1.0,referencia,metodologia
+31,2024-08-05,Hospital San José,240,0,1.0,referencia,metodologia
+32,2024-08-12,Hospital San José,254,0,1.0,referencia,metodologia
+33,2024-08-19,Hospital San José,277,14,0.9494584837545126,referencia,metodologia
+34,2024-08-26,Hospital San José,274,6,0.9781021897810219,referencia,metodologia
+35,2024-09-02,Hospital San José,260,3,0.9884615384615385,referencia,metodologia
+36,2024-09-09,Hospital San José,264,1,0.9962121212121212,referencia,metodologia
+37,2024-09-16,Hospital San José,285,0,1.0,referencia,metodologia
+38,2024-09-23,Hospital San José,296,17,0.9425675675675675,referencia,metodologia
+39,2024-09-30,Hospital San José,288,15,0.9479166666666666,referencia,metodologia
+40,2024-10-07,Hospital San José,263,16,0.9391634980988594,referencia,metodologia
+41,2024-10-14,Hospital San José,259,29,0.888030888030888,referencia,metodologia
+42,2024-10-21,Hospital San José,269,12,0.9553903345724907,referencia,metodologia
+43,2024-10-28,Hospital San José,267,9,0.9662921348314607,referencia,metodologia
+44,2024-11-04,Hospital San José,232,0,1.0,referencia,metodologia
+45,2024-11-11,Hospital San José,267,12,0.9550561797752809,referencia,metodologia
+46,2024-11-18,Hospital San José,247,0,1.0,referencia,metodologia
+47,2024-11-25,Hospital San José,274,0,1.0,referencia,metodologia
+48,2024-12-02,Hospital San José,268,1,0.996268656716418,referencia,metodologia
+49,2024-12-09,Hospital San José,247,0,1.0,referencia,metodologia
+50,2024-12-16,Hospital San José,275,5,0.9818181818181818,referencia,metodologia
+51,2024-12-23,Hospital San José,268,0,1.0,referencia,metodologia
+0,2024-01-01,Hospital Roberto del Río,331,0,1.0,referencia,metodologia
+1,2024-01-08,Hospital Roberto del Río,354,4,0.9887005649717514,referencia,metodologia
+2,2024-01-15,Hospital Roberto del Río,341,0,1.0,referencia,metodologia
+3,2024-01-22,Hospital Roberto del Río,305,2,0.9934426229508196,referencia,metodologia
+4,2024-01-29,Hospital Roberto del Río,335,7,0.9791044776119403,referencia,metodologia
+5,2024-02-05,Hospital Roberto del Río,329,0,1.0,referencia,metodologia
+6,2024-02-12,Hospital Roberto del Río,321,0,1.0,referencia,metodologia
+7,2024-02-19,Hospital Roberto del Río,337,0,1.0,referencia,metodologia
+8,2024-02-26,Hospital Roberto del Río,334,3,0.9910179640718563,referencia,metodologia
+9,2024-03-04,Hospital Roberto del Río,355,22,0.9380281690140845,referencia,metodologia
+10,2024-03-11,Hospital Roberto del Río,267,0,1.0,referencia,metodologia
+11,2024-03-18,Hospital Roberto del Río,311,10,0.9678456591639871,referencia,metodologia
+12,2024-03-25,Hospital Roberto del Río,367,20,0.9455040871934605,referencia,metodologia
+13,2024-04-01,Hospital Roberto del Río,331,1,0.9969788519637462,referencia,metodologia
+14,2024-04-08,Hospital Roberto del Río,342,0,1.0,referencia,metodologia
+15,2024-04-15,Hospital Roberto del Río,315,0,1.0,referencia,metodologia
+16,2024-04-22,Hospital Roberto del Río,356,14,0.9606741573033708,referencia,metodologia
+17,2024-04-29,Hospital Roberto del Río,345,0,1.0,referencia,metodologia
+18,2024-05-06,Hospital Roberto del Río,320,0,1.0,referencia,metodologia
+19,2024-05-13,Hospital Roberto del Río,315,0,1.0,referencia,metodologia
+20,2024-05-20,Hospital Roberto del Río,360,1,0.9972222222222222,referencia,metodologia
+21,2024-05-27,Hospital Roberto del Río,358,0,1.0,referencia,metodologia
+22,2024-06-03,Hospital Roberto del Río,282,0,1.0,referencia,metodologia
+23,2024-06-10,Hospital Roberto del Río,316,0,1.0,referencia,metodologia
+24,2024-06-17,Hospital Roberto del Río,303,0,1.0,referencia,metodologia
+25,2024-06-24,Hospital Roberto del Río,292,0,1.0,referencia,metodologia
+26,2024-07-01,Hospital Roberto del Río,356,5,0.9859550561797753,referencia,metodologia
+27,2024-07-08,Hospital Roberto del Río,350,14,0.96,referencia,metodologia
+28,2024-07-15,Hospital Roberto del Río,316,0,1.0,referencia,metodologia
+29,2024-07-22,Hospital Roberto del Río,317,0,1.0,referencia,metodologia
+30,2024-07-29,Hospital Roberto del Río,323,0,1.0,referencia,metodologia
+31,2024-08-05,Hospital Roberto del Río,301,0,1.0,referencia,metodologia
+32,2024-08-12,Hospital Roberto del Río,367,0,1.0,referencia,metodologia
+33,2024-08-19,Hospital Roberto del Río,342,11,0.9678362573099415,referencia,metodologia
+34,2024-08-26,Hospital Roberto del Río,265,0,1.0,referencia,metodologia
+35,2024-09-02,Hospital Roberto del Río,351,9,0.9743589743589743,referencia,metodologia
+36,2024-09-09,Hospital Roberto del Río,303,5,0.9834983498349835,referencia,metodologia
+37,2024-09-16,Hospital Roberto del Río,342,10,0.9707602339181287,referencia,metodologia
+38,2024-09-23,Hospital Roberto del Río,312,0,1.0,referencia,metodologia
+39,2024-09-30,Hospital Roberto del Río,319,12,0.9623824451410659,referencia,metodologia
+40,2024-10-07,Hospital Roberto del Río,349,27,0.9226361031518625,referencia,metodologia
+41,2024-10-14,Hospital Roberto del Río,345,25,0.927536231884058,referencia,metodologia
+42,2024-10-21,Hospital Roberto del Río,305,0,1.0,referencia,metodologia
+43,2024-10-28,Hospital Roberto del Río,316,9,0.9715189873417721,referencia,metodologia
+44,2024-11-04,Hospital Roberto del Río,318,5,0.9842767295597484,referencia,metodologia
+45,2024-11-11,Hospital Roberto del Río,344,26,0.9244186046511628,referencia,metodologia
+46,2024-11-18,Hospital Roberto del Río,316,0,1.0,referencia,metodologia
+47,2024-11-25,Hospital Roberto del Río,346,8,0.976878612716763,referencia,metodologia
+48,2024-12-02,Hospital Roberto del Río,313,0,1.0,referencia,metodologia
+49,2024-12-09,Hospital Roberto del Río,322,13,0.9596273291925466,referencia,metodologia
+50,2024-12-16,Hospital Roberto del Río,344,3,0.9912790697674418,referencia,metodologia
+51,2024-12-23,Hospital Roberto del Río,333,0,1.0,referencia,metodologia
+0,2024-01-01,Instituto Nacional del Cáncer,107,0,1.0,referencia,metodologia
+1,2024-01-08,Instituto Nacional del Cáncer,99,0,1.0,referencia,metodologia
+2,2024-01-15,Instituto Nacional del Cáncer,100,0,1.0,referencia,metodologia
+3,2024-01-22,Instituto Nacional del Cáncer,94,0,1.0,referencia,metodologia
+4,2024-01-29,Instituto Nacional del Cáncer,125,2,0.984,referencia,metodologia
+5,2024-02-05,Instituto Nacional del Cáncer,101,0,1.0,referencia,metodologia
+6,2024-02-12,Instituto Nacional del Cáncer,109,2,0.981651376146789,referencia,metodologia
+7,2024-02-19,Instituto Nacional del Cáncer,98,0,1.0,referencia,metodologia
+8,2024-02-26,Instituto Nacional del Cáncer,101,2,0.9801980198019802,referencia,metodologia
+9,2024-03-04,Instituto Nacional del Cáncer,101,0,1.0,referencia,metodologia
+10,2024-03-11,Instituto Nacional del Cáncer,95,0,1.0,referencia,metodologia
+11,2024-03-18,Instituto Nacional del Cáncer,107,1,0.9906542056074766,referencia,metodologia
+12,2024-03-25,Instituto Nacional del Cáncer,112,0,1.0,referencia,metodologia
+13,2024-04-01,Instituto Nacional del Cáncer,100,0,1.0,referencia,metodologia
+14,2024-04-08,Instituto Nacional del Cáncer,101,0,1.0,referencia,metodologia
+15,2024-04-15,Instituto Nacional del Cáncer,104,1,0.9903846153846154,referencia,metodologia
+16,2024-04-22,Instituto Nacional del Cáncer,101,0,1.0,referencia,metodologia
+17,2024-04-29,Instituto Nacional del Cáncer,122,1,0.9918032786885246,referencia,metodologia
+18,2024-05-06,Instituto Nacional del Cáncer,113,1,0.9911504424778761,referencia,metodologia
+19,2024-05-13,Instituto Nacional del Cáncer,110,1,0.990909090909091,referencia,metodologia
+20,2024-05-20,Instituto Nacional del Cáncer,108,2,0.9814814814814815,referencia,metodologia
+21,2024-05-27,Instituto Nacional del Cáncer,111,2,0.9819819819819819,referencia,metodologia
+22,2024-06-03,Instituto Nacional del Cáncer,94,0,1.0,referencia,metodologia
+23,2024-06-10,Instituto Nacional del Cáncer,103,0,1.0,referencia,metodologia
+24,2024-06-17,Instituto Nacional del Cáncer,99,0,1.0,referencia,metodologia
+25,2024-06-24,Instituto Nacional del Cáncer,105,0,1.0,referencia,metodologia
+26,2024-07-01,Instituto Nacional del Cáncer,101,0,1.0,referencia,metodologia
+27,2024-07-08,Instituto Nacional del Cáncer,108,0,1.0,referencia,metodologia
+28,2024-07-15,Instituto Nacional del Cáncer,97,0,1.0,referencia,metodologia
+29,2024-07-22,Instituto Nacional del Cáncer,88,0,1.0,referencia,metodologia
+30,2024-07-29,Instituto Nacional del Cáncer,108,0,1.0,referencia,metodologia
+31,2024-08-05,Instituto Nacional del Cáncer,106,2,0.9811320754716981,referencia,metodologia
+32,2024-08-12,Instituto Nacional del Cáncer,102,0,1.0,referencia,metodologia
+33,2024-08-19,Instituto Nacional del Cáncer,112,4,0.9642857142857143,referencia,metodologia
+34,2024-08-26,Instituto Nacional del Cáncer,113,1,0.9911504424778761,referencia,metodologia
+35,2024-09-02,Instituto Nacional del Cáncer,99,4,0.9595959595959596,referencia,metodologia
+36,2024-09-09,Instituto Nacional del Cáncer,118,7,0.940677966101695,referencia,metodologia
+37,2024-09-16,Instituto Nacional del Cáncer,122,1,0.9918032786885246,referencia,metodologia
+38,2024-09-23,Instituto Nacional del Cáncer,108,1,0.9907407407407407,referencia,metodologia
+39,2024-09-30,Instituto Nacional del Cáncer,98,0,1.0,referencia,metodologia
+40,2024-10-07,Instituto Nacional del Cáncer,105,2,0.9809523809523809,referencia,metodologia
+41,2024-10-14,Instituto Nacional del Cáncer,99,4,0.9595959595959596,referencia,metodologia
+42,2024-10-21,Instituto Nacional del Cáncer,115,11,0.9043478260869565,referencia,metodologia
+43,2024-10-28,Instituto Nacional del Cáncer,107,0,1.0,referencia,metodologia
+44,2024-11-04,Instituto Nacional del Cáncer,117,1,0.9914529914529915,referencia,metodologia
+45,2024-11-11,Instituto Nacional del Cáncer,107,8,0.9252336448598131,referencia,metodologia
+46,2024-11-18,Instituto Nacional del Cáncer,103,0,1.0,referencia,metodologia
+47,2024-11-25,Instituto Nacional del Cáncer,111,3,0.972972972972973,referencia,metodologia
+48,2024-12-02,Instituto Nacional del Cáncer,95,0,1.0,referencia,metodologia
+49,2024-12-09,Instituto Nacional del Cáncer,103,0,1.0,referencia,metodologia
+50,2024-12-16,Instituto Nacional del Cáncer,113,0,1.0,referencia,metodologia
+51,2024-12-23,Instituto Nacional del Cáncer,122,0,1.0,referencia,metodologia
+0,2024-01-01,Hospital San Juan de Dios,326,21,0.9355828220858896,referencia,metodologia
+1,2024-01-08,Hospital San Juan de Dios,313,0,1.0,referencia,metodologia
+2,2024-01-15,Hospital San Juan de Dios,297,0,1.0,referencia,metodologia
+3,2024-01-22,Hospital San Juan de Dios,292,0,1.0,referencia,metodologia
+4,2024-01-29,Hospital San Juan de Dios,255,0,1.0,referencia,metodologia
+5,2024-02-05,Hospital San Juan de Dios,300,6,0.98,referencia,metodologia
+6,2024-02-12,Hospital San Juan de Dios,312,0,1.0,referencia,metodologia
+7,2024-02-19,Hospital San Juan de Dios,299,0,1.0,referencia,metodologia
+8,2024-02-26,Hospital San Juan de Dios,296,3,0.9898648648648649,referencia,metodologia
+9,2024-03-04,Hospital San Juan de Dios,312,10,0.967948717948718,referencia,metodologia
+10,2024-03-11,Hospital San Juan de Dios,270,0,1.0,referencia,metodologia
+11,2024-03-18,Hospital San Juan de Dios,306,2,0.9934640522875817,referencia,metodologia
+12,2024-03-25,Hospital San Juan de Dios,319,8,0.9749216300940439,referencia,metodologia
+13,2024-04-01,Hospital San Juan de Dios,322,12,0.9627329192546584,referencia,metodologia
+14,2024-04-08,Hospital San Juan de Dios,266,0,1.0,referencia,metodologia
+15,2024-04-15,Hospital San Juan de Dios,309,2,0.9935275080906149,referencia,metodologia
+16,2024-04-22,Hospital San Juan de Dios,293,0,1.0,referencia,metodologia
+17,2024-04-29,Hospital San Juan de Dios,282,2,0.9929078014184397,referencia,metodologia
+18,2024-05-06,Hospital San Juan de Dios,272,0,1.0,referencia,metodologia
+19,2024-05-13,Hospital San Juan de Dios,297,8,0.9730639730639731,referencia,metodologia
+20,2024-05-20,Hospital San Juan de Dios,308,11,0.9642857142857143,referencia,metodologia
+21,2024-05-27,Hospital San Juan de Dios,261,2,0.9923371647509579,referencia,metodologia
+22,2024-06-03,Hospital San Juan de Dios,252,0,1.0,referencia,metodologia
+23,2024-06-10,Hospital San Juan de Dios,248,0,1.0,referencia,metodologia
+24,2024-06-17,Hospital San Juan de Dios,307,5,0.9837133550488599,referencia,metodologia
+25,2024-06-24,Hospital San Juan de Dios,270,5,0.9814814814814815,referencia,metodologia
+26,2024-07-01,Hospital San Juan de Dios,311,1,0.9967845659163987,referencia,metodologia
+27,2024-07-08,Hospital San Juan de Dios,298,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital San Juan de Dios,278,0,1.0,referencia,metodologia
+29,2024-07-22,Hospital San Juan de Dios,322,5,0.984472049689441,referencia,metodologia
+30,2024-07-29,Hospital San Juan de Dios,312,0,1.0,referencia,metodologia
+31,2024-08-05,Hospital San Juan de Dios,288,0,1.0,referencia,metodologia
+32,2024-08-12,Hospital San Juan de Dios,251,0,1.0,referencia,metodologia
+33,2024-08-19,Hospital San Juan de Dios,289,6,0.9792387543252595,referencia,metodologia
+34,2024-08-26,Hospital San Juan de Dios,320,8,0.975,referencia,metodologia
+35,2024-09-02,Hospital San Juan de Dios,286,1,0.9965034965034965,referencia,metodologia
+36,2024-09-09,Hospital San Juan de Dios,250,0,1.0,referencia,metodologia
+37,2024-09-16,Hospital San Juan de Dios,273,1,0.9963369963369964,referencia,metodologia
+38,2024-09-23,Hospital San Juan de Dios,287,6,0.9790940766550522,referencia,metodologia
+39,2024-09-30,Hospital San Juan de Dios,304,13,0.9572368421052632,referencia,metodologia
+40,2024-10-07,Hospital San Juan de Dios,318,30,0.9056603773584906,referencia,metodologia
+41,2024-10-14,Hospital San Juan de Dios,284,21,0.926056338028169,referencia,metodologia
+42,2024-10-21,Hospital San Juan de Dios,306,10,0.9673202614379085,referencia,metodologia
+43,2024-10-28,Hospital San Juan de Dios,254,0,1.0,referencia,metodologia
+44,2024-11-04,Hospital San Juan de Dios,293,0,1.0,referencia,metodologia
+45,2024-11-11,Hospital San Juan de Dios,322,29,0.9099378881987578,referencia,metodologia
+46,2024-11-18,Hospital San Juan de Dios,261,0,1.0,referencia,metodologia
+47,2024-11-25,Hospital San Juan de Dios,305,13,0.9573770491803278,referencia,metodologia
+48,2024-12-02,Hospital San Juan de Dios,282,0,1.0,referencia,metodologia
+49,2024-12-09,Hospital San Juan de Dios,300,1,0.9966666666666667,referencia,metodologia
+50,2024-12-16,Hospital San Juan de Dios,296,0,1.0,referencia,metodologia
+51,2024-12-23,Hospital San Juan de Dios,302,0,1.0,referencia,metodologia
+0,2024-01-01,Instituto Traumatológico,184,20,0.8913043478260869,referencia,metodologia
+1,2024-01-08,Instituto Traumatológico,143,7,0.951048951048951,referencia,metodologia
+2,2024-01-15,Instituto Traumatológico,159,0,1.0,referencia,metodologia
+3,2024-01-22,Instituto Traumatológico,188,0,1.0,referencia,metodologia
+4,2024-01-29,Instituto Traumatológico,158,0,1.0,referencia,metodologia
+5,2024-02-05,Instituto Traumatológico,176,0,1.0,referencia,metodologia
+6,2024-02-12,Instituto Traumatológico,114,0,1.0,referencia,metodologia
+7,2024-02-19,Instituto Traumatológico,201,36,0.8208955223880597,referencia,metodologia
+8,2024-02-26,Instituto Traumatológico,182,6,0.967032967032967,referencia,metodologia
+9,2024-03-04,Instituto Traumatológico,145,0,1.0,referencia,metodologia
+10,2024-03-11,Instituto Traumatológico,141,0,1.0,referencia,metodologia
+11,2024-03-18,Instituto Traumatológico,148,0,1.0,referencia,metodologia
+12,2024-03-25,Instituto Traumatológico,242,30,0.8760330578512396,referencia,metodologia
+13,2024-04-01,Instituto Traumatológico,163,0,1.0,referencia,metodologia
+14,2024-04-08,Instituto Traumatológico,137,0,1.0,referencia,metodologia
+15,2024-04-15,Instituto Traumatológico,209,22,0.8947368421052632,referencia,metodologia
+16,2024-04-22,Instituto Traumatológico,190,24,0.8736842105263158,referencia,metodologia
+17,2024-04-29,Instituto Traumatológico,199,13,0.9346733668341709,referencia,metodologia
+18,2024-05-06,Instituto Traumatológico,173,0,1.0,referencia,metodologia
+19,2024-05-13,Instituto Traumatológico,116,0,1.0,referencia,metodologia
+20,2024-05-20,Instituto Traumatológico,146,0,1.0,referencia,metodologia
+21,2024-05-27,Instituto Traumatológico,168,0,1.0,referencia,metodologia
+22,2024-06-03,Instituto Traumatológico,202,22,0.8910891089108911,referencia,metodologia
+23,2024-06-10,Instituto Traumatológico,159,0,1.0,referencia,metodologia
+24,2024-06-17,Instituto Traumatológico,178,3,0.9831460674157303,referencia,metodologia
+25,2024-06-24,Instituto Traumatológico,195,21,0.8923076923076922,referencia,metodologia
+26,2024-07-01,Instituto Traumatológico,149,0,1.0,referencia,metodologia
+27,2024-07-08,Instituto Traumatológico,175,13,0.9257142857142857,referencia,metodologia
+28,2024-07-15,Instituto Traumatológico,143,0,1.0,referencia,metodologia
+29,2024-07-22,Instituto Traumatológico,159,4,0.9748427672955975,referencia,metodologia
+30,2024-07-29,Instituto Traumatológico,142,0,1.0,referencia,metodologia
+31,2024-08-05,Instituto Traumatológico,145,0,1.0,referencia,metodologia
+32,2024-08-12,Instituto Traumatológico,163,0,1.0,referencia,metodologia
+33,2024-08-19,Instituto Traumatológico,171,0,1.0,referencia,metodologia
+34,2024-08-26,Instituto Traumatológico,105,0,1.0,referencia,metodologia
+35,2024-09-02,Instituto Traumatológico,140,4,0.9714285714285714,referencia,metodologia
+36,2024-09-09,Instituto Traumatológico,158,6,0.9620253164556962,referencia,metodologia
+37,2024-09-16,Instituto Traumatológico,181,17,0.9060773480662984,referencia,metodologia
+38,2024-09-23,Instituto Traumatológico,148,0,1.0,referencia,metodologia
+39,2024-09-30,Instituto Traumatológico,155,8,0.9483870967741935,referencia,metodologia
+40,2024-10-07,Instituto Traumatológico,157,7,0.9554140127388535,referencia,metodologia
+41,2024-10-14,Instituto Traumatológico,129,0,1.0,referencia,metodologia
+42,2024-10-21,Instituto Traumatológico,151,1,0.9933774834437086,referencia,metodologia
+43,2024-10-28,Instituto Traumatológico,144,0,1.0,referencia,metodologia
+44,2024-11-04,Instituto Traumatológico,106,0,1.0,referencia,metodologia
+45,2024-11-11,Instituto Traumatológico,137,1,0.9927007299270073,referencia,metodologia
+46,2024-11-18,Instituto Traumatológico,146,0,1.0,referencia,metodologia
+47,2024-11-25,Instituto Traumatológico,225,30,0.8666666666666667,referencia,metodologia
+48,2024-12-02,Instituto Traumatológico,133,0,1.0,referencia,metodologia
+49,2024-12-09,Instituto Traumatológico,194,6,0.9690721649484536,referencia,metodologia
+50,2024-12-16,Instituto Traumatológico,136,0,1.0,referencia,metodologia
+51,2024-12-23,Instituto Traumatológico,180,1,0.9944444444444445,referencia,metodologia
+0,2024-01-01,Hospital Félix Bulnes,238,16,0.9327731092436975,referencia,metodologia
+1,2024-01-08,Hospital Félix Bulnes,212,0,1.0,referencia,metodologia
+2,2024-01-15,Hospital Félix Bulnes,225,0,1.0,referencia,metodologia
+3,2024-01-22,Hospital Félix Bulnes,244,1,0.9959016393442623,referencia,metodologia
+4,2024-01-29,Hospital Félix Bulnes,234,11,0.9529914529914529,referencia,metodologia
+5,2024-02-05,Hospital Félix Bulnes,220,3,0.9863636363636363,referencia,metodologia
+6,2024-02-12,Hospital Félix Bulnes,240,0,1.0,referencia,metodologia
+7,2024-02-19,Hospital Félix Bulnes,223,4,0.9820627802690582,referencia,metodologia
+8,2024-02-26,Hospital Félix Bulnes,233,0,1.0,referencia,metodologia
+9,2024-03-04,Hospital Félix Bulnes,232,1,0.9956896551724138,referencia,metodologia
+10,2024-03-11,Hospital Félix Bulnes,232,0,1.0,referencia,metodologia
+11,2024-03-18,Hospital Félix Bulnes,217,0,1.0,referencia,metodologia
+12,2024-03-25,Hospital Félix Bulnes,220,0,1.0,referencia,metodologia
+13,2024-04-01,Hospital Félix Bulnes,254,21,0.9173228346456693,referencia,metodologia
+14,2024-04-08,Hospital Félix Bulnes,244,0,1.0,referencia,metodologia
+15,2024-04-15,Hospital Félix Bulnes,229,0,1.0,referencia,metodologia
+16,2024-04-22,Hospital Félix Bulnes,226,0,1.0,referencia,metodologia
+17,2024-04-29,Hospital Félix Bulnes,220,0,1.0,referencia,metodologia
+18,2024-05-06,Hospital Félix Bulnes,225,7,0.9688888888888889,referencia,metodologia
+19,2024-05-13,Hospital Félix Bulnes,198,4,0.9797979797979798,referencia,metodologia
+20,2024-05-20,Hospital Félix Bulnes,261,7,0.9731800766283525,referencia,metodologia
+21,2024-05-27,Hospital Félix Bulnes,218,0,1.0,referencia,metodologia
+22,2024-06-03,Hospital Félix Bulnes,256,1,0.99609375,referencia,metodologia
+23,2024-06-10,Hospital Félix Bulnes,215,0,1.0,referencia,metodologia
+24,2024-06-17,Hospital Félix Bulnes,205,0,1.0,referencia,metodologia
+25,2024-06-24,Hospital Félix Bulnes,218,0,1.0,referencia,metodologia
+26,2024-07-01,Hospital Félix Bulnes,240,1,0.9958333333333333,referencia,metodologia
+27,2024-07-08,Hospital Félix Bulnes,220,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital Félix Bulnes,226,0,1.0,referencia,metodologia
+29,2024-07-22,Hospital Félix Bulnes,237,11,0.9535864978902954,referencia,metodologia
+30,2024-07-29,Hospital Félix Bulnes,177,0,1.0,referencia,metodologia
+31,2024-08-05,Hospital Félix Bulnes,217,0,1.0,referencia,metodologia
+32,2024-08-12,Hospital Félix Bulnes,207,0,1.0,referencia,metodologia
+33,2024-08-19,Hospital Félix Bulnes,206,0,1.0,referencia,metodologia
+34,2024-08-26,Hospital Félix Bulnes,207,0,1.0,referencia,metodologia
+35,2024-09-02,Hospital Félix Bulnes,221,0,1.0,referencia,metodologia
+36,2024-09-09,Hospital Félix Bulnes,205,2,0.9902439024390244,referencia,metodologia
+37,2024-09-16,Hospital Félix Bulnes,233,8,0.9656652360515021,referencia,metodologia
+38,2024-09-23,Hospital Félix Bulnes,229,0,1.0,referencia,metodologia
+39,2024-09-30,Hospital Félix Bulnes,239,7,0.9707112970711297,referencia,metodologia
+40,2024-10-07,Hospital Félix Bulnes,236,28,0.8813559322033898,referencia,metodologia
+41,2024-10-14,Hospital Félix Bulnes,243,24,0.9012345679012346,referencia,metodologia
+42,2024-10-21,Hospital Félix Bulnes,218,12,0.944954128440367,referencia,metodologia
+43,2024-10-28,Hospital Félix Bulnes,236,2,0.9915254237288136,referencia,metodologia
+44,2024-11-04,Hospital Félix Bulnes,244,12,0.9508196721311475,referencia,metodologia
+45,2024-11-11,Hospital Félix Bulnes,205,4,0.9804878048780488,referencia,metodologia
+46,2024-11-18,Hospital Félix Bulnes,199,0,1.0,referencia,metodologia
+47,2024-11-25,Hospital Félix Bulnes,225,8,0.9644444444444444,referencia,metodologia
+48,2024-12-02,Hospital Félix Bulnes,254,0,1.0,referencia,metodologia
+49,2024-12-09,Hospital Félix Bulnes,259,14,0.9459459459459459,referencia,metodologia
+50,2024-12-16,Hospital Félix Bulnes,234,2,0.9914529914529915,referencia,metodologia
+51,2024-12-23,Hospital Félix Bulnes,199,0,1.0,referencia,metodologia
+0,2024-01-01,Hospital San Borja Arriarán,261,0,1.0,referencia,metodologia
+1,2024-01-08,Hospital San Borja Arriarán,242,0,1.0,referencia,metodologia
+2,2024-01-15,Hospital San Borja Arriarán,295,12,0.9593220338983051,referencia,metodologia
+3,2024-01-22,Hospital San Borja Arriarán,275,19,0.9309090909090909,referencia,metodologia
+4,2024-01-29,Hospital San Borja Arriarán,246,0,1.0,referencia,metodologia
+5,2024-02-05,Hospital San Borja Arriarán,284,7,0.9753521126760564,referencia,metodologia
+6,2024-02-12,Hospital San Borja Arriarán,314,18,0.9426751592356688,referencia,metodologia
+7,2024-02-19,Hospital San Borja Arriarán,276,4,0.9855072463768116,referencia,metodologia
+8,2024-02-26,Hospital San Borja Arriarán,262,5,0.9809160305343512,referencia,metodologia
+9,2024-03-04,Hospital San Borja Arriarán,258,0,1.0,referencia,metodologia
+10,2024-03-11,Hospital San Borja Arriarán,274,6,0.9781021897810219,referencia,metodologia
+11,2024-03-18,Hospital San Borja Arriarán,300,10,0.9666666666666667,referencia,metodologia
+12,2024-03-25,Hospital San Borja Arriarán,297,8,0.9730639730639731,referencia,metodologia
+13,2024-04-01,Hospital San Borja Arriarán,283,13,0.9540636042402827,referencia,metodologia
+14,2024-04-08,Hospital San Borja Arriarán,331,18,0.945619335347432,referencia,metodologia
+15,2024-04-15,Hospital San Borja Arriarán,250,0,1.0,referencia,metodologia
+16,2024-04-22,Hospital San Borja Arriarán,261,8,0.9693486590038314,referencia,metodologia
+17,2024-04-29,Hospital San Borja Arriarán,213,0,1.0,referencia,metodologia
+18,2024-05-06,Hospital San Borja Arriarán,267,0,1.0,referencia,metodologia
+19,2024-05-13,Hospital San Borja Arriarán,256,0,1.0,referencia,metodologia
+20,2024-05-20,Hospital San Borja Arriarán,302,11,0.9635761589403974,referencia,metodologia
+21,2024-05-27,Hospital San Borja Arriarán,270,0,1.0,referencia,metodologia
+22,2024-06-03,Hospital San Borja Arriarán,263,0,1.0,referencia,metodologia
+23,2024-06-10,Hospital San Borja Arriarán,232,0,1.0,referencia,metodologia
+24,2024-06-17,Hospital San Borja Arriarán,277,0,1.0,referencia,metodologia
+25,2024-06-24,Hospital San Borja Arriarán,261,5,0.9808429118773946,referencia,metodologia
+26,2024-07-01,Hospital San Borja Arriarán,277,0,1.0,referencia,metodologia
+27,2024-07-08,Hospital San Borja Arriarán,219,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital San Borja Arriarán,280,0,1.0,referencia,metodologia
+29,2024-07-22,Hospital San Borja Arriarán,255,0,1.0,referencia,metodologia
+30,2024-07-29,Hospital San Borja Arriarán,275,0,1.0,referencia,metodologia
+31,2024-08-05,Hospital San Borja Arriarán,271,0,1.0,referencia,metodologia
+32,2024-08-12,Hospital San Borja Arriarán,306,7,0.9771241830065359,referencia,metodologia
+33,2024-08-19,Hospital San Borja Arriarán,220,2,0.990909090909091,referencia,metodologia
+34,2024-08-26,Hospital San Borja Arriarán,314,19,0.9394904458598726,referencia,metodologia
+35,2024-09-02,Hospital San Borja Arriarán,257,6,0.9766536964980544,referencia,metodologia
+36,2024-09-09,Hospital San Borja Arriarán,292,10,0.9657534246575342,referencia,metodologia
+37,2024-09-16,Hospital San Borja Arriarán,245,0,1.0,referencia,metodologia
+38,2024-09-23,Hospital San Borja Arriarán,247,0,1.0,referencia,metodologia
+39,2024-09-30,Hospital San Borja Arriarán,232,0,1.0,referencia,metodologia
+40,2024-10-07,Hospital San Borja Arriarán,268,16,0.9402985074626866,referencia,metodologia
+41,2024-10-14,Hospital San Borja Arriarán,298,18,0.9395973154362416,referencia,metodologia
+42,2024-10-21,Hospital San Borja Arriarán,253,5,0.9802371541501976,referencia,metodologia
+43,2024-10-28,Hospital San Borja Arriarán,263,6,0.9771863117870723,referencia,metodologia
+44,2024-11-04,Hospital San Borja Arriarán,248,0,1.0,referencia,metodologia
+45,2024-11-11,Hospital San Borja Arriarán,301,27,0.9102990033222591,referencia,metodologia
+46,2024-11-18,Hospital San Borja Arriarán,246,0,1.0,referencia,metodologia
+47,2024-11-25,Hospital San Borja Arriarán,267,2,0.9925093632958801,referencia,metodologia
+48,2024-12-02,Hospital San Borja Arriarán,281,4,0.9857651245551602,referencia,metodologia
+49,2024-12-09,Hospital San Borja Arriarán,249,0,1.0,referencia,metodologia
+50,2024-12-16,Hospital San Borja Arriarán,233,4,0.9828326180257511,referencia,metodologia
+51,2024-12-23,Hospital San Borja Arriarán,276,9,0.967391304347826,referencia,metodologia
+0,2024-01-01,Ex Posta Central,254,0,1.0,referencia,metodologia
+1,2024-01-08,Ex Posta Central,247,5,0.979757085020243,referencia,metodologia
+2,2024-01-15,Ex Posta Central,231,0,1.0,referencia,metodologia
+3,2024-01-22,Ex Posta Central,244,0,1.0,referencia,metodologia
+4,2024-01-29,Ex Posta Central,221,2,0.9909502262443439,referencia,metodologia
+5,2024-02-05,Ex Posta Central,230,0,1.0,referencia,metodologia
+6,2024-02-12,Ex Posta Central,249,0,1.0,referencia,metodologia
+7,2024-02-19,Ex Posta Central,243,8,0.9670781893004116,referencia,metodologia
+8,2024-02-26,Ex Posta Central,224,0,1.0,referencia,metodologia
+9,2024-03-04,Ex Posta Central,219,0,1.0,referencia,metodologia
+10,2024-03-11,Ex Posta Central,245,0,1.0,referencia,metodologia
+11,2024-03-18,Ex Posta Central,232,0,1.0,referencia,metodologia
+12,2024-03-25,Ex Posta Central,260,6,0.9769230769230769,referencia,metodologia
+13,2024-04-01,Ex Posta Central,242,2,0.9917355371900827,referencia,metodologia
+14,2024-04-08,Ex Posta Central,234,0,1.0,referencia,metodologia
+15,2024-04-15,Ex Posta Central,260,13,0.95,referencia,metodologia
+16,2024-04-22,Ex Posta Central,246,0,1.0,referencia,metodologia
+17,2024-04-29,Ex Posta Central,248,0,1.0,referencia,metodologia
+18,2024-05-06,Ex Posta Central,208,0,1.0,referencia,metodologia
+19,2024-05-13,Ex Posta Central,242,0,1.0,referencia,metodologia
+20,2024-05-20,Ex Posta Central,275,3,0.9890909090909091,referencia,metodologia
+21,2024-05-27,Ex Posta Central,249,8,0.9678714859437751,referencia,metodologia
+22,2024-06-03,Ex Posta Central,230,0,1.0,referencia,metodologia
+23,2024-06-10,Ex Posta Central,264,9,0.9659090909090909,referencia,metodologia
+24,2024-06-17,Ex Posta Central,247,4,0.9838056680161943,referencia,metodologia
+25,2024-06-24,Ex Posta Central,238,0,1.0,referencia,metodologia
+26,2024-07-01,Ex Posta Central,206,0,1.0,referencia,metodologia
+27,2024-07-08,Ex Posta Central,239,0,1.0,referencia,metodologia
+28,2024-07-15,Ex Posta Central,248,0,1.0,referencia,metodologia
+29,2024-07-22,Ex Posta Central,255,6,0.9764705882352941,referencia,metodologia
+30,2024-07-29,Ex Posta Central,229,2,0.9912663755458515,referencia,metodologia
+31,2024-08-05,Ex Posta Central,232,0,1.0,referencia,metodologia
+32,2024-08-12,Ex Posta Central,267,4,0.9850187265917603,referencia,metodologia
+33,2024-08-19,Ex Posta Central,235,6,0.9744680851063829,referencia,metodologia
+34,2024-08-26,Ex Posta Central,248,6,0.9758064516129032,referencia,metodologia
+35,2024-09-02,Ex Posta Central,239,8,0.9665271966527197,referencia,metodologia
+36,2024-09-09,Ex Posta Central,218,4,0.981651376146789,referencia,metodologia
+37,2024-09-16,Ex Posta Central,247,11,0.9554655870445344,referencia,metodologia
+38,2024-09-23,Ex Posta Central,261,15,0.9425287356321839,referencia,metodologia
+39,2024-09-30,Ex Posta Central,270,5,0.9814814814814815,referencia,metodologia
+40,2024-10-07,Ex Posta Central,232,2,0.9913793103448276,referencia,metodologia
+41,2024-10-14,Ex Posta Central,246,19,0.9227642276422764,referencia,metodologia
+42,2024-10-21,Ex Posta Central,262,16,0.9389312977099237,referencia,metodologia
+43,2024-10-28,Ex Posta Central,251,16,0.9362549800796813,referencia,metodologia
+44,2024-11-04,Ex Posta Central,265,12,0.9547169811320755,referencia,metodologia
+45,2024-11-11,Ex Posta Central,231,5,0.9783549783549783,referencia,metodologia
+46,2024-11-18,Ex Posta Central,245,0,1.0,referencia,metodologia
+47,2024-11-25,Ex Posta Central,268,18,0.9328358208955224,referencia,metodologia
+48,2024-12-02,Ex Posta Central,211,0,1.0,referencia,metodologia
+49,2024-12-09,Ex Posta Central,250,0,1.0,referencia,metodologia
+50,2024-12-16,Ex Posta Central,237,6,0.9746835443037974,referencia,metodologia
+51,2024-12-23,Ex Posta Central,249,5,0.9799196787148594,referencia,metodologia
+0,2024-01-01,Hospital del Salvador,213,0,1.0,referencia,metodologia
+1,2024-01-08,Hospital del Salvador,249,0,1.0,referencia,metodologia
+2,2024-01-15,Hospital del Salvador,272,7,0.9742647058823529,referencia,metodologia
+3,2024-01-22,Hospital del Salvador,253,0,1.0,referencia,metodologia
+4,2024-01-29,Hospital del Salvador,253,0,1.0,referencia,metodologia
+5,2024-02-05,Hospital del Salvador,248,0,1.0,referencia,metodologia
+6,2024-02-12,Hospital del Salvador,247,0,1.0,referencia,metodologia
+7,2024-02-19,Hospital del Salvador,281,24,0.9145907473309609,referencia,metodologia
+8,2024-02-26,Hospital del Salvador,240,1,0.9958333333333333,referencia,metodologia
+9,2024-03-04,Hospital del Salvador,250,0,1.0,referencia,metodologia
+10,2024-03-11,Hospital del Salvador,248,0,1.0,referencia,metodologia
+11,2024-03-18,Hospital del Salvador,242,10,0.9586776859504132,referencia,metodologia
+12,2024-03-25,Hospital del Salvador,253,0,1.0,referencia,metodologia
+13,2024-04-01,Hospital del Salvador,268,9,0.9664179104477612,referencia,metodologia
+14,2024-04-08,Hospital del Salvador,292,15,0.9486301369863014,referencia,metodologia
+15,2024-04-15,Hospital del Salvador,234,9,0.9615384615384616,referencia,metodologia
+16,2024-04-22,Hospital del Salvador,248,0,1.0,referencia,metodologia
+17,2024-04-29,Hospital del Salvador,217,0,1.0,referencia,metodologia
+18,2024-05-06,Hospital del Salvador,241,0,1.0,referencia,metodologia
+19,2024-05-13,Hospital del Salvador,231,0,1.0,referencia,metodologia
+20,2024-05-20,Hospital del Salvador,269,7,0.9739776951672863,referencia,metodologia
+21,2024-05-27,Hospital del Salvador,280,11,0.9607142857142857,referencia,metodologia
+22,2024-06-03,Hospital del Salvador,237,1,0.9957805907172996,referencia,metodologia
+23,2024-06-10,Hospital del Salvador,265,12,0.9547169811320755,referencia,metodologia
+24,2024-06-17,Hospital del Salvador,240,0,1.0,referencia,metodologia
+25,2024-06-24,Hospital del Salvador,244,0,1.0,referencia,metodologia
+26,2024-07-01,Hospital del Salvador,249,0,1.0,referencia,metodologia
+27,2024-07-08,Hospital del Salvador,257,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital del Salvador,231,3,0.987012987012987,referencia,metodologia
+29,2024-07-22,Hospital del Salvador,259,0,1.0,referencia,metodologia
+30,2024-07-29,Hospital del Salvador,238,0,1.0,referencia,metodologia
+31,2024-08-05,Hospital del Salvador,263,0,1.0,referencia,metodologia
+32,2024-08-12,Hospital del Salvador,251,3,0.9880478087649402,referencia,metodologia
+33,2024-08-19,Hospital del Salvador,245,3,0.9877551020408163,referencia,metodologia
+34,2024-08-26,Hospital del Salvador,216,0,1.0,referencia,metodologia
+35,2024-09-02,Hospital del Salvador,260,17,0.9346153846153846,referencia,metodologia
+36,2024-09-09,Hospital del Salvador,253,4,0.9841897233201581,referencia,metodologia
+37,2024-09-16,Hospital del Salvador,245,4,0.9836734693877551,referencia,metodologia
+38,2024-09-23,Hospital del Salvador,248,9,0.9637096774193549,referencia,metodologia
+39,2024-09-30,Hospital del Salvador,257,6,0.9766536964980544,referencia,metodologia
+40,2024-10-07,Hospital del Salvador,244,10,0.9590163934426229,referencia,metodologia
+41,2024-10-14,Hospital del Salvador,252,10,0.9603174603174603,referencia,metodologia
+42,2024-10-21,Hospital del Salvador,243,4,0.9835390946502057,referencia,metodologia
+43,2024-10-28,Hospital del Salvador,215,1,0.9953488372093023,referencia,metodologia
+44,2024-11-04,Hospital del Salvador,247,10,0.9595141700404858,referencia,metodologia
+45,2024-11-11,Hospital del Salvador,243,9,0.962962962962963,referencia,metodologia
+46,2024-11-18,Hospital del Salvador,231,0,1.0,referencia,metodologia
+47,2024-11-25,Hospital del Salvador,250,0,1.0,referencia,metodologia
+48,2024-12-02,Hospital del Salvador,273,7,0.9743589743589743,referencia,metodologia
+49,2024-12-09,Hospital del Salvador,224,0,1.0,referencia,metodologia
+50,2024-12-16,Hospital del Salvador,255,6,0.9764705882352941,referencia,metodologia
+51,2024-12-23,Hospital del Salvador,256,0,1.0,referencia,metodologia
+0,2024-01-01,Hospital Luis Tisné,131,1,0.9923664122137404,referencia,metodologia
+1,2024-01-08,Hospital Luis Tisné,99,0,1.0,referencia,metodologia
+2,2024-01-15,Hospital Luis Tisné,112,0,1.0,referencia,metodologia
+3,2024-01-22,Hospital Luis Tisné,116,3,0.9741379310344828,referencia,metodologia
+4,2024-01-29,Hospital Luis Tisné,114,1,0.9912280701754386,referencia,metodologia
+5,2024-02-05,Hospital Luis Tisné,115,0,1.0,referencia,metodologia
+6,2024-02-12,Hospital Luis Tisné,117,1,0.9914529914529915,referencia,metodologia
+7,2024-02-19,Hospital Luis Tisné,111,0,1.0,referencia,metodologia
+8,2024-02-26,Hospital Luis Tisné,102,0,1.0,referencia,metodologia
+9,2024-03-04,Hospital Luis Tisné,120,2,0.9833333333333333,referencia,metodologia
+10,2024-03-11,Hospital Luis Tisné,119,0,1.0,referencia,metodologia
+11,2024-03-18,Hospital Luis Tisné,114,0,1.0,referencia,metodologia
+12,2024-03-25,Hospital Luis Tisné,112,3,0.9732142857142857,referencia,metodologia
+13,2024-04-01,Hospital Luis Tisné,110,0,1.0,referencia,metodologia
+14,2024-04-08,Hospital Luis Tisné,101,0,1.0,referencia,metodologia
+15,2024-04-15,Hospital Luis Tisné,90,0,1.0,referencia,metodologia
+16,2024-04-22,Hospital Luis Tisné,112,0,1.0,referencia,metodologia
+17,2024-04-29,Hospital Luis Tisné,108,2,0.9814814814814815,referencia,metodologia
+18,2024-05-06,Hospital Luis Tisné,105,0,1.0,referencia,metodologia
+19,2024-05-13,Hospital Luis Tisné,121,0,1.0,referencia,metodologia
+20,2024-05-20,Hospital Luis Tisné,129,11,0.9147286821705426,referencia,metodologia
+21,2024-05-27,Hospital Luis Tisné,127,5,0.9606299212598425,referencia,metodologia
+22,2024-06-03,Hospital Luis Tisné,113,0,1.0,referencia,metodologia
+23,2024-06-10,Hospital Luis Tisné,111,0,1.0,referencia,metodologia
+24,2024-06-17,Hospital Luis Tisné,110,0,1.0,referencia,metodologia
+25,2024-06-24,Hospital Luis Tisné,118,0,1.0,referencia,metodologia
+26,2024-07-01,Hospital Luis Tisné,109,0,1.0,referencia,metodologia
+27,2024-07-08,Hospital Luis Tisné,119,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital Luis Tisné,101,0,1.0,referencia,metodologia
+29,2024-07-22,Hospital Luis Tisné,115,0,1.0,referencia,metodologia
+30,2024-07-29,Hospital Luis Tisné,107,2,0.9813084112149533,referencia,metodologia
+31,2024-08-05,Hospital Luis Tisné,117,0,1.0,referencia,metodologia
+32,2024-08-12,Hospital Luis Tisné,107,0,1.0,referencia,metodologia
+33,2024-08-19,Hospital Luis Tisné,106,1,0.9905660377358491,referencia,metodologia
+34,2024-08-26,Hospital Luis Tisné,113,0,1.0,referencia,metodologia
+35,2024-09-02,Hospital Luis Tisné,124,3,0.9758064516129032,referencia,metodologia
+36,2024-09-09,Hospital Luis Tisné,107,3,0.9719626168224299,referencia,metodologia
+37,2024-09-16,Hospital Luis Tisné,123,0,1.0,referencia,metodologia
+38,2024-09-23,Hospital Luis Tisné,112,0,1.0,referencia,metodologia
+39,2024-09-30,Hospital Luis Tisné,100,0,1.0,referencia,metodologia
+40,2024-10-07,Hospital Luis Tisné,103,1,0.9902912621359223,referencia,metodologia
+41,2024-10-14,Hospital Luis Tisné,108,1,0.9907407407407407,referencia,metodologia
+42,2024-10-21,Hospital Luis Tisné,115,4,0.9652173913043478,referencia,metodologia
+43,2024-10-28,Hospital Luis Tisné,108,0,1.0,referencia,metodologia
+44,2024-11-04,Hospital Luis Tisné,102,0,1.0,referencia,metodologia
+45,2024-11-11,Hospital Luis Tisné,117,5,0.9572649572649573,referencia,metodologia
+46,2024-11-18,Hospital Luis Tisné,124,1,0.9919354838709677,referencia,metodologia
+47,2024-11-25,Hospital Luis Tisné,107,0,1.0,referencia,metodologia
+48,2024-12-02,Hospital Luis Tisné,101,0,1.0,referencia,metodologia
+49,2024-12-09,Hospital Luis Tisné,123,0,1.0,referencia,metodologia
+50,2024-12-16,Hospital Luis Tisné,110,1,0.990909090909091,referencia,metodologia
+51,2024-12-23,Hospital Luis Tisné,124,1,0.9919354838709677,referencia,metodologia
+0,2024-01-01,Hospital Calvo Mackenna,342,13,0.9619883040935673,referencia,metodologia
+1,2024-01-08,Hospital Calvo Mackenna,262,0,1.0,referencia,metodologia
+2,2024-01-15,Hospital Calvo Mackenna,321,2,0.9937694704049844,referencia,metodologia
+3,2024-01-22,Hospital Calvo Mackenna,372,0,1.0,referencia,metodologia
+4,2024-01-29,Hospital Calvo Mackenna,347,28,0.9193083573487032,referencia,metodologia
+5,2024-02-05,Hospital Calvo Mackenna,290,0,1.0,referencia,metodologia
+6,2024-02-12,Hospital Calvo Mackenna,316,0,1.0,referencia,metodologia
+7,2024-02-19,Hospital Calvo Mackenna,368,7,0.9809782608695652,referencia,metodologia
+8,2024-02-26,Hospital Calvo Mackenna,266,0,1.0,referencia,metodologia
+9,2024-03-04,Hospital Calvo Mackenna,286,0,1.0,referencia,metodologia
+10,2024-03-11,Hospital Calvo Mackenna,217,0,1.0,referencia,metodologia
+11,2024-03-18,Hospital Calvo Mackenna,316,0,1.0,referencia,metodologia
+12,2024-03-25,Hospital Calvo Mackenna,299,0,1.0,referencia,metodologia
+13,2024-04-01,Hospital Calvo Mackenna,354,15,0.9576271186440678,referencia,metodologia
+14,2024-04-08,Hospital Calvo Mackenna,298,0,1.0,referencia,metodologia
+15,2024-04-15,Hospital Calvo Mackenna,287,5,0.9825783972125436,referencia,metodologia
+16,2024-04-22,Hospital Calvo Mackenna,346,8,0.976878612716763,referencia,metodologia
+17,2024-04-29,Hospital Calvo Mackenna,291,0,1.0,referencia,metodologia
+18,2024-05-06,Hospital Calvo Mackenna,353,3,0.9915014164305949,referencia,metodologia
+19,2024-05-13,Hospital Calvo Mackenna,308,0,1.0,referencia,metodologia
+20,2024-05-20,Hospital Calvo Mackenna,379,22,0.941952506596306,referencia,metodologia
+21,2024-05-27,Hospital Calvo Mackenna,320,34,0.89375,referencia,metodologia
+22,2024-06-03,Hospital Calvo Mackenna,347,0,1.0,referencia,metodologia
+23,2024-06-10,Hospital Calvo Mackenna,286,0,1.0,referencia,metodologia
+24,2024-06-17,Hospital Calvo Mackenna,361,4,0.9889196675900277,referencia,metodologia
+25,2024-06-24,Hospital Calvo Mackenna,285,0,1.0,referencia,metodologia
+26,2024-07-01,Hospital Calvo Mackenna,412,22,0.9466019417475728,referencia,metodologia
+27,2024-07-08,Hospital Calvo Mackenna,297,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital Calvo Mackenna,331,0,1.0,referencia,metodologia
+29,2024-07-22,Hospital Calvo Mackenna,278,0,1.0,referencia,metodologia
+30,2024-07-29,Hospital Calvo Mackenna,229,0,1.0,referencia,metodologia
+31,2024-08-05,Hospital Calvo Mackenna,324,8,0.9753086419753086,referencia,metodologia
+32,2024-08-12,Hospital Calvo Mackenna,421,47,0.8883610451306413,referencia,metodologia
+33,2024-08-19,Hospital Calvo Mackenna,218,0,1.0,referencia,metodologia
+34,2024-08-26,Hospital Calvo Mackenna,342,0,1.0,referencia,metodologia
+35,2024-09-02,Hospital Calvo Mackenna,385,49,0.8727272727272728,referencia,metodologia
+36,2024-09-09,Hospital Calvo Mackenna,316,6,0.9810126582278481,referencia,metodologia
+37,2024-09-16,Hospital Calvo Mackenna,345,8,0.9768115942028985,referencia,metodologia
+38,2024-09-23,Hospital Calvo Mackenna,264,0,1.0,referencia,metodologia
+39,2024-09-30,Hospital Calvo Mackenna,375,62,0.8346666666666667,referencia,metodologia
+40,2024-10-07,Hospital Calvo Mackenna,325,20,0.9384615384615385,referencia,metodologia
+41,2024-10-14,Hospital Calvo Mackenna,276,0,1.0,referencia,metodologia
+42,2024-10-21,Hospital Calvo Mackenna,317,34,0.8927444794952681,referencia,metodologia
+43,2024-10-28,Hospital Calvo Mackenna,337,11,0.9673590504451038,referencia,metodologia
+44,2024-11-04,Hospital Calvo Mackenna,353,5,0.9858356940509915,referencia,metodologia
+45,2024-11-11,Hospital Calvo Mackenna,372,50,0.8655913978494624,referencia,metodologia
+46,2024-11-18,Hospital Calvo Mackenna,264,0,1.0,referencia,metodologia
+47,2024-11-25,Hospital Calvo Mackenna,375,34,0.9093333333333333,referencia,metodologia
+48,2024-12-02,Hospital Calvo Mackenna,381,15,0.9606299212598425,referencia,metodologia
+49,2024-12-09,Hospital Calvo Mackenna,367,29,0.9209809264305178,referencia,metodologia
+50,2024-12-16,Hospital Calvo Mackenna,412,75,0.8179611650485437,referencia,metodologia
+51,2024-12-23,Hospital Calvo Mackenna,332,0,1.0,referencia,metodologia
+0,2024-01-01,Instituto Neurocirugía,91,0,1.0,referencia,metodologia
+1,2024-01-08,Instituto Neurocirugía,89,0,1.0,referencia,metodologia
+2,2024-01-15,Instituto Neurocirugía,88,1,0.9886363636363636,referencia,metodologia
+3,2024-01-22,Instituto Neurocirugía,85,0,1.0,referencia,metodologia
+4,2024-01-29,Instituto Neurocirugía,79,0,1.0,referencia,metodologia
+5,2024-02-05,Instituto Neurocirugía,81,0,1.0,referencia,metodologia
+6,2024-02-12,Instituto Neurocirugía,81,2,0.9753086419753086,referencia,metodologia
+7,2024-02-19,Instituto Neurocirugía,82,0,1.0,referencia,metodologia
+8,2024-02-26,Instituto Neurocirugía,83,0,1.0,referencia,metodologia
+9,2024-03-04,Instituto Neurocirugía,84,0,1.0,referencia,metodologia
+10,2024-03-11,Instituto Neurocirugía,83,0,1.0,referencia,metodologia
+11,2024-03-18,Instituto Neurocirugía,74,0,1.0,referencia,metodologia
+12,2024-03-25,Instituto Neurocirugía,83,0,1.0,referencia,metodologia
+13,2024-04-01,Instituto Neurocirugía,92,4,0.9565217391304348,referencia,metodologia
+14,2024-04-08,Instituto Neurocirugía,89,0,1.0,referencia,metodologia
+15,2024-04-15,Instituto Neurocirugía,99,2,0.9797979797979798,referencia,metodologia
+16,2024-04-22,Instituto Neurocirugía,88,0,1.0,referencia,metodologia
+17,2024-04-29,Instituto Neurocirugía,82,2,0.975609756097561,referencia,metodologia
+18,2024-05-06,Instituto Neurocirugía,97,0,1.0,referencia,metodologia
+19,2024-05-13,Instituto Neurocirugía,80,0,1.0,referencia,metodologia
+20,2024-05-20,Instituto Neurocirugía,91,4,0.9560439560439561,referencia,metodologia
+21,2024-05-27,Instituto Neurocirugía,93,0,1.0,referencia,metodologia
+22,2024-06-03,Instituto Neurocirugía,86,1,0.9883720930232558,referencia,metodologia
+23,2024-06-10,Instituto Neurocirugía,78,0,1.0,referencia,metodologia
+24,2024-06-17,Instituto Neurocirugía,87,0,1.0,referencia,metodologia
+25,2024-06-24,Instituto Neurocirugía,83,0,1.0,referencia,metodologia
+26,2024-07-01,Instituto Neurocirugía,77,0,1.0,referencia,metodologia
+27,2024-07-08,Instituto Neurocirugía,85,0,1.0,referencia,metodologia
+28,2024-07-15,Instituto Neurocirugía,98,1,0.9897959183673469,referencia,metodologia
+29,2024-07-22,Instituto Neurocirugía,82,0,1.0,referencia,metodologia
+30,2024-07-29,Instituto Neurocirugía,78,0,1.0,referencia,metodologia
+31,2024-08-05,Instituto Neurocirugía,83,0,1.0,referencia,metodologia
+32,2024-08-12,Instituto Neurocirugía,86,0,1.0,referencia,metodologia
+33,2024-08-19,Instituto Neurocirugía,102,7,0.9313725490196079,referencia,metodologia
+34,2024-08-26,Instituto Neurocirugía,85,0,1.0,referencia,metodologia
+35,2024-09-02,Instituto Neurocirugía,89,0,1.0,referencia,metodologia
+36,2024-09-09,Instituto Neurocirugía,87,0,1.0,referencia,metodologia
+37,2024-09-16,Instituto Neurocirugía,88,1,0.9886363636363636,referencia,metodologia
+38,2024-09-23,Instituto Neurocirugía,82,0,1.0,referencia,metodologia
+39,2024-09-30,Instituto Neurocirugía,81,0,1.0,referencia,metodologia
+40,2024-10-07,Instituto Neurocirugía,87,6,0.9310344827586207,referencia,metodologia
+41,2024-10-14,Instituto Neurocirugía,86,9,0.8953488372093024,referencia,metodologia
+42,2024-10-21,Instituto Neurocirugía,82,1,0.9878048780487805,referencia,metodologia
+43,2024-10-28,Instituto Neurocirugía,79,0,1.0,referencia,metodologia
+44,2024-11-04,Instituto Neurocirugía,84,0,1.0,referencia,metodologia
+45,2024-11-11,Instituto Neurocirugía,94,2,0.9787234042553191,referencia,metodologia
+46,2024-11-18,Instituto Neurocirugía,86,1,0.9883720930232558,referencia,metodologia
+47,2024-11-25,Instituto Neurocirugía,80,0,1.0,referencia,metodologia
+48,2024-12-02,Instituto Neurocirugía,80,0,1.0,referencia,metodologia
+49,2024-12-09,Instituto Neurocirugía,85,1,0.9882352941176471,referencia,metodologia
+50,2024-12-16,Instituto Neurocirugía,87,0,1.0,referencia,metodologia
+51,2024-12-23,Instituto Neurocirugía,76,0,1.0,referencia,metodologia
+0,2024-01-01,Instituto Geriatría,58,0,1.0,referencia,metodologia
+1,2024-01-08,Instituto Geriatría,50,0,1.0,referencia,metodologia
+2,2024-01-15,Instituto Geriatría,56,0,1.0,referencia,metodologia
+3,2024-01-22,Instituto Geriatría,51,0,1.0,referencia,metodologia
+4,2024-01-29,Instituto Geriatría,50,0,1.0,referencia,metodologia
+5,2024-02-05,Instituto Geriatría,49,0,1.0,referencia,metodologia
+6,2024-02-12,Instituto Geriatría,60,1,0.9833333333333333,referencia,metodologia
+7,2024-02-19,Instituto Geriatría,54,1,0.9814814814814815,referencia,metodologia
+8,2024-02-26,Instituto Geriatría,58,0,1.0,referencia,metodologia
+9,2024-03-04,Instituto Geriatría,48,0,1.0,referencia,metodologia
+10,2024-03-11,Instituto Geriatría,46,0,1.0,referencia,metodologia
+11,2024-03-18,Instituto Geriatría,51,0,1.0,referencia,metodologia
+12,2024-03-25,Instituto Geriatría,55,2,0.9636363636363636,referencia,metodologia
+13,2024-04-01,Instituto Geriatría,54,1,0.9814814814814815,referencia,metodologia
+14,2024-04-08,Instituto Geriatría,50,0,1.0,referencia,metodologia
+15,2024-04-15,Instituto Geriatría,54,1,0.9814814814814815,referencia,metodologia
+16,2024-04-22,Instituto Geriatría,50,0,1.0,referencia,metodologia
+17,2024-04-29,Instituto Geriatría,50,1,0.98,referencia,metodologia
+18,2024-05-06,Instituto Geriatría,54,0,1.0,referencia,metodologia
+19,2024-05-13,Instituto Geriatría,51,0,1.0,referencia,metodologia
+20,2024-05-20,Instituto Geriatría,55,2,0.9636363636363636,referencia,metodologia
+21,2024-05-27,Instituto Geriatría,53,0,1.0,referencia,metodologia
+22,2024-06-03,Instituto Geriatría,51,0,1.0,referencia,metodologia
+23,2024-06-10,Instituto Geriatría,55,0,1.0,referencia,metodologia
+24,2024-06-17,Instituto Geriatría,56,0,1.0,referencia,metodologia
+25,2024-06-24,Instituto Geriatría,49,0,1.0,referencia,metodologia
+26,2024-07-01,Instituto Geriatría,51,0,1.0,referencia,metodologia
+27,2024-07-08,Instituto Geriatría,55,0,1.0,referencia,metodologia
+28,2024-07-15,Instituto Geriatría,52,0,1.0,referencia,metodologia
+29,2024-07-22,Instituto Geriatría,49,0,1.0,referencia,metodologia
+30,2024-07-29,Instituto Geriatría,50,0,1.0,referencia,metodologia
+31,2024-08-05,Instituto Geriatría,45,0,1.0,referencia,metodologia
+32,2024-08-12,Instituto Geriatría,54,0,1.0,referencia,metodologia
+33,2024-08-19,Instituto Geriatría,50,1,0.98,referencia,metodologia
+34,2024-08-26,Instituto Geriatría,54,0,1.0,referencia,metodologia
+35,2024-09-02,Instituto Geriatría,54,3,0.9444444444444444,referencia,metodologia
+36,2024-09-09,Instituto Geriatría,46,1,0.9782608695652174,referencia,metodologia
+37,2024-09-16,Instituto Geriatría,45,0,1.0,referencia,metodologia
+38,2024-09-23,Instituto Geriatría,51,1,0.9803921568627451,referencia,metodologia
+39,2024-09-30,Instituto Geriatría,52,0,1.0,referencia,metodologia
+40,2024-10-07,Instituto Geriatría,52,2,0.9615384615384616,referencia,metodologia
+41,2024-10-14,Instituto Geriatría,51,3,0.9411764705882353,referencia,metodologia
+42,2024-10-21,Instituto Geriatría,53,0,1.0,referencia,metodologia
+43,2024-10-28,Instituto Geriatría,49,0,1.0,referencia,metodologia
+44,2024-11-04,Instituto Geriatría,52,1,0.9807692307692307,referencia,metodologia
+45,2024-11-11,Instituto Geriatría,51,0,1.0,referencia,metodologia
+46,2024-11-18,Instituto Geriatría,51,0,1.0,referencia,metodologia
+47,2024-11-25,Instituto Geriatría,48,0,1.0,referencia,metodologia
+48,2024-12-02,Instituto Geriatría,47,1,0.9787234042553191,referencia,metodologia
+49,2024-12-09,Instituto Geriatría,49,0,1.0,referencia,metodologia
+50,2024-12-16,Instituto Geriatría,58,3,0.9482758620689655,referencia,metodologia
+51,2024-12-23,Instituto Geriatría,47,0,1.0,referencia,metodologia
+0,2024-01-01,Hospital Barros Luco,218,2,0.9908256880733946,referencia,metodologia
+1,2024-01-08,Hospital Barros Luco,233,2,0.9914163090128756,referencia,metodologia
+2,2024-01-15,Hospital Barros Luco,233,1,0.9957081545064378,referencia,metodologia
+3,2024-01-22,Hospital Barros Luco,215,0,1.0,referencia,metodologia
+4,2024-01-29,Hospital Barros Luco,213,0,1.0,referencia,metodologia
+5,2024-02-05,Hospital Barros Luco,220,2,0.990909090909091,referencia,metodologia
+6,2024-02-12,Hospital Barros Luco,199,0,1.0,referencia,metodologia
+7,2024-02-19,Hospital Barros Luco,224,0,1.0,referencia,metodologia
+8,2024-02-26,Hospital Barros Luco,184,0,1.0,referencia,metodologia
+9,2024-03-04,Hospital Barros Luco,214,2,0.9906542056074766,referencia,metodologia
+10,2024-03-11,Hospital Barros Luco,224,0,1.0,referencia,metodologia
+11,2024-03-18,Hospital Barros Luco,222,0,1.0,referencia,metodologia
+12,2024-03-25,Hospital Barros Luco,213,3,0.9859154929577465,referencia,metodologia
+13,2024-04-01,Hospital Barros Luco,205,0,1.0,referencia,metodologia
+14,2024-04-08,Hospital Barros Luco,197,0,1.0,referencia,metodologia
+15,2024-04-15,Hospital Barros Luco,242,3,0.987603305785124,referencia,metodologia
+16,2024-04-22,Hospital Barros Luco,200,1,0.995,referencia,metodologia
+17,2024-04-29,Hospital Barros Luco,193,3,0.9844559585492227,referencia,metodologia
+18,2024-05-06,Hospital Barros Luco,215,1,0.9953488372093023,referencia,metodologia
+19,2024-05-13,Hospital Barros Luco,202,4,0.9801980198019802,referencia,metodologia
+20,2024-05-20,Hospital Barros Luco,239,7,0.9707112970711297,referencia,metodologia
+21,2024-05-27,Hospital Barros Luco,207,2,0.9903381642512077,referencia,metodologia
+22,2024-06-03,Hospital Barros Luco,213,1,0.9953051643192489,referencia,metodologia
+23,2024-06-10,Hospital Barros Luco,243,5,0.9794238683127572,referencia,metodologia
+24,2024-06-17,Hospital Barros Luco,231,0,1.0,referencia,metodologia
+25,2024-06-24,Hospital Barros Luco,216,8,0.962962962962963,referencia,metodologia
+26,2024-07-01,Hospital Barros Luco,235,21,0.9106382978723404,referencia,metodologia
+27,2024-07-08,Hospital Barros Luco,215,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital Barros Luco,199,0,1.0,referencia,metodologia
+29,2024-07-22,Hospital Barros Luco,215,1,0.9953488372093023,referencia,metodologia
+30,2024-07-29,Hospital Barros Luco,199,1,0.9949748743718593,referencia,metodologia
+31,2024-08-05,Hospital Barros Luco,211,1,0.995260663507109,referencia,metodologia
+32,2024-08-12,Hospital Barros Luco,221,0,1.0,referencia,metodologia
+33,2024-08-19,Hospital Barros Luco,229,0,1.0,referencia,metodologia
+34,2024-08-26,Hospital Barros Luco,206,0,1.0,referencia,metodologia
+35,2024-09-02,Hospital Barros Luco,203,8,0.9605911330049262,referencia,metodologia
+36,2024-09-09,Hospital Barros Luco,205,0,1.0,referencia,metodologia
+37,2024-09-16,Hospital Barros Luco,201,0,1.0,referencia,metodologia
+38,2024-09-23,Hospital Barros Luco,204,5,0.9754901960784313,referencia,metodologia
+39,2024-09-30,Hospital Barros Luco,236,2,0.9915254237288136,referencia,metodologia
+40,2024-10-07,Hospital Barros Luco,218,16,0.926605504587156,referencia,metodologia
+41,2024-10-14,Hospital Barros Luco,233,18,0.9227467811158798,referencia,metodologia
+42,2024-10-21,Hospital Barros Luco,210,7,0.9666666666666667,referencia,metodologia
+43,2024-10-28,Hospital Barros Luco,245,17,0.9306122448979592,referencia,metodologia
+44,2024-11-04,Hospital Barros Luco,206,1,0.9951456310679612,referencia,metodologia
+45,2024-11-11,Hospital Barros Luco,245,16,0.9346938775510204,referencia,metodologia
+46,2024-11-18,Hospital Barros Luco,216,0,1.0,referencia,metodologia
+47,2024-11-25,Hospital Barros Luco,215,2,0.9906976744186047,referencia,metodologia
+48,2024-12-02,Hospital Barros Luco,201,3,0.9850746268656716,referencia,metodologia
+49,2024-12-09,Hospital Barros Luco,230,1,0.9956521739130435,referencia,metodologia
+50,2024-12-16,Hospital Barros Luco,217,0,1.0,referencia,metodologia
+51,2024-12-23,Hospital Barros Luco,217,1,0.9953917050691244,referencia,metodologia
+0,2024-01-01,Hospital Exequiel González Cortés,331,0,1.0,referencia,metodologia
+1,2024-01-08,Hospital Exequiel González Cortés,340,0,1.0,referencia,metodologia
+2,2024-01-15,Hospital Exequiel González Cortés,313,0,1.0,referencia,metodologia
+3,2024-01-22,Hospital Exequiel González Cortés,314,0,1.0,referencia,metodologia
+4,2024-01-29,Hospital Exequiel González Cortés,309,0,1.0,referencia,metodologia
+5,2024-02-05,Hospital Exequiel González Cortés,336,10,0.9702380952380952,referencia,metodologia
+6,2024-02-12,Hospital Exequiel González Cortés,351,9,0.9743589743589743,referencia,metodologia
+7,2024-02-19,Hospital Exequiel González Cortés,301,1,0.9966777408637874,referencia,metodologia
+8,2024-02-26,Hospital Exequiel González Cortés,330,0,1.0,referencia,metodologia
+9,2024-03-04,Hospital Exequiel González Cortés,344,4,0.9883720930232558,referencia,metodologia
+10,2024-03-11,Hospital Exequiel González Cortés,304,1,0.9967105263157895,referencia,metodologia
+11,2024-03-18,Hospital Exequiel González Cortés,294,0,1.0,referencia,metodologia
+12,2024-03-25,Hospital Exequiel González Cortés,334,1,0.9970059880239521,referencia,metodologia
+13,2024-04-01,Hospital Exequiel González Cortés,302,1,0.9966887417218543,referencia,metodologia
+14,2024-04-08,Hospital Exequiel González Cortés,295,0,1.0,referencia,metodologia
+15,2024-04-15,Hospital Exequiel González Cortés,309,0,1.0,referencia,metodologia
+16,2024-04-22,Hospital Exequiel González Cortés,318,0,1.0,referencia,metodologia
+17,2024-04-29,Hospital Exequiel González Cortés,331,0,1.0,referencia,metodologia
+18,2024-05-06,Hospital Exequiel González Cortés,376,14,0.9627659574468085,referencia,metodologia
+19,2024-05-13,Hospital Exequiel González Cortés,332,10,0.9698795180722891,referencia,metodologia
+20,2024-05-20,Hospital Exequiel González Cortés,339,4,0.9882005899705015,referencia,metodologia
+21,2024-05-27,Hospital Exequiel González Cortés,331,13,0.9607250755287009,referencia,metodologia
+22,2024-06-03,Hospital Exequiel González Cortés,314,12,0.9617834394904459,referencia,metodologia
+23,2024-06-10,Hospital Exequiel González Cortés,298,8,0.9731543624161074,referencia,metodologia
+24,2024-06-17,Hospital Exequiel González Cortés,332,7,0.9789156626506024,referencia,metodologia
+25,2024-06-24,Hospital Exequiel González Cortés,313,0,1.0,referencia,metodologia
+26,2024-07-01,Hospital Exequiel González Cortés,360,7,0.9805555555555555,referencia,metodologia
+27,2024-07-08,Hospital Exequiel González Cortés,315,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital Exequiel González Cortés,365,12,0.9671232876712329,referencia,metodologia
+29,2024-07-22,Hospital Exequiel González Cortés,338,14,0.9585798816568047,referencia,metodologia
+30,2024-07-29,Hospital Exequiel González Cortés,344,0,1.0,referencia,metodologia
+31,2024-08-05,Hospital Exequiel González Cortés,319,6,0.9811912225705329,referencia,metodologia
+32,2024-08-12,Hospital Exequiel González Cortés,356,11,0.9691011235955056,referencia,metodologia
+33,2024-08-19,Hospital Exequiel González Cortés,300,0,1.0,referencia,metodologia
+34,2024-08-26,Hospital Exequiel González Cortés,322,2,0.9937888198757764,referencia,metodologia
+35,2024-09-02,Hospital Exequiel González Cortés,360,25,0.9305555555555556,referencia,metodologia
+36,2024-09-09,Hospital Exequiel González Cortés,348,20,0.9425287356321839,referencia,metodologia
+37,2024-09-16,Hospital Exequiel González Cortés,331,0,1.0,referencia,metodologia
+38,2024-09-23,Hospital Exequiel González Cortés,331,8,0.9758308157099698,referencia,metodologia
+39,2024-09-30,Hospital Exequiel González Cortés,328,6,0.9817073170731707,referencia,metodologia
+40,2024-10-07,Hospital Exequiel González Cortés,341,41,0.8797653958944281,referencia,metodologia
+41,2024-10-14,Hospital Exequiel González Cortés,295,27,0.9084745762711864,referencia,metodologia
+42,2024-10-21,Hospital Exequiel González Cortés,374,41,0.8903743315508021,referencia,metodologia
+43,2024-10-28,Hospital Exequiel González Cortés,325,6,0.9815384615384616,referencia,metodologia
+44,2024-11-04,Hospital Exequiel González Cortés,351,6,0.9829059829059829,referencia,metodologia
+45,2024-11-11,Hospital Exequiel González Cortés,353,27,0.9235127478753541,referencia,metodologia
+46,2024-11-18,Hospital Exequiel González Cortés,351,3,0.9914529914529915,referencia,metodologia
+47,2024-11-25,Hospital Exequiel González Cortés,324,1,0.9969135802469136,referencia,metodologia
+48,2024-12-02,Hospital Exequiel González Cortés,319,5,0.9843260188087775,referencia,metodologia
+49,2024-12-09,Hospital Exequiel González Cortés,296,2,0.9932432432432432,referencia,metodologia
+50,2024-12-16,Hospital Exequiel González Cortés,302,1,0.9966887417218543,referencia,metodologia
+51,2024-12-23,Hospital Exequiel González Cortés,329,2,0.993920972644377,referencia,metodologia
+0,2024-01-01,Hospital Lucio Córdova,66,0,1.0,referencia,metodologia
+1,2024-01-08,Hospital Lucio Córdova,66,0,1.0,referencia,metodologia
+2,2024-01-15,Hospital Lucio Córdova,66,0,1.0,referencia,metodologia
+3,2024-01-22,Hospital Lucio Córdova,62,0,1.0,referencia,metodologia
+4,2024-01-29,Hospital Lucio Córdova,67,0,1.0,referencia,metodologia
+5,2024-02-05,Hospital Lucio Córdova,65,0,1.0,referencia,metodologia
+6,2024-02-12,Hospital Lucio Córdova,68,1,0.9852941176470589,referencia,metodologia
+7,2024-02-19,Hospital Lucio Córdova,77,4,0.948051948051948,referencia,metodologia
+8,2024-02-26,Hospital Lucio Córdova,72,1,0.9861111111111112,referencia,metodologia
+9,2024-03-04,Hospital Lucio Córdova,76,0,1.0,referencia,metodologia
+10,2024-03-11,Hospital Lucio Córdova,69,0,1.0,referencia,metodologia
+11,2024-03-18,Hospital Lucio Córdova,70,0,1.0,referencia,metodologia
+12,2024-03-25,Hospital Lucio Córdova,73,0,1.0,referencia,metodologia
+13,2024-04-01,Hospital Lucio Córdova,62,0,1.0,referencia,metodologia
+14,2024-04-08,Hospital Lucio Córdova,66,0,1.0,referencia,metodologia
+15,2024-04-15,Hospital Lucio Córdova,76,1,0.9868421052631579,referencia,metodologia
+16,2024-04-22,Hospital Lucio Córdova,64,0,1.0,referencia,metodologia
+17,2024-04-29,Hospital Lucio Córdova,77,0,1.0,referencia,metodologia
+18,2024-05-06,Hospital Lucio Córdova,73,0,1.0,referencia,metodologia
+19,2024-05-13,Hospital Lucio Córdova,72,1,0.9861111111111112,referencia,metodologia
+20,2024-05-20,Hospital Lucio Córdova,66,1,0.9848484848484849,referencia,metodologia
+21,2024-05-27,Hospital Lucio Córdova,71,0,1.0,referencia,metodologia
+22,2024-06-03,Hospital Lucio Córdova,71,0,1.0,referencia,metodologia
+23,2024-06-10,Hospital Lucio Córdova,66,0,1.0,referencia,metodologia
+24,2024-06-17,Hospital Lucio Córdova,67,2,0.9701492537313433,referencia,metodologia
+25,2024-06-24,Hospital Lucio Córdova,67,0,1.0,referencia,metodologia
+26,2024-07-01,Hospital Lucio Córdova,65,0,1.0,referencia,metodologia
+27,2024-07-08,Hospital Lucio Córdova,70,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital Lucio Córdova,66,0,1.0,referencia,metodologia
+29,2024-07-22,Hospital Lucio Córdova,64,0,1.0,referencia,metodologia
+30,2024-07-29,Hospital Lucio Córdova,75,0,1.0,referencia,metodologia
+31,2024-08-05,Hospital Lucio Córdova,65,0,1.0,referencia,metodologia
+32,2024-08-12,Hospital Lucio Córdova,70,0,1.0,referencia,metodologia
+33,2024-08-19,Hospital Lucio Córdova,67,2,0.9701492537313433,referencia,metodologia
+34,2024-08-26,Hospital Lucio Córdova,67,0,1.0,referencia,metodologia
+35,2024-09-02,Hospital Lucio Córdova,71,2,0.971830985915493,referencia,metodologia
+36,2024-09-09,Hospital Lucio Córdova,69,4,0.9420289855072463,referencia,metodologia
+37,2024-09-16,Hospital Lucio Córdova,70,1,0.9857142857142858,referencia,metodologia
+38,2024-09-23,Hospital Lucio Córdova,77,2,0.974025974025974,referencia,metodologia
+39,2024-09-30,Hospital Lucio Córdova,72,0,1.0,referencia,metodologia
+40,2024-10-07,Hospital Lucio Córdova,62,3,0.9516129032258065,referencia,metodologia
+41,2024-10-14,Hospital Lucio Córdova,63,0,1.0,referencia,metodologia
+42,2024-10-21,Hospital Lucio Córdova,75,2,0.9733333333333334,referencia,metodologia
+43,2024-10-28,Hospital Lucio Córdova,71,0,1.0,referencia,metodologia
+44,2024-11-04,Hospital Lucio Córdova,58,0,1.0,referencia,metodologia
+45,2024-11-11,Hospital Lucio Córdova,79,6,0.9240506329113924,referencia,metodologia
+46,2024-11-18,Hospital Lucio Córdova,73,1,0.9863013698630136,referencia,metodologia
+47,2024-11-25,Hospital Lucio Córdova,72,1,0.9861111111111112,referencia,metodologia
+48,2024-12-02,Hospital Lucio Córdova,68,0,1.0,referencia,metodologia
+49,2024-12-09,Hospital Lucio Córdova,70,0,1.0,referencia,metodologia
+50,2024-12-16,Hospital Lucio Córdova,76,0,1.0,referencia,metodologia
+51,2024-12-23,Hospital Lucio Córdova,72,0,1.0,referencia,metodologia
+0,2024-01-01,Hospital El Pino,236,0,1.0,referencia,metodologia
+1,2024-01-08,Hospital El Pino,238,12,0.9495798319327731,referencia,metodologia
+2,2024-01-15,Hospital El Pino,253,3,0.9881422924901185,referencia,metodologia
+3,2024-01-22,Hospital El Pino,212,0,1.0,referencia,metodologia
+4,2024-01-29,Hospital El Pino,223,0,1.0,referencia,metodologia
+5,2024-02-05,Hospital El Pino,235,6,0.9744680851063829,referencia,metodologia
+6,2024-02-12,Hospital El Pino,215,0,1.0,referencia,metodologia
+7,2024-02-19,Hospital El Pino,213,0,1.0,referencia,metodologia
+8,2024-02-26,Hospital El Pino,250,7,0.972,referencia,metodologia
+9,2024-03-04,Hospital El Pino,227,4,0.9823788546255506,referencia,metodologia
+10,2024-03-11,Hospital El Pino,213,9,0.9577464788732395,referencia,metodologia
+11,2024-03-18,Hospital El Pino,201,0,1.0,referencia,metodologia
+12,2024-03-25,Hospital El Pino,216,1,0.9953703703703703,referencia,metodologia
+13,2024-04-01,Hospital El Pino,222,2,0.990990990990991,referencia,metodologia
+14,2024-04-08,Hospital El Pino,238,2,0.9915966386554622,referencia,metodologia
+15,2024-04-15,Hospital El Pino,217,0,1.0,referencia,metodologia
+16,2024-04-22,Hospital El Pino,207,0,1.0,referencia,metodologia
+17,2024-04-29,Hospital El Pino,245,6,0.9755102040816327,referencia,metodologia
+18,2024-05-06,Hospital El Pino,205,4,0.9804878048780488,referencia,metodologia
+19,2024-05-13,Hospital El Pino,236,2,0.9915254237288136,referencia,metodologia
+20,2024-05-20,Hospital El Pino,235,14,0.9404255319148936,referencia,metodologia
+21,2024-05-27,Hospital El Pino,232,9,0.9612068965517241,referencia,metodologia
+22,2024-06-03,Hospital El Pino,196,2,0.9897959183673469,referencia,metodologia
+23,2024-06-10,Hospital El Pino,233,0,1.0,referencia,metodologia
+24,2024-06-17,Hospital El Pino,205,0,1.0,referencia,metodologia
+25,2024-06-24,Hospital El Pino,227,0,1.0,referencia,metodologia
+26,2024-07-01,Hospital El Pino,223,2,0.9910313901345291,referencia,metodologia
+27,2024-07-08,Hospital El Pino,222,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital El Pino,247,5,0.979757085020243,referencia,metodologia
+29,2024-07-22,Hospital El Pino,222,0,1.0,referencia,metodologia
+30,2024-07-29,Hospital El Pino,227,7,0.9691629955947136,referencia,metodologia
+31,2024-08-05,Hospital El Pino,207,0,1.0,referencia,metodologia
+32,2024-08-12,Hospital El Pino,196,0,1.0,referencia,metodologia
+33,2024-08-19,Hospital El Pino,209,0,1.0,referencia,metodologia
+34,2024-08-26,Hospital El Pino,208,0,1.0,referencia,metodologia
+35,2024-09-02,Hospital El Pino,217,17,0.9216589861751152,referencia,metodologia
+36,2024-09-09,Hospital El Pino,217,5,0.9769585253456221,referencia,metodologia
+37,2024-09-16,Hospital El Pino,239,10,0.9581589958158996,referencia,metodologia
+38,2024-09-23,Hospital El Pino,220,1,0.9954545454545455,referencia,metodologia
+39,2024-09-30,Hospital El Pino,225,2,0.9911111111111112,referencia,metodologia
+40,2024-10-07,Hospital El Pino,245,26,0.8938775510204082,referencia,metodologia
+41,2024-10-14,Hospital El Pino,214,16,0.9252336448598131,referencia,metodologia
+42,2024-10-21,Hospital El Pino,209,4,0.9808612440191388,referencia,metodologia
+43,2024-10-28,Hospital El Pino,200,0,1.0,referencia,metodologia
+44,2024-11-04,Hospital El Pino,239,13,0.9456066945606695,referencia,metodologia
+45,2024-11-11,Hospital El Pino,226,23,0.8982300884955752,referencia,metodologia
+46,2024-11-18,Hospital El Pino,221,1,0.995475113122172,referencia,metodologia
+47,2024-11-25,Hospital El Pino,204,0,1.0,referencia,metodologia
+48,2024-12-02,Hospital El Pino,214,4,0.9813084112149533,referencia,metodologia
+49,2024-12-09,Hospital El Pino,248,3,0.9879032258064516,referencia,metodologia
+50,2024-12-16,Hospital El Pino,198,0,1.0,referencia,metodologia
+51,2024-12-23,Hospital El Pino,248,7,0.9717741935483871,referencia,metodologia
+0,2024-01-01,Hospital Parroquial San Bernardo,156,0,1.0,referencia,metodologia
+1,2024-01-08,Hospital Parroquial San Bernardo,155,0,1.0,referencia,metodologia
+2,2024-01-15,Hospital Parroquial San Bernardo,171,1,0.9941520467836258,referencia,metodologia
+3,2024-01-22,Hospital Parroquial San Bernardo,167,0,1.0,referencia,metodologia
+4,2024-01-29,Hospital Parroquial San Bernardo,164,0,1.0,referencia,metodologia
+5,2024-02-05,Hospital Parroquial San Bernardo,158,3,0.9810126582278481,referencia,metodologia
+6,2024-02-12,Hospital Parroquial San Bernardo,171,2,0.9883040935672515,referencia,metodologia
+7,2024-02-19,Hospital Parroquial San Bernardo,171,2,0.9883040935672515,referencia,metodologia
+8,2024-02-26,Hospital Parroquial San Bernardo,169,1,0.9940828402366864,referencia,metodologia
+9,2024-03-04,Hospital Parroquial San Bernardo,154,6,0.961038961038961,referencia,metodologia
+10,2024-03-11,Hospital Parroquial San Bernardo,154,0,1.0,referencia,metodologia
+11,2024-03-18,Hospital Parroquial San Bernardo,172,2,0.9883720930232558,referencia,metodologia
+12,2024-03-25,Hospital Parroquial San Bernardo,168,1,0.9940476190476191,referencia,metodologia
+13,2024-04-01,Hospital Parroquial San Bernardo,164,3,0.9817073170731707,referencia,metodologia
+14,2024-04-08,Hospital Parroquial San Bernardo,170,0,1.0,referencia,metodologia
+15,2024-04-15,Hospital Parroquial San Bernardo,172,0,1.0,referencia,metodologia
+16,2024-04-22,Hospital Parroquial San Bernardo,172,1,0.9941860465116279,referencia,metodologia
+17,2024-04-29,Hospital Parroquial San Bernardo,157,0,1.0,referencia,metodologia
+18,2024-05-06,Hospital Parroquial San Bernardo,153,0,1.0,referencia,metodologia
+19,2024-05-13,Hospital Parroquial San Bernardo,163,0,1.0,referencia,metodologia
+20,2024-05-20,Hospital Parroquial San Bernardo,160,0,1.0,referencia,metodologia
+21,2024-05-27,Hospital Parroquial San Bernardo,162,0,1.0,referencia,metodologia
+22,2024-06-03,Hospital Parroquial San Bernardo,149,2,0.9865771812080537,referencia,metodologia
+23,2024-06-10,Hospital Parroquial San Bernardo,172,2,0.9883720930232558,referencia,metodologia
+24,2024-06-17,Hospital Parroquial San Bernardo,172,2,0.9883720930232558,referencia,metodologia
+25,2024-06-24,Hospital Parroquial San Bernardo,149,0,1.0,referencia,metodologia
+26,2024-07-01,Hospital Parroquial San Bernardo,169,0,1.0,referencia,metodologia
+27,2024-07-08,Hospital Parroquial San Bernardo,162,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital Parroquial San Bernardo,162,0,1.0,referencia,metodologia
+29,2024-07-22,Hospital Parroquial San Bernardo,158,1,0.9936708860759493,referencia,metodologia
+30,2024-07-29,Hospital Parroquial San Bernardo,138,0,1.0,referencia,metodologia
+31,2024-08-05,Hospital Parroquial San Bernardo,172,2,0.9883720930232558,referencia,metodologia
+32,2024-08-12,Hospital Parroquial San Bernardo,136,0,1.0,referencia,metodologia
+33,2024-08-19,Hospital Parroquial San Bernardo,165,0,1.0,referencia,metodologia
+34,2024-08-26,Hospital Parroquial San Bernardo,143,0,1.0,referencia,metodologia
+35,2024-09-02,Hospital Parroquial San Bernardo,170,1,0.9941176470588236,referencia,metodologia
+36,2024-09-09,Hospital Parroquial San Bernardo,144,5,0.9652777777777778,referencia,metodologia
+37,2024-09-16,Hospital Parroquial San Bernardo,177,2,0.9887005649717514,referencia,metodologia
+38,2024-09-23,Hospital Parroquial San Bernardo,172,5,0.9709302325581395,referencia,metodologia
+39,2024-09-30,Hospital Parroquial San Bernardo,170,5,0.9705882352941176,referencia,metodologia
+40,2024-10-07,Hospital Parroquial San Bernardo,170,13,0.9235294117647059,referencia,metodologia
+41,2024-10-14,Hospital Parroquial San Bernardo,161,17,0.8944099378881988,referencia,metodologia
+42,2024-10-21,Hospital Parroquial San Bernardo,159,6,0.9622641509433962,referencia,metodologia
+43,2024-10-28,Hospital Parroquial San Bernardo,149,0,1.0,referencia,metodologia
+44,2024-11-04,Hospital Parroquial San Bernardo,161,0,1.0,referencia,metodologia
+45,2024-11-11,Hospital Parroquial San Bernardo,183,19,0.8961748633879781,referencia,metodologia
+46,2024-11-18,Hospital Parroquial San Bernardo,152,0,1.0,referencia,metodologia
+47,2024-11-25,Hospital Parroquial San Bernardo,154,0,1.0,referencia,metodologia
+48,2024-12-02,Hospital Parroquial San Bernardo,170,1,0.9941176470588236,referencia,metodologia
+49,2024-12-09,Hospital Parroquial San Bernardo,146,0,1.0,referencia,metodologia
+50,2024-12-16,Hospital Parroquial San Bernardo,166,8,0.9518072289156626,referencia,metodologia
+51,2024-12-23,Hospital Parroquial San Bernardo,184,1,0.9945652173913043,referencia,metodologia
+0,2024-01-01,Hospital Sótero del Río,235,0,1.0,referencia,metodologia
+1,2024-01-08,Hospital Sótero del Río,289,1,0.9965397923875432,referencia,metodologia
+2,2024-01-15,Hospital Sótero del Río,262,0,1.0,referencia,metodologia
+3,2024-01-22,Hospital Sótero del Río,311,12,0.9614147909967845,referencia,metodologia
+4,2024-01-29,Hospital Sótero del Río,241,0,1.0,referencia,metodologia
+5,2024-02-05,Hospital Sótero del Río,245,0,1.0,referencia,metodologia
+6,2024-02-12,Hospital Sótero del Río,354,24,0.9322033898305084,referencia,metodologia
+7,2024-02-19,Hospital Sótero del Río,307,2,0.993485342019544,referencia,metodologia
+8,2024-02-26,Hospital Sótero del Río,211,0,1.0,referencia,metodologia
+9,2024-03-04,Hospital Sótero del Río,313,27,0.9137380191693291,referencia,metodologia
+10,2024-03-11,Hospital Sótero del Río,245,4,0.9836734693877551,referencia,metodologia
+11,2024-03-18,Hospital Sótero del Río,342,44,0.8713450292397661,referencia,metodologia
+12,2024-03-25,Hospital Sótero del Río,256,0,1.0,referencia,metodologia
+13,2024-04-01,Hospital Sótero del Río,217,0,1.0,referencia,metodologia
+14,2024-04-08,Hospital Sótero del Río,261,9,0.9655172413793104,referencia,metodologia
+15,2024-04-15,Hospital Sótero del Río,239,0,1.0,referencia,metodologia
+16,2024-04-22,Hospital Sótero del Río,185,0,1.0,referencia,metodologia
+17,2024-04-29,Hospital Sótero del Río,262,0,1.0,referencia,metodologia
+18,2024-05-06,Hospital Sótero del Río,270,0,1.0,referencia,metodologia
+19,2024-05-13,Hospital Sótero del Río,298,27,0.9093959731543624,referencia,metodologia
+20,2024-05-20,Hospital Sótero del Río,271,0,1.0,referencia,metodologia
+21,2024-05-27,Hospital Sótero del Río,306,10,0.9673202614379085,referencia,metodologia
+22,2024-06-03,Hospital Sótero del Río,294,19,0.935374149659864,referencia,metodologia
+23,2024-06-10,Hospital Sótero del Río,243,0,1.0,referencia,metodologia
+24,2024-06-17,Hospital Sótero del Río,252,3,0.9880952380952381,referencia,metodologia
+25,2024-06-24,Hospital Sótero del Río,282,18,0.9361702127659575,referencia,metodologia
+26,2024-07-01,Hospital Sótero del Río,299,5,0.9832775919732442,referencia,metodologia
+27,2024-07-08,Hospital Sótero del Río,384,28,0.9270833333333334,referencia,metodologia
+28,2024-07-15,Hospital Sótero del Río,266,0,1.0,referencia,metodologia
+29,2024-07-22,Hospital Sótero del Río,269,17,0.9368029739776952,referencia,metodologia
+30,2024-07-29,Hospital Sótero del Río,306,21,0.9313725490196079,referencia,metodologia
+31,2024-08-05,Hospital Sótero del Río,214,0,1.0,referencia,metodologia
+32,2024-08-12,Hospital Sótero del Río,213,0,1.0,referencia,metodologia
+33,2024-08-19,Hospital Sótero del Río,226,0,1.0,referencia,metodologia
+34,2024-08-26,Hospital Sótero del Río,241,5,0.979253112033195,referencia,metodologia
+35,2024-09-02,Hospital Sótero del Río,248,11,0.9556451612903226,referencia,metodologia
+36,2024-09-09,Hospital Sótero del Río,286,12,0.958041958041958,referencia,metodologia
+37,2024-09-16,Hospital Sótero del Río,229,0,1.0,referencia,metodologia
+38,2024-09-23,Hospital Sótero del Río,328,42,0.8719512195121951,referencia,metodologia
+39,2024-09-30,Hospital Sótero del Río,298,42,0.8590604026845637,referencia,metodologia
+40,2024-10-07,Hospital Sótero del Río,259,20,0.9227799227799228,referencia,metodologia
+41,2024-10-14,Hospital Sótero del Río,277,29,0.8953068592057761,referencia,metodologia
+42,2024-10-21,Hospital Sótero del Río,280,29,0.8964285714285715,referencia,metodologia
+43,2024-10-28,Hospital Sótero del Río,263,18,0.9315589353612167,referencia,metodologia
+44,2024-11-04,Hospital Sótero del Río,328,18,0.9451219512195121,referencia,metodologia
+45,2024-11-11,Hospital Sótero del Río,301,54,0.8205980066445182,referencia,metodologia
+46,2024-11-18,Hospital Sótero del Río,341,6,0.9824046920821115,referencia,metodologia
+47,2024-11-25,Hospital Sótero del Río,310,8,0.9741935483870968,referencia,metodologia
+48,2024-12-02,Hospital Sótero del Río,258,0,1.0,referencia,metodologia
+49,2024-12-09,Hospital Sótero del Río,353,41,0.8838526912181304,referencia,metodologia
+50,2024-12-16,Hospital Sótero del Río,309,3,0.9902912621359223,referencia,metodologia
+51,2024-12-23,Hospital Sótero del Río,369,58,0.8428184281842819,referencia,metodologia
+0,2024-01-01,Hospital Padre Hurtado,264,0,1.0,referencia,metodologia
+1,2024-01-08,Hospital Padre Hurtado,336,24,0.9285714285714286,referencia,metodologia
+2,2024-01-15,Hospital Padre Hurtado,259,4,0.9845559845559846,referencia,metodologia
+3,2024-01-22,Hospital Padre Hurtado,302,12,0.9602649006622517,referencia,metodologia
+4,2024-01-29,Hospital Padre Hurtado,297,9,0.9696969696969697,referencia,metodologia
+5,2024-02-05,Hospital Padre Hurtado,287,0,1.0,referencia,metodologia
+6,2024-02-12,Hospital Padre Hurtado,278,8,0.9712230215827338,referencia,metodologia
+7,2024-02-19,Hospital Padre Hurtado,293,4,0.9863481228668942,referencia,metodologia
+8,2024-02-26,Hospital Padre Hurtado,286,4,0.986013986013986,referencia,metodologia
+9,2024-03-04,Hospital Padre Hurtado,275,0,1.0,referencia,metodologia
+10,2024-03-11,Hospital Padre Hurtado,303,3,0.9900990099009901,referencia,metodologia
+11,2024-03-18,Hospital Padre Hurtado,312,5,0.983974358974359,referencia,metodologia
+12,2024-03-25,Hospital Padre Hurtado,312,2,0.9935897435897436,referencia,metodologia
+13,2024-04-01,Hospital Padre Hurtado,309,2,0.9935275080906149,referencia,metodologia
+14,2024-04-08,Hospital Padre Hurtado,280,0,1.0,referencia,metodologia
+15,2024-04-15,Hospital Padre Hurtado,278,0,1.0,referencia,metodologia
+16,2024-04-22,Hospital Padre Hurtado,257,0,1.0,referencia,metodologia
+17,2024-04-29,Hospital Padre Hurtado,336,17,0.9494047619047619,referencia,metodologia
+18,2024-05-06,Hospital Padre Hurtado,309,1,0.9967637540453075,referencia,metodologia
+19,2024-05-13,Hospital Padre Hurtado,301,3,0.9900332225913622,referencia,metodologia
+20,2024-05-20,Hospital Padre Hurtado,328,14,0.9573170731707317,referencia,metodologia
+21,2024-05-27,Hospital Padre Hurtado,289,6,0.9792387543252595,referencia,metodologia
+22,2024-06-03,Hospital Padre Hurtado,298,0,1.0,referencia,metodologia
+23,2024-06-10,Hospital Padre Hurtado,300,4,0.9866666666666667,referencia,metodologia
+24,2024-06-17,Hospital Padre Hurtado,272,0,1.0,referencia,metodologia
+25,2024-06-24,Hospital Padre Hurtado,271,0,1.0,referencia,metodologia
+26,2024-07-01,Hospital Padre Hurtado,270,0,1.0,referencia,metodologia
+27,2024-07-08,Hospital Padre Hurtado,255,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital Padre Hurtado,241,0,1.0,referencia,metodologia
+29,2024-07-22,Hospital Padre Hurtado,280,2,0.9928571428571429,referencia,metodologia
+30,2024-07-29,Hospital Padre Hurtado,240,0,1.0,referencia,metodologia
+31,2024-08-05,Hospital Padre Hurtado,252,0,1.0,referencia,metodologia
+32,2024-08-12,Hospital Padre Hurtado,261,0,1.0,referencia,metodologia
+33,2024-08-19,Hospital Padre Hurtado,298,15,0.9496644295302014,referencia,metodologia
+34,2024-08-26,Hospital Padre Hurtado,300,7,0.9766666666666667,referencia,metodologia
+35,2024-09-02,Hospital Padre Hurtado,280,2,0.9928571428571429,referencia,metodologia
+36,2024-09-09,Hospital Padre Hurtado,297,13,0.9562289562289562,referencia,metodologia
+37,2024-09-16,Hospital Padre Hurtado,268,5,0.9813432835820896,referencia,metodologia
+38,2024-09-23,Hospital Padre Hurtado,278,5,0.9820143884892086,referencia,metodologia
+39,2024-09-30,Hospital Padre Hurtado,283,8,0.9717314487632509,referencia,metodologia
+40,2024-10-07,Hospital Padre Hurtado,301,21,0.9302325581395349,referencia,metodologia
+41,2024-10-14,Hospital Padre Hurtado,288,18,0.9375,referencia,metodologia
+42,2024-10-21,Hospital Padre Hurtado,283,4,0.9858657243816255,referencia,metodologia
+43,2024-10-28,Hospital Padre Hurtado,289,11,0.9619377162629758,referencia,metodologia
+44,2024-11-04,Hospital Padre Hurtado,273,3,0.989010989010989,referencia,metodologia
+45,2024-11-11,Hospital Padre Hurtado,313,44,0.8594249201277955,referencia,metodologia
+46,2024-11-18,Hospital Padre Hurtado,254,0,1.0,referencia,metodologia
+47,2024-11-25,Hospital Padre Hurtado,285,0,1.0,referencia,metodologia
+48,2024-12-02,Hospital Padre Hurtado,272,2,0.9926470588235294,referencia,metodologia
+49,2024-12-09,Hospital Padre Hurtado,272,5,0.9816176470588235,referencia,metodologia
+50,2024-12-16,Hospital Padre Hurtado,278,4,0.9856115107913669,referencia,metodologia
+51,2024-12-23,Hospital Padre Hurtado,277,0,1.0,referencia,metodologia
+0,2024-01-01,Hospital San José de Maipo,84,0,1.0,referencia,metodologia
+1,2024-01-08,Hospital San José de Maipo,75,0,1.0,referencia,metodologia
+2,2024-01-15,Hospital San José de Maipo,84,1,0.9880952380952381,referencia,metodologia
+3,2024-01-22,Hospital San José de Maipo,80,0,1.0,referencia,metodologia
+4,2024-01-29,Hospital San José de Maipo,78,0,1.0,referencia,metodologia
+5,2024-02-05,Hospital San José de Maipo,83,0,1.0,referencia,metodologia
+6,2024-02-12,Hospital San José de Maipo,69,0,1.0,referencia,metodologia
+7,2024-02-19,Hospital San José de Maipo,85,0,1.0,referencia,metodologia
+8,2024-02-26,Hospital San José de Maipo,83,4,0.9518072289156626,referencia,metodologia
+9,2024-03-04,Hospital San José de Maipo,82,0,1.0,referencia,metodologia
+10,2024-03-11,Hospital San José de Maipo,66,0,1.0,referencia,metodologia
+11,2024-03-18,Hospital San José de Maipo,82,0,1.0,referencia,metodologia
+12,2024-03-25,Hospital San José de Maipo,80,0,1.0,referencia,metodologia
+13,2024-04-01,Hospital San José de Maipo,70,0,1.0,referencia,metodologia
+14,2024-04-08,Hospital San José de Maipo,81,0,1.0,referencia,metodologia
+15,2024-04-15,Hospital San José de Maipo,86,0,1.0,referencia,metodologia
+16,2024-04-22,Hospital San José de Maipo,86,1,0.9883720930232558,referencia,metodologia
+17,2024-04-29,Hospital San José de Maipo,83,0,1.0,referencia,metodologia
+18,2024-05-06,Hospital San José de Maipo,86,0,1.0,referencia,metodologia
+19,2024-05-13,Hospital San José de Maipo,85,4,0.9529411764705882,referencia,metodologia
+20,2024-05-20,Hospital San José de Maipo,73,0,1.0,referencia,metodologia
+21,2024-05-27,Hospital San José de Maipo,84,0,1.0,referencia,metodologia
+22,2024-06-03,Hospital San José de Maipo,87,2,0.9770114942528736,referencia,metodologia
+23,2024-06-10,Hospital San José de Maipo,73,0,1.0,referencia,metodologia
+24,2024-06-17,Hospital San José de Maipo,76,0,1.0,referencia,metodologia
+25,2024-06-24,Hospital San José de Maipo,90,2,0.9777777777777777,referencia,metodologia
+26,2024-07-01,Hospital San José de Maipo,76,0,1.0,referencia,metodologia
+27,2024-07-08,Hospital San José de Maipo,72,0,1.0,referencia,metodologia
+28,2024-07-15,Hospital San José de Maipo,65,0,1.0,referencia,metodologia
+29,2024-07-22,Hospital San José de Maipo,72,0,1.0,referencia,metodologia
+30,2024-07-29,Hospital San José de Maipo,81,2,0.9753086419753086,referencia,metodologia
+31,2024-08-05,Hospital San José de Maipo,74,0,1.0,referencia,metodologia
+32,2024-08-12,Hospital San José de Maipo,79,0,1.0,referencia,metodologia
+33,2024-08-19,Hospital San José de Maipo,79,0,1.0,referencia,metodologia
+34,2024-08-26,Hospital San José de Maipo,77,0,1.0,referencia,metodologia
+35,2024-09-02,Hospital San José de Maipo,76,0,1.0,referencia,metodologia
+36,2024-09-09,Hospital San José de Maipo,80,0,1.0,referencia,metodologia
+37,2024-09-16,Hospital San José de Maipo,75,0,1.0,referencia,metodologia
+38,2024-09-23,Hospital San José de Maipo,73,0,1.0,referencia,metodologia
+39,2024-09-30,Hospital San José de Maipo,77,1,0.987012987012987,referencia,metodologia
+40,2024-10-07,Hospital San José de Maipo,79,0,1.0,referencia,metodologia
+41,2024-10-14,Hospital San José de Maipo,82,0,1.0,referencia,metodologia
+42,2024-10-21,Hospital San José de Maipo,72,0,1.0,referencia,metodologia
+43,2024-10-28,Hospital San José de Maipo,79,0,1.0,referencia,metodologia
+44,2024-11-04,Hospital San José de Maipo,79,1,0.9873417721518988,referencia,metodologia
+45,2024-11-11,Hospital San José de Maipo,82,1,0.9878048780487805,referencia,metodologia
+46,2024-11-18,Hospital San José de Maipo,78,0,1.0,referencia,metodologia
+47,2024-11-25,Hospital San José de Maipo,80,0,1.0,referencia,metodologia
+48,2024-12-02,Hospital San José de Maipo,78,0,1.0,referencia,metodologia
+49,2024-12-09,Hospital San José de Maipo,80,0,1.0,referencia,metodologia
+50,2024-12-16,Hospital San José de Maipo,83,1,0.9879518072289156,referencia,metodologia
+51,2024-12-23,Hospital San José de Maipo,80,1,0.9875,referencia,metodologia
+0,2024-01-01,Instituto Psiquiátrico,190,0,1.0,referencia,metodologia
+1,2024-01-08,Instituto Psiquiátrico,191,0,1.0,referencia,metodologia
+2,2024-01-15,Instituto Psiquiátrico,198,4,0.9797979797979798,referencia,metodologia
+3,2024-01-22,Instituto Psiquiátrico,190,3,0.9842105263157894,referencia,metodologia
+4,2024-01-29,Instituto Psiquiátrico,199,5,0.9748743718592965,referencia,metodologia
+5,2024-02-05,Instituto Psiquiátrico,170,0,1.0,referencia,metodologia
+6,2024-02-12,Instituto Psiquiátrico,194,2,0.9896907216494846,referencia,metodologia
+7,2024-02-19,Instituto Psiquiátrico,180,0,1.0,referencia,metodologia
+8,2024-02-26,Instituto Psiquiátrico,173,0,1.0,referencia,metodologia
+9,2024-03-04,Instituto Psiquiátrico,187,0,1.0,referencia,metodologia
+10,2024-03-11,Instituto Psiquiátrico,189,0,1.0,referencia,metodologia
+11,2024-03-18,Instituto Psiquiátrico,184,0,1.0,referencia,metodologia
+12,2024-03-25,Instituto Psiquiátrico,190,0,1.0,referencia,metodologia
+13,2024-04-01,Instituto Psiquiátrico,190,1,0.9947368421052631,referencia,metodologia
+14,2024-04-08,Instituto Psiquiátrico,192,5,0.9739583333333334,referencia,metodologia
+15,2024-04-15,Instituto Psiquiátrico,194,0,1.0,referencia,metodologia
+16,2024-04-22,Instituto Psiquiátrico,207,4,0.9806763285024155,referencia,metodologia
+17,2024-04-29,Instituto Psiquiátrico,190,0,1.0,referencia,metodologia
+18,2024-05-06,Instituto Psiquiátrico,185,0,1.0,referencia,metodologia
+19,2024-05-13,Instituto Psiquiátrico,176,0,1.0,referencia,metodologia
+20,2024-05-20,Instituto Psiquiátrico,173,0,1.0,referencia,metodologia
+21,2024-05-27,Instituto Psiquiátrico,200,3,0.985,referencia,metodologia
+22,2024-06-03,Instituto Psiquiátrico,171,0,1.0,referencia,metodologia
+23,2024-06-10,Instituto Psiquiátrico,201,4,0.9800995024875622,referencia,metodologia
+24,2024-06-17,Instituto Psiquiátrico,179,0,1.0,referencia,metodologia
+25,2024-06-24,Instituto Psiquiátrico,191,0,1.0,referencia,metodologia
+26,2024-07-01,Instituto Psiquiátrico,188,8,0.9574468085106383,referencia,metodologia
+27,2024-07-08,Instituto Psiquiátrico,227,9,0.960352422907489,referencia,metodologia
+28,2024-07-15,Instituto Psiquiátrico,188,0,1.0,referencia,metodologia
+29,2024-07-22,Instituto Psiquiátrico,156,0,1.0,referencia,metodologia
+30,2024-07-29,Instituto Psiquiátrico,187,0,1.0,referencia,metodologia
+31,2024-08-05,Instituto Psiquiátrico,204,0,1.0,referencia,metodologia
+32,2024-08-12,Instituto Psiquiátrico,195,2,0.9897435897435898,referencia,metodologia
+33,2024-08-19,Instituto Psiquiátrico,175,3,0.9828571428571429,referencia,metodologia
+34,2024-08-26,Instituto Psiquiátrico,198,4,0.9797979797979798,referencia,metodologia
+35,2024-09-02,Instituto Psiquiátrico,193,11,0.9430051813471503,referencia,metodologia
+36,2024-09-09,Instituto Psiquiátrico,187,3,0.983957219251337,referencia,metodologia
+37,2024-09-16,Instituto Psiquiátrico,176,0,1.0,referencia,metodologia
+38,2024-09-23,Instituto Psiquiátrico,206,21,0.8980582524271845,referencia,metodologia
+39,2024-09-30,Instituto Psiquiátrico,201,6,0.9701492537313433,referencia,metodologia
+40,2024-10-07,Instituto Psiquiátrico,193,17,0.9119170984455959,referencia,metodologia
+41,2024-10-14,Instituto Psiquiátrico,173,8,0.953757225433526,referencia,metodologia
+42,2024-10-21,Instituto Psiquiátrico,206,8,0.9611650485436893,referencia,metodologia
+43,2024-10-28,Instituto Psiquiátrico,197,3,0.9847715736040609,referencia,metodologia
+44,2024-11-04,Instituto Psiquiátrico,197,3,0.9847715736040609,referencia,metodologia
+45,2024-11-11,Instituto Psiquiátrico,223,31,0.8609865470852018,referencia,metodologia
+46,2024-11-18,Instituto Psiquiátrico,197,0,1.0,referencia,metodologia
+47,2024-11-25,Instituto Psiquiátrico,161,0,1.0,referencia,metodologia
+48,2024-12-02,Instituto Psiquiátrico,196,0,1.0,referencia,metodologia
+49,2024-12-09,Instituto Psiquiátrico,185,0,1.0,referencia,metodologia
+50,2024-12-16,Instituto Psiquiátrico,190,7,0.9631578947368421,referencia,metodologia
+51,2024-12-23,Instituto Psiquiátrico,179,1,0.994413407821229,referencia,metodologia

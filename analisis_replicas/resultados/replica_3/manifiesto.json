@@ -1,0 +1,88 @@
+{
+  "replica": 3,
+  "semilla_maestra": 20261115,
+  "semillas": {
+    "realidad": 1072125386,
+    "modelo": 1279298015
+  },
+  "semanas": 52,
+  "n_escenarios_internos": 30,
+  "lambda": 2000000,
+  "parametros": {
+    "horizonte": 7,
+    "capacidad_banco": 1000,
+    "shelf_life": 5,
+    "lead_time": 1,
+    "costo_km": 645,
+    "costo_holding_banco": 450,
+    "costo_holding_hospital": 680,
+    "costo_wastage": 1400,
+    "costo_shortage": 2300,
+    "inventario_inicial_hospital_factor": 0.1,
+    "inventario_inicial_banco_factor": 0.1
+  },
+  "zonas": [
+    [
+      0,
+      1,
+      2,
+      21
+    ],
+    [
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      16,
+      18,
+      19,
+      20
+    ],
+    [
+      9,
+      13,
+      14,
+      15,
+      17
+    ],
+    [
+      7,
+      8,
+      10,
+      11,
+      12
+    ]
+  ],
+  "gurobi": [
+    13,
+    0,
+    3
+  ],
+  "realizaciones_sha256": "3c2150502d83a935d7b897f0812353b37a4c05838f16debed3ed6437b3118525",
+  "archivos_sha256": {
+    "datos/capacidades_hospitales.csv": "b408083d3d2ca4b41c28e4737c6f920f12dea62ab0105e827d403dfe626bd400",
+    "datos/demanda_historica.csv": "e55046e997ee79ae4b4fa3a5297c15e26d744f8ad0b01854a70ffa1658299cc9",
+    "datos/demanda_red_diaria.csv": "ab3dc6fed57d37e1fc06057e818ae7f047af673acc55a510f15eba6cea392845",
+    "datos/distancias.csv": "82ec031f6e806617b7dd0dadad8c31f45661d02d9f4efba485b189ec9bfa5a26",
+    "datos/flota.csv": "c1fb6b2668378e8e8b4c26b78d03e8f142a9db71df9bcaa442d7f28edd4839fa",
+    "datos/hospitales.csv": "70fa34b040d78b2a31b69f7c05fb0f7c7654235c65eea0d14532c20a3970cbbb",
+    "datos/oferta_historica.csv": "85d6dcf9be05ee8b3d4d7d9d0d17854d3eb526760cfa15b45e913578de40fa96",
+    "datos/parametros.csv": "55d3855772335a90d9f7c43b4d5565a3762963e78367c298f8da1a92550505fd",
+    "codigo/configuracion.py": "f5a51bc0e3a76365ddb786db7f500fa7b5c1c200f6c83ba2fee878ee299bf020",
+    "codigo/metodologia_zonas.py": "b3f677a253254df3702d5923552b5792b3660916780b3f107984fa3a55ae2345",
+    "codigo/modelo_comun.py": "0afb03dd858b022d9ebae21bd276de4b913b0d52d7740a7f4b19154d066b0054",
+    "codigo/generacion_columnas.py": "dca5f93b3017e3d3e61d5121e0636bedc9e5c80d2721b5d80fc09a90047de2f9",
+    "codigo/simulacion.py": "82d7538c72bcd1a99379fa79b6c95c0e335208c8db065d02ac06fc8949132cf8",
+    "codigo/horizonte_rodante.py": "8ccc0e3678eba72561879a2354769c664f4a68e666973a7322e0e2f041994a3a",
+    "codigo/kpis.py": "9867048b0b86e71cd798ea4c8814f41f1d628498b21b98bb7443d38732a99402",
+    "codigo/caso_base.py": "4a221a9b1ce47bf4b1f559b911f379bd7e577910885c64bb2b64f6fa8a72d63f",
+    "codigo/caso_base_agnostico.py": "e494a4793f6284bee76a7d879c4be421165af3fea8c4a2a25c062424cae0d068",
+    "codigo/distribuciones.py": "bbbfcc02bb3f10a0c4173d8c634956fbf9cc2fc990aef9690c0bd0cf0ddd82cf",
+    "codigo/escenarios.py": "fc6181e765d352dc4705e5cc877d4b4651a0899688288985ecc634e7454933ca",
+    "codigo/cargador_datos.py": "05a5dfa2a5e1450e48114519409cfb09a130ff39ceb60bc4e1bc608fee0be61c",
+    "codigo/evaluacion_riesgos_kpis.py": "7cd92763e0fe8605a675b9487df174b08bb5b1e522ebd2e3838cf8718673ec56",
+    "analisis_riesgos/resultados/simulado/zonas.json": "ec0bfe10027145736316235a3964ee48cfbcade93a30ce0a48ed056f50f2cb6c"
+  }
+}

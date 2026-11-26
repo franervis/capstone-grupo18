@@ -1,0 +1,3 @@
+Clasificación P20/P80, etiquetas compartidas y resúmenes de red/hospitales: consistentes.
+260/260 semanas de políticas auditadas: entradas, λ, inventarios, producto y costos consistentes.
+COMPLETO: 104 semanas con λ, 104 del caso base y 52 de control.

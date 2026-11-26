@@ -1,0 +1,3 @@
+{"momento": "2026-11-15T17:09:44-03:00", "evento": "supervisor_iniciado", "sha256": "b9b57f2c094a0155bafef1096cb18e977c76cdc3378024efe5fdc423b7ce145d", "presupuesto_horas": 15}
+{"momento": "2026-11-15T17:09:44-03:00", "evento": "corrida_iniciada", "intento": 1, "pid": 32779}
+{"momento": "2026-11-16T00:13:08-03:00", "evento": "finalizado"}

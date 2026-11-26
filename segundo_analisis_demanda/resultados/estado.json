@@ -1,0 +1,35 @@
+{
+  "completo": true,
+  "avances": [
+    {
+      "replica": 0,
+      "politica": "caso_base",
+      "semanas": 52,
+      "en_tolerancia": true
+    },
+    {
+      "replica": 1,
+      "politica": "caso_base",
+      "semanas": 52,
+      "en_tolerancia": true
+    },
+    {
+      "replica": 0,
+      "politica": "metodologia",
+      "semanas": 52,
+      "en_tolerancia": true
+    },
+    {
+      "replica": 1,
+      "politica": "metodologia",
+      "semanas": 52,
+      "en_tolerancia": true
+    },
+    {
+      "replica": 0,
+      "politica": "control_lambda0",
+      "semanas": 52,
+      "en_tolerancia": true
+    }
+  ]
+}

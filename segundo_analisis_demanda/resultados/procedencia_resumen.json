@@ -1,0 +1,11 @@
+{
+  "script_sha256": "467f73bb39e42daf7392ef1aa69d920c44f29e589335c84ec2685948b0955195",
+  "clasificador_sha256": "7cd92763e0fe8605a675b9487df174b08bb5b1e522ebd2e3838cf8718673ec56",
+  "trayectorias_sha256": {
+    "replica_0/caso_base.csv": "7d0a2d8dbe86ef35a40fc7001d2cfee9733a43440f050310dd4510f111de318d",
+    "replica_1/caso_base.csv": "b67bbe017c9487cf176ac32b02b286cc425be0f288863995fb89de1820836aa9",
+    "replica_0/metodologia.csv": "4c7f7ec1f5edfad8bf43484db949eb2d8fbb6c000bcc54a03201fcc1c0ab986f",
+    "replica_1/metodologia.csv": "65b594fb553aef19751ba996f7b0e1f6d40cdf94b7c3c66c7b6cfee2e17056c9",
+    "replica_0/control_lambda0.csv": "5d1ff24e3514e71ddd148dbbd889fd103d5cde57a79f4636bf67dae303b04b8d"
+  }
+}

@@ -1,0 +1,17 @@
+prueba,familia,metodo,datos,distancia,k,estadistico,p_bilateral,p_cola_inferior,p_cola_superior,media_nula,sd_nula,permutaciones,p_holm_familia,rechaza_5pct
+mantel_ajustada_geodesica_pearson,principal,Mantel Spearman,ajustada,geodesica,,0.07550478007749373,0.25668,0.87168,0.12834,-9.789722459687997e-05,0.06562156736064415,49999,0.32344,False
+mantel_ajustada_geodesica_spearman,sensibilidad,Mantel Spearman,ajustada,geodesica,,0.0694824665589283,0.2852,0.85742,0.1426,-6.258007907096371e-05,0.06427363426479492,49999,1.0,False
+mantel_ajustada_vial_pearson,sensibilidad,Mantel Spearman,ajustada,vial,,0.07380389753641257,0.26844,0.8658,0.13422,-6.97444449404462e-05,0.06563142450551154,49999,1.0,False
+mantel_ajustada_vial_spearman,sensibilidad,Mantel Spearman,ajustada,vial,,0.06580136437435094,0.31172,0.84418,0.15586,-3.5810601531427795e-05,0.06424801745467132,49999,1.0,False
+moran_ajustada_k3,sensibilidad,Moran panel,ajustada,geodesica,3.0,-0.05240082715313518,0.28492,0.14246,0.85756,-0.047657574700978145,0.004428339927280123,49999,1.0,False
+moran_ajustada_k4,principal,Moran panel,ajustada,geodesica,4.0,-0.05280709460858212,0.16172,0.08086,0.91916,-0.047638296509358836,0.003724124874312552,49999,0.32344,False
+moran_ajustada_k5,sensibilidad,Moran panel,ajustada,geodesica,5.0,-0.04992624333000755,0.45352,0.22676,0.77326,-0.04762611115750682,0.003047768037509707,49999,1.0,False
+mantel_original_geodesica_pearson,sensibilidad,Mantel Spearman,original,geodesica,,0.06388948382951379,0.34156,0.82924,0.17078,-7.751914223626849e-05,0.06614813484840994,49999,1.0,False
+mantel_original_geodesica_spearman,sensibilidad,Mantel Spearman,original,geodesica,,0.04259915496797055,0.51632,0.74186,0.25816,-8.15411467792431e-05,0.06505023266550222,49999,1.0,False
+mantel_original_vial_pearson,sensibilidad,Mantel Spearman,original,vial,,0.06296981112594995,0.35052,0.82476,0.17526,-4.658772723469542e-05,0.066180719929391,49999,1.0,False
+mantel_original_vial_spearman,sensibilidad,Mantel Spearman,original,vial,,0.039595502129049845,0.54676,0.72664,0.27338,-5.469192419693443e-05,0.0650553376527128,49999,1.0,False
+moran_original_k3,sensibilidad,Moran panel,original,geodesica,3.0,-0.05389871532036557,0.15344,0.07672,0.9233,-0.04765338198759864,0.004364264783965958,49999,1.0,False
+moran_original_k4,sensibilidad,Moran panel,original,geodesica,4.0,-0.054153402195611954,0.07456,0.03728,0.96274,-0.047635542475045124,0.0036674253067998787,49999,0.89472,False
+moran_original_k5,sensibilidad,Moran panel,original,geodesica,5.0,-0.05032369251039342,0.36824,0.18412,0.8159,-0.04762457469488056,0.0030027189047816764,49999,1.0,False
+moran_niveles_media,niveles,Moran estático,media,geodesica,4.0,-0.26220655025481904,0.01676,0.00838,0.99164,-0.047480866218424365,0.11122510716904416,49999,0.03352,True
+moran_niveles_cv,niveles,Moran estático,cv,geodesica,4.0,-0.18606936791508052,0.08188,0.04094,0.95908,-0.04700552687439353,0.0960767359407651,49999,0.08188,False

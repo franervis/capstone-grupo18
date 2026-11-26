@@ -1,0 +1,22 @@
+{
+ "semana_243_28800s": {
+  "etiqueta": "modelo_completo",
+  "semana": 243,
+  "fecha_lunes": "2024-09-02",
+  "lam": 2000000,
+  "n_escenarios": 30,
+  "time_limit_s": 28800.0,
+  "time_limit_h": 8.0,
+  "mip_gap_corte": 0.0,
+  "tiempo_total_s": 40468.234184741974,
+  "tiempo_total_h": 11.241176162428326,
+  "tiempo_gurobi_s": 40467.21406579018,
+  "optimo": false,
+  "valor_objetivo": 2401864.177688535,
+  "cota": 1544917.4354275083,
+  "gap_final": 0.35678401394275355,
+  "trabajo_gurobi": 13928.103757923107,
+  "visitas": 178,
+  "km": 1315.6000000000022
+ }
+}

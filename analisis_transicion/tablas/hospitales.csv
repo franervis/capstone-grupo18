@@ -1,0 +1,23 @@
+hospital,zona,caso_base,metodologia
+Hospital Calvo Mackenna,4,0.7701,0.9552
+Hospital Roberto del Río,0,0.84,0.9768
+Hospital Exequiel González Cortés,3,0.8455,0.9755
+Hospital Sótero del Río,2,0.8764,0.9625
+Instituto Traumatológico,1,0.8829,0.966
+Hospital San Juan de Dios,1,0.9039,0.9718
+Hospital Padre Hurtado,2,0.9158,0.9746
+Instituto Psiquiátrico,0,0.9226,0.9822
+Hospital San Borja Arriarán,1,0.9362,0.9714
+Hospital San José,0,0.9553,0.98
+Instituto Neurocirugía,4,0.9682,0.9868
+Hospital del Salvador,4,0.9704,0.9761
+Hospital Parroquial San Bernardo,3,0.9737,0.9842
+Ex Posta Central,4,0.9752,0.9763
+Hospital Félix Bulnes,1,0.9868,0.9755
+Hospital San José de Maipo,2,0.9891,0.9894
+Hospital Barros Luco,3,0.9927,0.9779
+Hospital El Pino,2,0.9935,0.9813
+Hospital Lucio Córdova,3,0.998,0.9869
+Hospital Luis Tisné,3,0.9999,0.9855
+Instituto Geriatría,4,1.0,0.9832
+Instituto Nacional del Cáncer,0,1.0,0.9871

@@ -1,0 +1,5 @@
+k,dcosto_mean,dcosto_min,dcosto_max,dserv_mean,dserv_min,dserv_max,identico_mean,identico_min,identico_max
+1,-0.024,-1.859,2.218,0.034,-0.825,0.946,0.993,False,True
+2,0.0,0.0,0.05,0.0,0.0,0.0,1.0,True,True
+3,0.0,0.0,0.0,0.0,0.0,0.0,1.0,True,True
+4,0.0,0.0,0.0,0.0,0.0,0.0,1.0,True,True
