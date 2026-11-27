@@ -19,6 +19,9 @@ caso base. Parámetros disponibles:
   desde la flota, así que también reacciona a K. El modelo no tiene costo fijo
   por vehículo: el resumen agrega el ahorro operacional anual por vehículo
   adicional, para compararlo con lo que cuesta un vehículo.
+- almacenamiento: costos por unidad que pasa la noche en el banco y en los
+  hospitales (`costo_holding_banco` y `costo_holding_hospital`), multiplicados
+  por un mismo factor. Valores: ×0,5, ×1 (actual), ×1,5 y ×2.
 
 El parámetro se cambia sólo en memoria: `datos/parametros.csv` no se toca (de él
 dependen los resultados publicados y las huellas del análisis de riesgos).
@@ -99,6 +102,7 @@ class Parametro:
     columna: str = "factor"     # columna con el valor del parámetro en los CSV
     columna_costo: str = None   # componente de costo que depende del parámetro
     columna_cantidad: str = None  # cantidad física que lo multiplica
+    multiplica: bool = False      # True: el valor es un factor sobre los valores actuales de las claves
 
 
 def _miles(v):
@@ -130,13 +134,19 @@ PARAMETROS = {
         claves=(), valores=(4, 5, 6, 7), actual=5,
         titulo="tamaño de la flota", carpeta="flota", sufijo="flota_",
         etiqueta=lambda v: f"{int(v)}", leyenda=lambda v: f"{int(v)} vehículos", columna="vehiculos"),
+    "almacenamiento": Parametro(
+        claves=("costo_holding_banco", "costo_holding_hospital"), valores=(0.5, 1.0, 1.5, 2.0), actual=1.0,
+        titulo="costo de almacenamiento", carpeta="almacenamiento", sufijo="almacenamiento_",
+        etiqueta=lambda v: f"{round(100 * v):03d}", leyenda=lambda v: f"×{v:g}".replace(".", ","),
+        columna="factor_almacenamiento", columna_costo="costo_holding", multiplica=True),
 }
 CAPACIDAD_VEHICULO = 143
 
 
 def _valor(nombre, v):
     """Los costos y la vida útil son enteros; el inventario es una fracción; la flota, un número de vehículos."""
-    return float(v) if nombre == "inventario" else int(round(v))
+    # El almacenamiento (`multiplica`) es un factor, también fraccionario.
+    return float(v) if nombre == "inventario" or PARAMETROS[nombre].multiplica else int(round(v))
 
 
 # ---------------------------------------------------------------------------
@@ -148,8 +158,10 @@ def con_valor(insumos, nombre, valor):
     """Copia de los insumos con el parámetro en `valor` (sólo en memoria)."""
     if nombre == "flota":
         return horizonte_rodante.con_flota(insumos, [CAPACIDAD_VEHICULO] * int(valor))
+    # Si el parámetro `multiplica` (almacenamiento), `valor` es un factor sobre el valor actual de cada clave.
     p = PARAMETROS[nombre]
-    return dataclasses.replace(insumos, parametros={**insumos.parametros, **{c: valor for c in p.claves}})
+    nuevos = {c: int(round(insumos.parametros[c] * valor)) if p.multiplica else valor for c in p.claves}
+    return dataclasses.replace(insumos, parametros={**insumos.parametros, **nuevos})
 
 
 def zonas_para(nombre, insumos, valor, entorno=ENTORNO):
@@ -256,6 +268,15 @@ def _edad_media(t):
     return edad / unidades if unidades else float("nan")
 
 
+def a_precio_actual(p, valor, costo, componente, cantidad=None):
+    """Costo de la corrida con el parámetro en su valor actual: sólo cambia el
+    componente que depende de él. Con un factor (`multiplica`), el componente es
+    lineal en el factor; si no, es el precio actual por la cantidad física."""
+    if p.multiplica:
+        return costo - componente + componente * p.actual / valor
+    return costo - componente + p.actual * cantidad
+
+
 def resumir(nombre, entorno=ENTORNO, valores=None, politicas=POLITICAS):
     p = PARAMETROS[nombre]
     valores = sorted(valores or p.valores)
@@ -294,8 +315,8 @@ def resumir(nombre, entorno=ENTORNO, valores=None, politicas=POLITICAS):
                 "cantidades_en_tolerancia": r["semanas_cantidades_en_tolerancia"],
             }
             if p.columna_costo:
-                fila["costo_a_precio_actual"] = (fila["costo_operacional"] - fila[p.columna_costo]
-                                                 + p.actual * fila[p.columna_cantidad])
+                fila["costo_a_precio_actual"] = a_precio_actual(
+                    p, valor, fila["costo_operacional"], fila[p.columna_costo], fila.get(p.columna_cantidad))
             filas.append(fila)
     if not filas:
         print("Sin resultados todavía.")
@@ -351,10 +372,11 @@ def dibujar(nombre, tablas, entorno):
     valores = sorted({v for _, v in tablas})
     color = {v: RAMPA[min(i, len(RAMPA) - 1)] for i, v in enumerate(valores)}
 
-    def costo(t):
+    def costo(t, valor):
         if not p.columna_costo:
             return t.costo_operacional
-        return t.costo_operacional - t[p.columna_costo] + p.actual * t[p.columna_cantidad]
+        return a_precio_actual(p, valor, t.costo_operacional, t[p.columna_costo],
+                               t[p.columna_cantidad] if p.columna_cantidad else None)
 
     fig, ejes = plt.subplots(len(politicas), 2, figsize=(13, 4.2 * len(politicas)), sharex=True, squeeze=False)
     for fila, politica in enumerate(politicas):
@@ -369,7 +391,7 @@ def dibujar(nombre, tablas, entorno):
             kw = dict(color=color[valor], lw=1.2 if actual else 2, ls="--" if actual else "-",
                       label=p.leyenda(valor) + (" (actual)" if actual else ""))
             # Redondeo para no graficar ruido de punto flotante (~1e-13) como si fuera diferencia.
-            ejes[fila, 0].plot(comun, ((costo(t)[comun] - costo(ref)[comun]) / 1e3).round(3), **kw)
+            ejes[fila, 0].plot(comun, ((costo(t, valor)[comun] - costo(ref, p.actual)[comun]) / 1e3).round(3), **kw)
             ejes[fila, 1].plot(comun, 100 * (t.fill_rate_red[comun] - ref.fill_rate_red[comun]), **kw)
         precio = " a precio actual" if p.columna_costo else ""
         ejes[fila, 0].set_ylabel(f"{NOMBRES[politica]}\nCosto{precio} frente al actual (miles UM)")

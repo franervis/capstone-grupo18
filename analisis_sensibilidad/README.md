@@ -9,32 +9,36 @@ Paso 3 y "Sensibilidad de parámetros" de [`PLAN_ENTREGA_FINAL.md`](../PLAN_ENTR
 | `km` | Costo por km (`costo_km`) | 323, **645**, 968, 1.290 | Corrido (abajo) |
 | `vida_util` | Días que se puede usar una unidad (`shelf_life`) | 4, **5**, 6 | Corrido (abajo) |
 | `flota` | Número de vehículos de 143 (`datos/flota.csv`) | 4, **5**, 6, 7 | Corrido (abajo) |
+| `almacenamiento` | Costos de almacenamiento en banco y hospitales (`costo_holding_banco`, `costo_holding_hospital`), con un mismo factor | ×0,5, **×1**, ×1,5, ×2 (225 / 340, **450 / 680**, 675 / 1.020, 900 / 1.360) | Corrido (abajo); ×0,5 con 47 de 52 semanas |
 
 En negrita, el valor actual. El diseño es el mismo para todos (ver "Diseño"). Todos los parámetros se cambian **solo en memoria**.
 
-## π y costo por km
+## π, costo por km y almacenamiento
 
 **Cómo correrlo** (desde la raíz, enchufado y con la tapa abierta; ~1 h por valor la metodología, minutos el caso base):
 
 ```bash
 caffeinate -i .venv/bin/python -m analisis_sensibilidad.parametros pi        # los 4 valores de π
 caffeinate -i .venv/bin/python -m analisis_sensibilidad.parametros km        # los 4 valores del costo por km
+caffeinate -i .venv/bin/python -m analisis_sensibilidad.parametros almacenamiento   # los 4 factores del almacenamiento
 .venv/bin/python -m analisis_sensibilidad.parametros pi --valores 4600       # un valor
 .venv/bin/python -m analisis_sensibilidad.parametros km --solo-resumen       # rehace tablas y gráfico
 ```
 
 **Todas las corridas de un parámetro tienen que hacerse en el mismo computador**, incluido el valor actual: con la tolerancia del 1% y otra versión de Gurobi los resultados no se reproducen exactamente (como pasó con λ).
 
-- **En el Mac de Florencia** el valor actual de π y del costo por km es la misma corrida que el inventario al 10% (`resultados/referencia/metodologia_10.csv`, mismo diseño). Basta con correr los otros 3 valores; por ejemplo, `--valores 1150 4600 11500`.
+- **En el Mac de Florencia** el valor actual de π y del costo por km es la misma corrida que el inventario al 10% (`resultados/referencia/metodologia_10.csv`, mismo diseño). Basta con correr los otros 3 valores; por ejemplo, `--valores 1150 4600 11500`. Lo mismo vale para el almacenamiento con factor ×1 (`--valores 0.5 1.5 2`).
 - **En otro computador** hay que correr los 4 valores (la opción por defecto).
 - Si no existe el archivo propio del valor actual, el resumen usa el del paso 3 y lo indica en la columna `origen`.
 
 **Qué hay que saber para leerlo:**
 
-- **Costo a precio actual.** Si π sube, el costo sube aunque la operación sea la misma, solo porque cada faltante se valoriza más caro. Para separar las dos cosas, el resumen agrega `costo_a_precio_actual`: la operación de cada corrida valorizada con el valor actual del parámetro (y `costo_a_precio_actual_vs_actual`, el cambio porcentual). El gráfico usa ese costo.
-- **El caso base no cambia de operación** (control comprobado): no decide mirando π ni el costo por km. Con todos los valores tiene exactamente los mismos faltantes, km, visitas y oferta no admitida, y su costo a precio actual es idéntico. Solo cambia cómo se valoriza su costo. La metodología, en cambio, sí se adapta (en una prueba de la semana 0: con π = 11.500 baja los faltantes de 102 a 47; con 1.290 por km baja los km de 1.274 a 1.131).
+- **Costo a precio actual.** Si π sube, el costo sube aunque la operación sea la misma, solo porque cada faltante se valoriza más caro. Para separar las dos cosas, el resumen agrega `costo_a_precio_actual`: la operación de cada corrida valorizada con el valor actual del parámetro (y `costo_a_precio_actual_vs_actual`, el cambio porcentual). El gráfico usa ese costo. En el almacenamiento, el valor es un factor sobre los dos costos; como el costo de almacenamiento es lineal en el factor, a precio actual es ese costo dividido por el factor.
+- **El caso base no cambia de operación** (control comprobado): no decide mirando π ni el costo por km. Con todos los valores tiene exactamente los mismos faltantes, km, visitas y oferta no admitida, y su costo a precio actual es idéntico. Solo cambia cómo se valoriza su costo. Lo mismo con los 4 factores del almacenamiento (corrida del 2026-11-16): mismos faltantes, km, visitas y oferta no admitida, y el mismo costo a precio actual. La metodología, en cambio, sí se adapta (en una prueba de la semana 0: con π = 11.500 baja los faltantes de 102 a 47; con 1.290 por km baja los km de 1.274 a 1.131).
 - **π también castiga no cumplir el mínimo del domingo,** así que al subirlo el modelo se aferra más a ese mínimo. **λ queda fijo** en 2.000.000, así que al subir π la equidad pesa relativamente menos.
 - **Las zonas y las rutas no cambian con el costo por km:** las zonas están guardadas y las rutas de Held–Karp son las más cortas. Cambian cuántas veces se visita cada hospital y cuánto se lleva.
+
+**Archivos del almacenamiento:** `resultados/referencia/almacenamiento/` (una fila por semana; el factor va en `factor_almacenamiento`), `resultados/resumen_almacenamiento_referencia.csv`, `resultados/semanal_almacenamiento_referencia.csv` y `resultados/evolucion_almacenamiento_referencia.png`.
 
 ## Resultados de π
 
@@ -110,6 +114,27 @@ Año simulado, entorno de referencia, promedio semanal. `resultados/resumen_km_r
 - **En el gráfico,** la diferencia semanal de la metodología a precio actual oscila en torno a cero (±50.000 UM, ruido de la tolerancia), sin tendencia en el año; el servicio baja un poco más en algunas semanas de poca oferta (≈ 29 a 40). Las líneas del caso base son cero.
 
 **Alcance:** igual que los otros parámetros: una trayectoria anual en el entorno de referencia, una realización por valor, diferencias descriptivas. Estas corridas son de otro computador que las de π e inventario, así que se comparan entre sí y no con las de esos parámetros.
+
+## Resultados del almacenamiento
+
+**Estado:** caso base y metodología corridos (2026-11-16 al 25; Windows, i7-1255U, Gurobi 10.0.3), los 4 factores en el mismo computador. Con ×1 el costo es 2.166.290 por semana, a 0,06% del paso 3. **El ×0,5 de la metodología tiene 47 de 52 semanas (0 a 46)**; se completa con `--valores 0.5` (sigue desde la semana 47). Con ×1, ×1,5 y ×2 los 52 calendarios cumplieron la tolerancia del 1%; con ×0,5, 37 de 47 (las otras 10 quedaron con gap de 1,0% a 4,4% por el límite de 1 h).
+
+Promedio semanal, `resultados/resumen_almacenamiento_referencia.csv`:
+
+| | ×0,5* | ×1 (actual) | ×1,5 | ×2 |
+|---|---:|---:|---:|---:|
+| **Metodología:** costo operacional | 1.670.100 | 2.166.290 | 2.496.403 | 2.762.287 |
+| Inventario medio al cierre del domingo | 431 | 352 | 304 | 272 |
+| Unidades faltantes por semana | 69,2 | 110,4 | 155,4 | 202,3 |
+| Servicio de la red | 98,5% | 97,6% | 96,6% | 95,6% |
+| Peor hospital (Calvo Mackenna) | 96,1% | 95,1% | 93,7% | 92,3% |
+| **Caso base:** servicio de la red | 91,9% | 91,9% | 91,9% | 91,9% |
+| **Metodología frente al caso base:** costo | −27,0% | −21,3% | −22,5% | −25,1% |
+| Servicio (puntos) | +6,6 | +5,7 | +4,7 | +3,7 |
+
+\* Semanas 0 a 46, comparado con el caso base en las mismas semanas. En los factores completos, el promedio de esas 47 semanas difiere menos de 0,1% en costo del de las 52.
+
+**Lectura:** la metodología le gana al caso base con todos los factores. Ajusta cuánto guarda según el precio: con almacenamiento más caro guarda menos y acepta más faltantes (efecto inverso al de π). El caso base no cambia de operación; solo se valoriza más caro.
 
 ## Vida útil
 
